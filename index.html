@@ -317,20 +317,30 @@ button.mchip:hover{text-decoration:line-through;text-decoration-color:var(--cora
 .supslot{padding-top:28px}
 .sup{position:relative;max-width:640px;background:var(--mark);color:var(--ink);border-radius:3px;padding:20px 20px 16px;box-shadow:0 10px 22px -14px #0009;transform:rotate(-.6deg)}
 .sup::before{content:"";position:absolute;top:-11px;left:50%;width:96px;height:22px;transform:translateX(-50%) rotate(2deg);background:var(--tape);box-shadow:0 1px 2px #0002}
-.sup h3{font-size:34px;margin-bottom:4px}
-.sup>p{margin:0 0 12px;font-size:15.5px}
-.sup .jar{display:inline-flex;gap:8px;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--ink);color:#f7eee6;font-weight:800;text-decoration:none;margin-bottom:10px}
-.crow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:8px 0;border-top:1px dashed var(--rule)}
-.crow b{display:block;font-size:13px}
-.crow code{display:block;font:600 13px/1.3 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;color:var(--ink)}
-.crow button{min-height:40px;border-radius:8px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font-weight:800;padding:0 10px;display:inline-flex;gap:4px;align-items:center}
+.sup .pic{display:block;width:min(220px,64%);height:auto;margin:4px auto 2px;transform:rotate(1.4deg);filter:drop-shadow(0 6px 8px #0000002e)}
+.sup h3.feed{font-size:clamp(38px,7vw,52px);line-height:1;text-align:center;color:var(--coral);margin:6px 0 6px;text-shadow:0 1px 0 #fff6}
+.sup>p{margin:0 auto 12px;font-size:15.5px;text-align:center;max-width:46ch}
+.plates{display:grid;gap:10px;margin-top:6px}
+.plate{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:stretch}
+.pcopy{position:relative;display:grid;gap:4px;justify-items:start;text-align:left;min-height:58px;padding:10px 46px 10px 12px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;transition:transform .12s,border-color .2s,background .2s}
+.pcopy:hover{transform:translateY(-1px)}
+.pcopy:active{transform:translateY(1px)}
+.phead{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.phead b{font-size:15px;font-weight:900;letter-spacing:.02em}
+.phead .net{font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px;background:var(--mark);color:var(--ink)}
+.pcopy code{font:600 13px/1.35 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;word-break:break-all}
+.picon{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--pencil)}
+.pmsg{font-size:12.5px;font-weight:800;color:var(--blue)}
+.pmsg:empty{display:none}
+.plate.done .pcopy{border-color:var(--blue);background:light-dark(#fffaf4,#3a2b22)}
+.plate.done .picon::before{content:"\ea5e"}
+.plate .qb{min-width:48px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font-weight:800;display:inline-flex;flex-direction:column;gap:2px;align-items:center;justify-content:center;padding:4px 8px;font-size:11px}
+.plate .qb i{font-size:22px}
+@media(max-width:600px){.plate .qb{min-width:52px;padding:4px}.plate .qb span{display:none}}
 .qrbox{grid-column:1/-1;justify-self:start;background:#fff;padding:8px;border-radius:6px;line-height:0}
 .qrbox svg{width:180px;height:180px}
-.sup .warn{font-size:13px;font-weight:700;margin-top:8px;display:flex;gap:6px}
-.sup .ok2{font-size:13px;font-weight:800;color:var(--blue);min-height:18px}
-.sup.test{background:var(--card);color:var(--pencil);border:2px dashed var(--rule)}
-.sup.test::before{display:none}
-@media(max-width:600px){.crow{grid-template-columns:minmax(0,1fr) auto}.crow .qb{grid-column:2}}
+.sup .warn{font-size:13px;font-weight:700;margin:10px 0 0;display:flex;gap:6px}
+.sup .suptest{display:flex;gap:6px;justify-content:center;font-size:13.5px;color:var(--pencil);border:2px dashed var(--rule);border-radius:8px;padding:10px;background:var(--card)}
 /* переключатель языка */
 .langslot{padding-top:22px}
 .langsel{display:inline-flex;gap:8px;align-items:center;color:var(--pencil);font-weight:700}
@@ -909,20 +919,33 @@ function setupAds() {
 
 /* ---------- поддержка проекта ---------- */
 const SUP = C.support || {};
+// «ВАЛЮТА СЕТЬ: адрес, …» → список плашек
+const WALLETS = String(SUP.wallets || '').split(',').map(x => x.trim()).filter(Boolean).map(x => {
+  const i = x.indexOf(':');
+  if (i < 1) return null;
+  const label = x.slice(0, i).trim().replace(/\s+/g, ' '), value = x.slice(i + 1).trim();
+  if (!value) return null;
+  const [cur, ...rest] = label.split(' '), digits = value.replace(/[\s-]/g, '');
+  const card = /^\d{12,19}$/.test(digits);
+  return {label, cur, net: rest.join(' '), card, value: card ? digits : value,
+    shown: card ? `${digits.slice(0, 4)} •••• •••• ${digits.slice(-4)}` : value};
+}).filter(Boolean);
 function supportHTML() {
   const L = o => (o && (o[lang] || o.en)) || '';
-  const wallets = (SUP.crypto || []).filter(w => w && w.address);
-  if (!SUP.jar && !wallets.length) return `<div class="sup test"><h3>${esc(L(SUP.title) || T('supTest'))}</h3><p>${esc(T('supTest'))}</p></div>`;
-  return `<div class="sup"><h3>${esc(L(SUP.title))}</h3>${L(SUP.text) ? `<p>${esc(L(SUP.text))}</p>` : ''}
-    ${SUP.jar ? `<a class="jar" href="${esc(SUP.jar)}" target="_blank" rel="noopener"><i class="ti ti-coin"></i>${esc(T('supJar'))}</a>` : ''}
-    ${wallets.map((w, i) => `<div class="crow"><span><b>${esc(w.label || '')}</b><code>${esc(w.address)}</code></span>
-      <button data-wcopy="${i}"><i class="ti ti-copy"></i>${esc(T('copy'))}</button>
-      ${SUP.qr !== false ? `<button class="qb" data-wqr="${i}" aria-expanded="false"><i class="ti ti-qrcode"></i>${esc(T('supQR'))}</button>` : ''}
-      <div class="qrbox" data-qrbox="${i}" hidden></div></div>`).join('')}
-    ${wallets.length ? `<p class="warn"><i class="ti ti-alert-triangle"></i>${esc(T('supWarn'))}</p><p class="ok2" aria-live="polite"></p>` : ''}</div>`;
+  const head = (SUP.image ? `<img class="pic" src="${esc(SUP.image)}" alt="" width="440" height="692" loading="lazy">` : '')
+    + `<h3 class="feed">${esc(L(SUP.title))}</h3>` + (L(SUP.text) ? `<p>${esc(L(SUP.text))}</p>` : '');
+  if (!WALLETS.length) return `<div class="sup">${head}<p class="suptest"><i class="ti ti-info-circle"></i>${esc(T('supTest'))}</p></div>`;
+  return `<div class="sup">${head}<div class="plates">${WALLETS.map((w, i) => `<div class="plate">
+      <button class="pcopy" data-wcopy="${i}">
+        <span class="phead"><b>${esc(w.cur)}</b>${w.net ? `<span class="net">${esc(w.net)}</span>` : ''}</span>
+        <code>${esc(w.shown)}</code><span class="pmsg" aria-live="polite"></span>
+        <i class="ti ti-copy picon" aria-hidden="true"></i></button>
+      ${SUP.qr !== false && !w.card ? `<button class="qb" data-wqr="${i}" aria-expanded="false" title="${esc(T('supQR'))}"><i class="ti ti-qrcode"></i><span>${esc(T('supQR'))}</span></button>` : ''}
+      <div class="qrbox" data-qrbox="${i}" hidden></div></div>`).join('')}</div>
+    ${WALLETS.some(w => !w.card) ? `<p class="warn"><i class="ti ti-alert-triangle"></i>${esc(T('supWarn'))}</p>` : ''}</div>`;
 }
 function renderSupport() {
-  const on = !!SUP.enabled, views = SUP.views || ['home', 'final'];
+  const on = !!SUP.enabled && (WALLETS.length > 0 || !!S.showTestLink), views = SUP.views || ['home', 'final'];   // без адресов на рабочем сайте блок скрыт
   for (const [v, id] of [['home', 'supHome'], ['final', 'supFinal']]) {
     const el = $(id), show = on && views.includes(v) && st.view === v;
     el.hidden = !show;
@@ -930,20 +953,24 @@ function renderSupport() {
   }
 }
 document.addEventListener('click', async e => {
-  const wallets = (SUP.crypto || []).filter(w => w && w.address);
   const cb = e.target.closest('[data-wcopy]');
   if (cb) {
-    const w = wallets[+cb.dataset.wcopy], box = cb.closest('.sup').querySelector('.ok2');
+    const w = WALLETS[+cb.dataset.wcopy], plate = cb.closest('.plate'), msg = cb.querySelector('.pmsg');
     if (!w) return;
-    box.textContent = (await copyText(w.address)) ? `${T('copied')}: ${w.label}` : T('copyFail');
+    const done = await copyText(w.value);
+    msg.textContent = !done ? T('copyFail') : w.card ? T('copiedCard', {sys: w.label})
+      : w.net ? T('copiedAddr', {cur: w.cur, net: w.net}) : T('copiedAddrOnly', {cur: w.cur});
+    plate.classList.add('done');
+    clearTimeout(plate._t);
+    plate._t = setTimeout(() => { plate.classList.remove('done'); msg.textContent = ''; }, 4000);
     return;
   }
   const qb = e.target.closest('[data-wqr]');
   if (qb) {
-    const i = qb.dataset.wqr, w = wallets[+i], holder = qb.closest('.crow').querySelector('[data-qrbox]');
+    const w = WALLETS[+qb.dataset.wqr], holder = qb.closest('.plate').querySelector('[data-qrbox]');
     if (!w || !holder) return;
     if (holder.hidden && !holder.innerHTML && window.qrcode) {
-      const q = qrcode(0, 'M'); q.addData(w.address); q.make();
+      const q = qrcode(0, 'M'); q.addData(w.value); q.make();
       holder.innerHTML = q.createSvgTag(4, 2);
     }
     holder.hidden = !holder.hidden;

@@ -3,7 +3,7 @@
 
   Этот файл создаёт и дополняет скрипт tools/translate.bat из английских текстов config.js.
   Его можно править руками: исправленный перевод скрипт не перезапишет, пока не
-  поменяется английский оригинал (или пока не запустите translate_all.bat).
+  поменяется английский оригинал (или пока не выберете «Перевести всё заново»).
 
   Разделы каждого языка:
     ui     — тексты интерфейса (ключ → текст). {n}, {name} и т. п. не переводить и не удалять;
@@ -39,10 +39,12 @@ window.APP_LANGS = {
       "copy": "Скопировать",
       "adLabel": "Реклама",
       "adTest": "Тестовый баннер — здесь будет реклама",
-      "supJar": "Банка — для украинских карт",
       "supQR": "QR-код",
       "supWarn": "Отправляйте только в указанной сети — перевод в другой сети может потеряться.",
-      "supTest": "Тестовый блок: укажите банку или адреса кошельков в config.js → support",
+      "supTest": "Тестовый блок: добавь адреса в support.wallets в config.js",
+      "copiedAddr": "Адрес {cur} скопирован · сеть {net}",
+      "copiedAddrOnly": "Адрес {cur} скопирован",
+      "copiedCard": "Номер карты {sys} скопирован",
       "appCopied": "Ссылка на приложение скопирована",
       "appLinkTitle": "Ссылка на приложение",
       "appLinkText": "Без твоих интересов — просто позвать попробовать.",
@@ -282,7 +284,7 @@ window.APP_LANGS = {
       "nostalgia": "ностальгия"   // nostalgia
     },
     "blocks": {
-      "support.title": "Поддержать проект",
+      "support.title": "Покормить разработчика",
       "support.text": "Приложение бесплатное и без регистрации. Если оно вам понравилось — можно угостить автора кофе ☕",
       "feedback.title": "Обратная связь",
       "feedback.text": "Нашли ошибку, не хватает интереса или есть идея? Напишите — всё читаю."
@@ -312,10 +314,12 @@ window.APP_LANGS = {
       "copy": "Скопіювати",
       "adLabel": "Реклама",
       "adTest": "Тестовий банер — тут буде реклама",
-      "supJar": "Банка — для українських карток",
       "supQR": "QR-код",
       "supWarn": "Надсилайте лише в зазначеній мережі — переказ в іншій мережі може загубитися.",
-      "supTest": "Тестовий блок: вкажіть банку або адреси гаманців у config.js → support",
+      "supTest": "Тестовий блок: додай адреси в support.wallets у config.js",
+      "copiedAddr": "Адресу {cur} скопійовано · мережа {net}",
+      "copiedAddrOnly": "Адресу {cur} скопійовано",
+      "copiedCard": "Номер картки {sys} скопійовано",
       "appCopied": "Посилання на застосунок скопійовано",
       "appLinkTitle": "Посилання на застосунок",
       "appLinkText": "Без твоїх інтересів — просто запросити спробувати.",
@@ -555,7 +559,7 @@ window.APP_LANGS = {
       "nostalgia": "ностальгія"   // nostalgia
     },
     "blocks": {
-      "support.title": "Підтримати проєкт",
+      "support.title": "Погодувати розробника",
       "support.text": "Застосунок безкоштовний і без реєстрації. Якщо він вам сподобався — можна пригостити автора кавою ☕",
       "feedback.title": "Зворотний зв'язок",
       "feedback.text": "Знайшли помилку, бракує інтересу чи є ідея? Напишіть — усе читаю."
@@ -585,10 +589,12 @@ window.APP_LANGS = {
       "copy": "Скапіяваць",
       "adLabel": "Рэклама",
       "adTest": "Тэставы банер — тут будзе рэклама",
-      "supJar": "Банка Monobank — для ўкраінскіх картак",
       "supQR": "QR-код",
       "supWarn": "Адпраўляйце толькі ў пазначанай сетцы — перавод у іншай сетцы можа згубіцца.",
-      "supTest": "Тэставы блок: пазначце банку або адрасы кашалькоў у config.js → support",
+      "supTest": "Тэставы блок: дадай адрасы ў support.wallets у config.js",
+      "copiedAddr": "Адрас {cur} скапіяваны · сетка {net}",
+      "copiedAddrOnly": "Адрас {cur} скапіяваны",
+      "copiedCard": "Нумар карткі {sys} скапіяваны",
       "appCopied": "Спасылка на праграму скапіявана",
       "appLinkTitle": "Спасылка на праграму",
       "appLinkText": "Без тваіх інтарэсаў — проста запрасіць паспрабаваць.",
@@ -828,7 +834,7 @@ window.APP_LANGS = {
       "nostalgia": "настальгія"   // nostalgia
     },
     "blocks": {
-      "support.title": "Падтрымаць праект",
+      "support.title": "Пакарміць распрацоўшчыка",
       "support.text": "Праграма бясплатная і без рэгістрацыі. Калі яна вам спадабалася — можна пачаставаць аўтара кавай ☕",
       "feedback.title": "Зваротная сувязь",
       "feedback.text": "Знайшлі памылку, не хапае інтарэсу ці ёсць ідэя? Напішыце — усё чытаю."
@@ -858,10 +864,12 @@ window.APP_LANGS = {
       "copy": "Көшіру",
       "adLabel": "Жарнама",
       "adTest": "Сынақ баннер — мұнда жарнама болады",
-      "supJar": "Monobank банкасы — украин карталары үшін",
       "supQR": "QR-код",
       "supWarn": "Тек көрсетілген желіде жіберіңіз — басқа желідегі аударым жоғалуы мүмкін.",
-      "supTest": "Сынақ блогы: config.js → support ішінде банканы немесе әмиян мекенжайларын көрсетіңіз",
+      "supTest": "Сынақ блогы: мекенжайларды config.js ішіндегі support.wallets-ке қосыңыз",
+      "copiedAddr": "{cur} мекенжайы көшірілді · желі: {net}",
+      "copiedAddrOnly": "{cur} мекенжайы көшірілді",
+      "copiedCard": "{sys} карта нөмірі көшірілді",
       "appCopied": "Қосымшаға сілтеме көшірілді",
       "appLinkTitle": "Қосымшаға сілтеме",
       "appLinkText": "Қызығушылықтарыңызсыз — жай ғана байқап көруге шақыру.",
@@ -1101,7 +1109,7 @@ window.APP_LANGS = {
       "nostalgia": "ностальгия"   // nostalgia
     },
     "blocks": {
-      "support.title": "Жобаны қолдау",
+      "support.title": "Әзірлеушіні тамақтандыру",
       "support.text": "Қосымша тегін әрі тіркелусіз. Ұнаса — авторды бір кесе кофемен сыйлай аласыз ☕",
       "feedback.title": "Кері байланыс",
       "feedback.text": "Қате таптыңыз ба, қызығушылық жетпей ме, әлде идея бар ма? Жазыңыз — бәрін оқимын."
@@ -1131,10 +1139,12 @@ window.APP_LANGS = {
       "copy": "Nusxalash",
       "adLabel": "Reklama",
       "adTest": "Sinov banneri — bu yerda reklama bo‘ladi",
-      "supJar": "Monobank «banka»si — Ukraina kartalari uchun",
       "supQR": "QR-kod",
       "supWarn": "Faqat ko‘rsatilgan tarmoqda yuboring — boshqa tarmoqdagi o‘tkazma yo‘qolishi mumkin.",
-      "supTest": "Sinov bloki: config.js → support ichida banka yoki hamyon manzillarini kiriting",
+      "supTest": "Test bloki: manzillarni config.js dagi support.wallets ga qoʻshing",
+      "copiedAddr": "{cur} manzili nusxalandi · tarmoq: {net}",
+      "copiedAddrOnly": "{cur} manzili nusxalandi",
+      "copiedCard": "{sys} karta raqami nusxalandi",
       "appCopied": "Ilova havolasi nusxalandi",
       "appLinkTitle": "Ilovaga havola",
       "appLinkText": "Qiziqishlaringizsiz — shunchaki sinab ko‘rishga taklif qilish uchun.",
@@ -1374,7 +1384,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgiya"   // nostalgia
     },
     "blocks": {
-      "support.title": "Loyihani qo‘llab-quvvatlash",
+      "support.title": "Dasturchini boqish",
       "support.text": "Ilova bepul va ro‘yxatdan o‘tishsiz. Yoqqan bo‘lsa — muallifni bir chashka qahva bilan siylashingiz mumkin ☕",
       "feedback.title": "Fikr-mulohaza",
       "feedback.text": "Xato topdingizmi, qiziqish yetishmayaptimi yoki g‘oya bormi? Yozing — hammasini o‘qiyman."
@@ -1404,10 +1414,12 @@ window.APP_LANGS = {
       "copy": "Көчүрүү",
       "adLabel": "Жарнама",
       "adTest": "Сыноо баннери — бул жерде жарнама болот",
-      "supJar": "Monobank банкасы — Украина карталары үчүн",
       "supQR": "QR-код",
       "supWarn": "Көрсөтүлгөн тармакта гана жөнөтүңүз — башка тармактагы которуу жоголушу мүмкүн.",
-      "supTest": "Сыноо блогу: config.js → support ичинде банканы же капчык даректерин көрсөтүңүз",
+      "supTest": "Сыноо блогу: даректерди config.js ичиндеги support.wallets'ке кошуңуз",
+      "copiedAddr": "{cur} дареги көчүрүлдү · тармак: {net}",
+      "copiedAddrOnly": "{cur} дареги көчүрүлдү",
+      "copiedCard": "{sys} картасынын номери көчүрүлдү",
       "appCopied": "Колдонмого шилтеме көчүрүлдү",
       "appLinkTitle": "Колдонмого шилтеме",
       "appLinkText": "Кызыкчылыктарыңызсыз — жөн гана сынап көрүүгө чакыруу.",
@@ -1647,7 +1659,7 @@ window.APP_LANGS = {
       "nostalgia": "ностальгия"   // nostalgia
     },
     "blocks": {
-      "support.title": "Долбоорду колдоо",
+      "support.title": "Иштеп чыгуучуну тамактандыруу",
       "support.text": "Колдонмо акысыз жана каттоосуз. Жакса — авторду бир чыны кофе менен сыйлай аласыз ☕",
       "feedback.title": "Пикир билдирүү",
       "feedback.text": "Ката таптыңызбы, кызыкчылык жетишпейби же идея барбы? Жазыңыз — баарын окуйм."
@@ -1677,10 +1689,12 @@ window.APP_LANGS = {
       "copy": "Нусха бардоштан",
       "adLabel": "Реклама",
       "adTest": "Баннери озмоишӣ — ин ҷо реклама мешавад",
-      "supJar": "Бонкаи Monobank — барои кортҳои Украина",
       "supQR": "QR-код",
       "supWarn": "Танҳо дар шабакаи нишондодашуда фиристед — интиқол дар шабакаи дигар метавонад гум шавад.",
-      "supTest": "Блоки озмоишӣ: дар config.js → support бонка ё суроғаҳои ҳамёнро нишон диҳед",
+      "supTest": "Блоки санҷишӣ: суроғаҳоро ба support.wallets дар config.js илова кунед",
+      "copiedAddr": "Суроғаи {cur} нусхабардорӣ шуд · шабака: {net}",
+      "copiedAddrOnly": "Суроғаи {cur} нусхабардорӣ шуд",
+      "copiedCard": "Рақами корти {sys} нусхабардорӣ шуд",
       "appCopied": "Истинод ба барнома нусха бардошта шуд",
       "appLinkTitle": "Истинод ба барнома",
       "appLinkText": "Бе шавқҳои шумо — танҳо барои даъват ба санҷидан.",
@@ -1920,7 +1934,7 @@ window.APP_LANGS = {
       "nostalgia": "ностальгия"   // nostalgia
     },
     "blocks": {
-      "support.title": "Дастгирии лоиҳа",
+      "support.title": "Таҳиягарро хӯрок диҳед",
       "support.text": "Барнома ройгон ва бе бақайдгирӣ аст. Агар ба шумо писанд омад — метавонед муаллифро бо як пиёла қаҳва сийлед ☕",
       "feedback.title": "Алоқаи бозгашт",
       "feedback.text": "Хато ёфтед, ягон шавқ намерасад ё ғоя доред? Нависед — ҳамаашро мехонам."
@@ -1950,10 +1964,12 @@ window.APP_LANGS = {
       "copy": "Göçür",
       "adLabel": "Mahabat",
       "adTest": "Synag banneri — bu ýerde mahabat bolar",
-      "supJar": "Monobank «bankasy» — Ukraina kartlary üçin",
       "supQR": "QR-kod",
       "supWarn": "Diňe görkezilen torda iberiň — başga tordaky geçirim ýitip biler.",
-      "supTest": "Synag bölümi: config.js → support içinde bankany ýa-da gapjyk salgylaryny görkeziň",
+      "supTest": "Synag bölümi: salgylary config.js-däki support.wallets-e goşuň",
+      "copiedAddr": "{cur} salgysy göçürildi · tor: {net}",
+      "copiedAddrOnly": "{cur} salgysy göçürildi",
+      "copiedCard": "{sys} kartyň belgisi göçürildi",
       "appCopied": "Programmanyň salgysy göçürildi",
       "appLinkTitle": "Programmanyň salgysy",
       "appLinkText": "Gyzyklanmalaryňyzsyz — diňe synap görmäge çagyrmak üçin.",
@@ -2193,7 +2209,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgiýa"   // nostalgia
     },
     "blocks": {
-      "support.title": "Taslamany goldamak",
+      "support.title": "Döredijini iýmitlendiriň",
       "support.text": "Programma mugt we hasaba alynmazdan işleýär. Halan bolsaňyz — awtory bir käse kofe bilen hezzetläp bilersiňiz ☕",
       "feedback.title": "Pikir alyşmak",
       "feedback.text": "Ýalňyş tapdyňyzmy, gyzyklanma ýetmeýärmi ýa-da pikiriňiz barmy? Ýazyň — hemmesini okaýaryn."
@@ -2223,10 +2239,12 @@ window.APP_LANGS = {
       "copy": "Kopyala",
       "adLabel": "Reklam",
       "adTest": "Test banneri — burada reklam olacaq",
-      "supJar": "Monobank «bankası» — Ukrayna kartları üçün",
       "supQR": "QR-kod",
       "supWarn": "Yalnız göstərilən şəbəkədə göndərin — başqa şəbəkədəki köçürmə itə bilər.",
-      "supTest": "Test bloku: config.js → support daxilində banka və ya pul kisəsi ünvanlarını göstərin",
+      "supTest": "Test bloku: ünvanları config.js-də support.wallets-ə əlavə et",
+      "copiedAddr": "{cur} ünvanı kopyalandı · şəbəkə: {net}",
+      "copiedAddrOnly": "{cur} ünvanı kopyalandı",
+      "copiedCard": "{sys} kart nömrəsi kopyalandı",
       "appCopied": "Tətbiqin linki kopyalandı",
       "appLinkTitle": "Tətbiqə link",
       "appLinkText": "Maraqların olmadan — sadəcə yoxlamağa dəvət etmək üçün.",
@@ -2466,7 +2484,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalji"   // nostalgia
     },
     "blocks": {
-      "support.title": "Layihəni dəstəklə",
+      "support.title": "Tərtibatçını yedizdir",
       "support.text": "Tətbiq pulsuzdur və qeydiyyatsızdır. Xoşunuza gəldisə — müəllifə bir fincan qəhvə ısmarlaya bilərsiniz ☕",
       "feedback.title": "Əks əlaqə",
       "feedback.text": "Səhv tapdınız, maraq çatışmır və ya ideyanız var? Yazın — hamısını oxuyuram."
@@ -2496,10 +2514,12 @@ window.APP_LANGS = {
       "copy": "Պատճենել",
       "adLabel": "Գովազդ",
       "adTest": "Փորձնական բաններ — այստեղ գովազդ կլինի",
-      "supJar": "Monobank «բանկա» — ուկրաինական քարտերի համար",
       "supQR": "QR կոդ",
       "supWarn": "Ուղարկեք միայն նշված ցանցով — այլ ցանցով փոխանցումը կարող է կորչել։",
-      "supTest": "Փորձնական բլոկ․ նշեք բանկան կամ դրամապանակների հասցեները config.js → support-ում",
+      "supTest": "Փորձնական բլոկ․ ավելացրու հասցեները config.js-ի support.wallets-ում",
+      "copiedAddr": "{cur} հասցեն պատճենվեց · ցանց՝ {net}",
+      "copiedAddrOnly": "{cur} հասցեն պատճենվեց",
+      "copiedCard": "{sys} քարտի համարը պատճենվեց",
       "appCopied": "Հավելվածի հղումը պատճենված է",
       "appLinkTitle": "Հղում հավելվածին",
       "appLinkText": "Առանց քո հետաքրքրությունների — պարզապես փորձելու հրավեր։",
@@ -2739,7 +2759,7 @@ window.APP_LANGS = {
       "nostalgia": "նոստալգիա"   // nostalgia
     },
     "blocks": {
-      "support.title": "Աջակցել նախագծին",
+      "support.title": "Կերակրիր ծրագրավորողին",
       "support.text": "Հավելվածն անվճար է և առանց գրանցման։ Եթե դուր եկավ՝ կարող եք հեղինակին մի բաժակ սուրճ հյուրասիրել ☕",
       "feedback.title": "Հետադարձ կապ",
       "feedback.text": "Սխա՞լ եք գտել, հետաքրքրությո՞ւն է պակասում, թե՞ գաղափար ունեք։ Գրեք՝ ամեն ինչ կարդում եմ։"
@@ -2769,10 +2789,12 @@ window.APP_LANGS = {
       "copy": "კოპირება",
       "adLabel": "რეკლამა",
       "adTest": "სატესტო ბანერი — აქ იქნება რეკლამა",
-      "supJar": "Monobank-ის «ქილა» — უკრაინული ბარათებისთვის",
       "supQR": "QR კოდი",
       "supWarn": "გაგზავნეთ მხოლოდ მითითებულ ქსელში — სხვა ქსელში გადარიცხვა შეიძლება დაიკარგოს.",
-      "supTest": "სატესტო ბლოკი: მიუთითეთ ქილა ან საფულის მისამართები config.js → support-ში",
+      "supTest": "სატესტო ბლოკი: დაამატე მისამართები config.js-ში, support.wallets-ში",
+      "copiedAddr": "{cur} მისამართი დაკოპირდა · ქსელი: {net}",
+      "copiedAddrOnly": "{cur} მისამართი დაკოპირდა",
+      "copiedCard": "{sys} ბარათის ნომერი დაკოპირდა",
       "appCopied": "აპის ბმული დაკოპირდა",
       "appLinkTitle": "ბმული აპზე",
       "appLinkText": "შენი ინტერესების გარეშე — უბრალოდ მოსასინჯად მოსაწვევად.",
@@ -3012,7 +3034,7 @@ window.APP_LANGS = {
       "nostalgia": "ნოსტალგია"   // nostalgia
     },
     "blocks": {
-      "support.title": "პროექტის მხარდაჭერა",
+      "support.title": "გამოკვებე დეველოპერი",
       "support.text": "აპი უფასოა და რეგისტრაციის გარეშე. თუ მოგეწონათ — შეგიძლიათ ავტორს ყავა დაალევინოთ ☕",
       "feedback.title": "უკუკავშირი",
       "feedback.text": "იპოვეთ შეცდომა, აკლია ინტერესი ან გაქვთ იდეა? მომწერეთ — ყველაფერს ვკითხულობ."
@@ -3042,10 +3064,12 @@ window.APP_LANGS = {
       "copy": "Copiază",
       "adLabel": "Publicitate",
       "adTest": "Banner de test — aici va fi publicitate",
-      "supJar": "Borcan Monobank — pentru carduri ucrainene",
       "supQR": "Cod QR",
       "supWarn": "Trimiteți doar în rețeaua indicată — un transfer în altă rețea se poate pierde.",
-      "supTest": "Bloc de test: adăugați un borcan sau adrese de portofel în config.js → support",
+      "supTest": "Bloc de test: adaugă adresele în support.wallets din config.js",
+      "copiedAddr": "Adresa {cur} a fost copiată · rețeaua {net}",
+      "copiedAddrOnly": "Adresa {cur} a fost copiată",
+      "copiedCard": "Numărul cardului {sys} a fost copiat",
       "appCopied": "Linkul aplicației a fost copiat",
       "appLinkTitle": "Link către aplicație",
       "appLinkText": "Fără interesele tale — doar ca să inviți pe cineva să încerce.",
@@ -3285,7 +3309,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgie"   // nostalgia
     },
     "blocks": {
-      "support.title": "Susține proiectul",
+      "support.title": "Hrănește dezvoltatorul",
       "support.text": "Aplicația e gratuită și fără înregistrare. Dacă v-a plăcut, îi puteți face autorului cinste cu o cafea ☕",
       "feedback.title": "Feedback",
       "feedback.text": "Ai găsit o greșeală, lipsește un interes sau ai o idee? Scrie-mi — citesc tot."
@@ -3315,10 +3339,12 @@ window.APP_LANGS = {
       "copy": "Kopijuoti",
       "adLabel": "Reklama",
       "adTest": "Bandomoji reklamjuostė — čia bus reklama",
-      "supJar": "Monobank „stiklainis“ — Ukrainos kortelėms",
       "supQR": "QR kodas",
       "supWarn": "Siųskite tik nurodytu tinklu — pervedimas kitu tinklu gali dingti.",
-      "supTest": "Bandomasis blokas: nurodykite stiklainį arba piniginių adresus config.js → support",
+      "supTest": "Bandomasis blokas: įrašyk adresus į support.wallets faile config.js",
+      "copiedAddr": "{cur} adresas nukopijuotas · tinklas {net}",
+      "copiedAddrOnly": "{cur} adresas nukopijuotas",
+      "copiedCard": "{sys} kortelės numeris nukopijuotas",
       "appCopied": "Programėlės nuoroda nukopijuota",
       "appLinkTitle": "Nuoroda į programėlę",
       "appLinkText": "Be tavo pomėgių — tiesiog pakviesti išbandyti.",
@@ -3558,7 +3584,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgija"   // nostalgia
     },
     "blocks": {
-      "support.title": "Paremti projektą",
+      "support.title": "Pamaitink kūrėją",
       "support.text": "Programėlė nemokama ir be registracijos. Jei patiko — galite autoriui nupirkti kavos ☕",
       "feedback.title": "Atsiliepimai",
       "feedback.text": "Radote klaidą, trūksta pomėgio ar turite idėją? Parašykite — viską perskaitau."
@@ -3588,10 +3614,12 @@ window.APP_LANGS = {
       "copy": "Kopēt",
       "adLabel": "Reklāma",
       "adTest": "Testa baneris — šeit būs reklāma",
-      "supJar": "Monobank «burka» — Ukrainas kartēm",
       "supQR": "QR kods",
       "supWarn": "Sūtiet tikai norādītajā tīklā — pārskaitījums citā tīklā var pazust.",
-      "supTest": "Testa bloks: norādiet burku vai maku adreses config.js → support",
+      "supTest": "Testa bloks: pievieno adreses support.wallets failā config.js",
+      "copiedAddr": "{cur} adrese nokopēta · tīkls {net}",
+      "copiedAddrOnly": "{cur} adrese nokopēta",
+      "copiedCard": "{sys} kartes numurs nokopēts",
       "appCopied": "Lietotnes saite nokopēta",
       "appLinkTitle": "Saite uz lietotni",
       "appLinkText": "Bez tavām interesēm — vienkārši uzaicināt izmēģināt.",
@@ -3831,7 +3859,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalģija"   // nostalgia
     },
     "blocks": {
-      "support.title": "Atbalstīt projektu",
+      "support.title": "Pabaro izstrādātāju",
       "support.text": "Lietotne ir bezmaksas un bez reģistrācijas. Ja tā patika — varat autoru pacienāt ar kafiju ☕",
       "feedback.title": "Atsauksmes",
       "feedback.text": "Atradāt kļūdu, trūkst intereses vai ir ideja? Uzrakstiet — es visu izlasu."
@@ -3861,10 +3889,12 @@ window.APP_LANGS = {
       "copy": "Kopeeri",
       "adLabel": "Reklaam",
       "adTest": "Testbänner — siia tuleb reklaam",
-      "supJar": "Monobanki purk — Ukraina kaartidele",
       "supQR": "QR-kood",
       "supWarn": "Saatke ainult märgitud võrgus — teises võrgus tehtud ülekanne võib kaduma minna.",
-      "supTest": "Testplokk: lisage purk või rahakoti aadressid failis config.js → support",
+      "supTest": "Testplokk: lisa aadressid config.js-is väljale support.wallets",
+      "copiedAddr": "{cur} aadress kopeeritud · võrk {net}",
+      "copiedAddrOnly": "{cur} aadress kopeeritud",
+      "copiedCard": "{sys} kaardi number kopeeritud",
       "appCopied": "Rakenduse link kopeeritud",
       "appLinkTitle": "Link rakendusele",
       "appLinkText": "Ilma sinu huvideta — lihtsalt kutsuda proovima.",
@@ -4104,7 +4134,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgia"   // nostalgia
     },
     "blocks": {
-      "support.title": "Toeta projekti",
+      "support.title": "Toida arendajat",
       "support.text": "Rakendus on tasuta ja registreerimiseta. Kui see meeldis, võite autorile kohvi välja teha ☕",
       "feedback.title": "Tagasiside",
       "feedback.text": "Leidsid vea, mõni huvi on puudu või on idee? Kirjuta — loen kõike."
@@ -4134,10 +4164,12 @@ window.APP_LANGS = {
       "copy": "Copier",
       "adLabel": "Publicité",
       "adTest": "Bannière de test — votre publicité ici",
-      "supJar": "Cagnotte Monobank — pour les cartes ukrainiennes",
       "supQR": "Code QR",
       "supWarn": "Envoyez uniquement sur le réseau indiqué — un transfert sur un autre réseau peut être perdu.",
-      "supTest": "Bloc de test : ajoutez une cagnotte ou des adresses de portefeuille dans config.js → support",
+      "supTest": "Bloc de test : ajoute les adresses dans support.wallets de config.js",
+      "copiedAddr": "Adresse {cur} copiée · réseau {net}",
+      "copiedAddrOnly": "Adresse {cur} copiée",
+      "copiedCard": "Numéro de carte {sys} copié",
       "appCopied": "Lien de l'appli copié",
       "appLinkTitle": "Lien vers l'appli",
       "appLinkText": "Sans tes intérêts — juste pour inviter quelqu'un à essayer.",
@@ -4377,7 +4409,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgie"   // nostalgia
     },
     "blocks": {
-      "support.title": "Soutenir le projet",
+      "support.title": "Nourrir le développeur",
       "support.text": "L'appli est gratuite et sans inscription. Si elle vous a plu, vous pouvez offrir un café à l'auteur ☕",
       "feedback.title": "Vos retours",
       "feedback.text": "Un bug, un intérêt qui manque ou une idée ? Écrivez-moi — je lis tout."
@@ -4407,10 +4439,12 @@ window.APP_LANGS = {
       "copy": "Copiar",
       "adLabel": "Publicidad",
       "adTest": "Banner de prueba — aquí irá la publicidad",
-      "supJar": "Hucha de Monobank — para tarjetas ucranianas",
       "supQR": "Código QR",
       "supWarn": "Envía solo en la red indicada — una transferencia en otra red puede perderse.",
-      "supTest": "Bloque de prueba: añade una hucha o direcciones de monedero en config.js → support",
+      "supTest": "Bloque de prueba: añade las direcciones en support.wallets de config.js",
+      "copiedAddr": "Dirección {cur} copiada · red {net}",
+      "copiedAddrOnly": "Dirección {cur} copiada",
+      "copiedCard": "Número de tarjeta {sys} copiado",
       "appCopied": "Enlace de la app copiado",
       "appLinkTitle": "Enlace a la app",
       "appLinkText": "Sin tus intereses — solo para invitar a alguien a probarla.",
@@ -4650,7 +4684,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgia"   // nostalgia
     },
     "blocks": {
-      "support.title": "Apoyar el proyecto",
+      "support.title": "Alimenta al desarrollador",
       "support.text": "La app es gratuita y sin registro. Si te ha gustado, puedes invitar al autor a un café ☕",
       "feedback.title": "Comentarios",
       "feedback.text": "¿Encontraste un error, falta algún interés o tienes una idea? Escríbeme — lo leo todo."
@@ -4680,10 +4714,12 @@ window.APP_LANGS = {
       "copy": "Kopieren",
       "adLabel": "Anzeige",
       "adTest": "Testbanner — hier erscheint Werbung",
-      "supJar": "Monobank-Spendenglas — für ukrainische Karten",
       "supQR": "QR-Code",
       "supWarn": "Nur im angegebenen Netzwerk senden — eine Überweisung in einem anderen Netzwerk kann verloren gehen.",
-      "supTest": "Testblock: Spendenglas oder Wallet-Adressen in config.js → support eintragen",
+      "supTest": "Testblock: Adressen in config.js unter support.wallets eintragen",
+      "copiedAddr": "{cur}-Adresse kopiert · Netzwerk {net}",
+      "copiedAddrOnly": "{cur}-Adresse kopiert",
+      "copiedCard": "{sys}-Kartennummer kopiert",
       "appCopied": "App-Link kopiert",
       "appLinkTitle": "Link zur App",
       "appLinkText": "Ohne deine Interessen — nur, um jemanden zum Ausprobieren einzuladen.",
@@ -4923,7 +4959,7 @@ window.APP_LANGS = {
       "nostalgia": "Nostalgie"   // nostalgia
     },
     "blocks": {
-      "support.title": "Projekt unterstützen",
+      "support.title": "Füttere den Entwickler",
       "support.text": "Die App ist kostenlos und ohne Anmeldung. Wenn sie dir gefällt, kannst du dem Autor einen Kaffee spendieren ☕",
       "feedback.title": "Feedback",
       "feedback.text": "Fehler gefunden, fehlt ein Interesse oder hast du eine Idee? Schreib mir — ich lese alles."
@@ -4953,10 +4989,12 @@ window.APP_LANGS = {
       "copy": "Kopiuj",
       "adLabel": "Reklama",
       "adTest": "Baner testowy — tu będzie reklama",
-      "supJar": "Słoik Monobank — dla kart ukraińskich",
       "supQR": "Kod QR",
       "supWarn": "Wysyłaj tylko w podanej sieci — przelew w innej sieci może przepaść.",
-      "supTest": "Blok testowy: dodaj słoik lub adresy portfeli w config.js → support",
+      "supTest": "Blok testowy: dodaj adresy w support.wallets w config.js",
+      "copiedAddr": "Adres {cur} skopiowany · sieć {net}",
+      "copiedAddrOnly": "Adres {cur} skopiowany",
+      "copiedCard": "Numer karty {sys} skopiowany",
       "appCopied": "Link do aplikacji skopiowany",
       "appLinkTitle": "Link do aplikacji",
       "appLinkText": "Bez twoich zainteresowań — po prostu zaproś kogoś, by spróbował.",
@@ -5196,7 +5234,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgia"   // nostalgia
     },
     "blocks": {
-      "support.title": "Wesprzyj projekt",
+      "support.title": "Nakarm twórcę",
       "support.text": "Aplikacja jest darmowa i bez rejestracji. Jeśli ci się spodobała, możesz postawić autorowi kawę ☕",
       "feedback.title": "Opinie",
       "feedback.text": "Błąd, brakujące zainteresowanie albo pomysł? Napisz — czytam wszystko."
@@ -5226,10 +5264,12 @@ window.APP_LANGS = {
       "copy": "Kopiera",
       "adLabel": "Annons",
       "adTest": "Testbanner — här visas annonsen",
-      "supJar": "Monobank-burk — för ukrainska kort",
       "supQR": "QR-kod",
       "supWarn": "Skicka bara i det angivna nätverket — en överföring i ett annat nätverk kan gå förlorad.",
-      "supTest": "Testblock: lägg till en burk eller plånboksadresser i config.js → support",
+      "supTest": "Testblock: lägg till adresser i support.wallets i config.js",
+      "copiedAddr": "{cur}-adress kopierad · nätverk {net}",
+      "copiedAddrOnly": "{cur}-adress kopierad",
+      "copiedCard": "{sys}-kortnummer kopierat",
       "appCopied": "Appens länk kopierad",
       "appLinkTitle": "Länk till appen",
       "appLinkText": "Utan dina intressen — bara för att bjuda in någon att testa.",
@@ -5469,7 +5509,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgi"   // nostalgia
     },
     "blocks": {
-      "support.title": "Stöd projektet",
+      "support.title": "Mata utvecklaren",
       "support.text": "Appen är gratis och utan registrering. Om du gillade den kan du bjuda skaparen på en kaffe ☕",
       "feedback.title": "Feedback",
       "feedback.text": "Hittat ett fel, saknas ett intresse eller har du en idé? Skriv till mig — jag läser allt."
@@ -5499,10 +5539,12 @@ window.APP_LANGS = {
       "copy": "Kopier",
       "adLabel": "Annonse",
       "adTest": "Testbanner — her kommer reklamen",
-      "supJar": "Monobank-krukke — for ukrainske kort",
       "supQR": "QR-kode",
       "supWarn": "Send bare i det angitte nettverket — en overføring i et annet nettverk kan gå tapt.",
-      "supTest": "Testblokk: legg inn en krukke eller lommebokadresser i config.js → support",
+      "supTest": "Testblokk: legg til adresser i support.wallets i config.js",
+      "copiedAddr": "{cur}-adresse kopiert · nettverk {net}",
+      "copiedAddrOnly": "{cur}-adresse kopiert",
+      "copiedCard": "{sys}-kortnummer kopiert",
       "appCopied": "Lenken til appen er kopiert",
       "appLinkTitle": "Lenke til appen",
       "appLinkText": "Uten interessene dine — bare for å invitere noen til å prøve.",
@@ -5742,7 +5784,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgi"   // nostalgia
     },
     "blocks": {
-      "support.title": "Støtt prosjektet",
+      "support.title": "Mat utvikleren",
       "support.text": "Appen er gratis og uten registrering. Liker du den, kan du spandere en kaffe på utvikleren ☕",
       "feedback.title": "Tilbakemelding",
       "feedback.text": "Funnet en feil, mangler en interesse eller har du en idé? Skriv til meg — jeg leser alt."
@@ -5772,10 +5814,12 @@ window.APP_LANGS = {
       "copy": "Kopiér",
       "adLabel": "Annonce",
       "adTest": "Testbanner — her kommer reklamen",
-      "supJar": "Monobank-krukke — til ukrainske kort",
       "supQR": "QR-kode",
       "supWarn": "Send kun i det angivne netværk — en overførsel i et andet netværk kan gå tabt.",
-      "supTest": "Testblok: tilføj en krukke eller wallet-adresser i config.js → support",
+      "supTest": "Testblok: tilføj adresser i support.wallets i config.js",
+      "copiedAddr": "{cur}-adresse kopieret · netværk {net}",
+      "copiedAddrOnly": "{cur}-adresse kopieret",
+      "copiedCard": "{sys}-kortnummer kopieret",
       "appCopied": "Linket til appen er kopieret",
       "appLinkTitle": "Link til appen",
       "appLinkText": "Uden dine interesser — bare for at invitere nogen til at prøve.",
@@ -6015,7 +6059,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgi"   // nostalgia
     },
     "blocks": {
-      "support.title": "Støt projektet",
+      "support.title": "Fodr udvikleren",
       "support.text": "Appen er gratis og uden registrering. Hvis du kan lide den, kan du give udvikleren en kop kaffe ☕",
       "feedback.title": "Feedback",
       "feedback.text": "Fundet en fejl, mangler en interesse, eller har du en idé? Skriv til mig — jeg læser alt."
@@ -6045,10 +6089,12 @@ window.APP_LANGS = {
       "copy": "Copia",
       "adLabel": "Pubblicità",
       "adTest": "Banner di prova — qui ci sarà la pubblicità",
-      "supJar": "Salvadanaio Monobank — per carte ucraine",
       "supQR": "Codice QR",
       "supWarn": "Invia solo sulla rete indicata — un trasferimento su un'altra rete può andare perso.",
-      "supTest": "Blocco di prova: aggiungi un salvadanaio o indirizzi di wallet in config.js → support",
+      "supTest": "Blocco di prova: aggiungi gli indirizzi in support.wallets di config.js",
+      "copiedAddr": "Indirizzo {cur} copiato · rete {net}",
+      "copiedAddrOnly": "Indirizzo {cur} copiato",
+      "copiedCard": "Numero di carta {sys} copiato",
       "appCopied": "Link dell'app copiato",
       "appLinkTitle": "Link all'app",
       "appLinkText": "Senza i tuoi interessi — solo per invitare qualcuno a provarla.",
@@ -6288,7 +6334,7 @@ window.APP_LANGS = {
       "nostalgia": "nostalgia"   // nostalgia
     },
     "blocks": {
-      "support.title": "Sostieni il progetto",
+      "support.title": "Sfama lo sviluppatore",
       "support.text": "L'app è gratuita e senza registrazione. Se ti è piaciuta, puoi offrire un caffè all'autore ☕",
       "feedback.title": "Il tuo parere",
       "feedback.text": "Hai trovato un errore, manca un interesse o hai un'idea? Scrivimi — leggo tutto."
@@ -6318,10 +6364,12 @@ window.APP_LANGS = {
       "copy": "Másolás",
       "adLabel": "Hirdetés",
       "adTest": "Tesztbanner — itt lesz a hirdetés",
-      "supJar": "Monobank-persely — ukrán kártyákhoz",
       "supQR": "QR-kód",
       "supWarn": "Csak a megadott hálózaton küldd — egy másik hálózaton indított utalás elveszhet.",
-      "supTest": "Tesztblokk: add meg a perselyt vagy a tárcacímeket a config.js → support részben",
+      "supTest": "Tesztblokk: add meg a címeket a config.js support.wallets mezőjében",
+      "copiedAddr": "{cur}-cím kimásolva · hálózat: {net}",
+      "copiedAddrOnly": "{cur}-cím kimásolva",
+      "copiedCard": "{sys} kártyaszám kimásolva",
       "appCopied": "Az alkalmazás linkje másolva",
       "appLinkTitle": "Link az alkalmazáshoz",
       "appLinkText": "Az érdeklődéseid nélkül — csak hogy meghívj valakit kipróbálni.",
@@ -6561,7 +6609,7 @@ window.APP_LANGS = {
       "nostalgia": "nosztalgia"   // nostalgia
     },
     "blocks": {
-      "support.title": "Támogasd a projektet",
+      "support.title": "Etesd meg a fejlesztőt",
       "support.text": "Az alkalmazás ingyenes és regisztráció nélküli. Ha tetszett, meghívhatod a készítőt egy kávéra ☕",
       "feedback.title": "Visszajelzés",
       "feedback.text": "Hibát találtál, hiányzik egy érdeklődés, vagy van egy ötleted? Írj nekem — mindent elolvasok."
@@ -6591,10 +6639,12 @@ window.APP_LANGS = {
       "copy": "Копирай",
       "adLabel": "Реклама",
       "adTest": "Тестов банер — тук ще има реклама",
-      "supJar": "Буркан в Monobank — за украински карти",
       "supQR": "QR код",
       "supWarn": "Изпращайте само в посочената мрежа — превод в друга мрежа може да се загуби.",
-      "supTest": "Тестов блок: добавете буркан или адреси на портфейли в config.js → support",
+      "supTest": "Тестов блок: добави адресите в support.wallets в config.js",
+      "copiedAddr": "Адресът за {cur} е копиран · мрежа {net}",
+      "copiedAddrOnly": "Адресът за {cur} е копиран",
+      "copiedCard": "Номерът на картата {sys} е копиран",
       "appCopied": "Линкът към приложението е копиран",
       "appLinkTitle": "Линк към приложението",
       "appLinkText": "Без твоите интереси — просто да поканиш някого да опита.",
@@ -6834,7 +6884,7 @@ window.APP_LANGS = {
       "nostalgia": "носталгия"   // nostalgia
     },
     "blocks": {
-      "support.title": "Подкрепи проекта",
+      "support.title": "Нахрани разработчика",
       "support.text": "Приложението е безплатно и без регистрация. Ако ти е харесало, можеш да почерпиш автора с кафе ☕",
       "feedback.title": "Обратна връзка",
       "feedback.text": "Намери грешка, липсва интерес или имаш идея? Пиши ми — чета всичко."

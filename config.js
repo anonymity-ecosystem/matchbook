@@ -29,7 +29,7 @@ window.APP_CONFIG = {
     // и создаются скриптом tools/translate.bat. Чтобы добавить язык — допишите его код сюда и запустите скрипт.
     // Язык выбирается автоматически по языку системы; если его нет в списке — fallbackLang.
     languages: ["ru", "uk", "en", "be", "kk", "uz", "ky", "tg", "tk", "az", "hy", "ka", "ro", "lt", "lv", "et", "fr", "es", "de", "pl", "sv", "nb", "da", "it", "hu", "bg"],
-    fallbackLang: "en",        // если язык браузера не поддерживается
+    fallbackLang: "ru",        // если язык браузера не поддерживается
     baseUrl: "",               // адрес сайта для ссылок. Пусто = адрес, с которого открыт сайт (обычно так и оставить)
     linkVersion: 1,            // версия формата ссылки
     maxSearchResults: 24,
@@ -76,22 +76,26 @@ window.APP_CONFIG = {
   },
 
   /*
-    Блок «Поддержать проект» — на стартовом экране и на экране после теста.
-    enabled: false — блока нет.
-    Если не задано ни jar, ни ни одного address — показывается тестовая заглушка.
-    crypto: любое количество кошельков. label — как подписать (обязательно с сетью!),
-    address — адрес кошелька. Пустой address — строка не показывается.
+    Поддержка — блок «Покормить разработчика» на стартовом экране и после теста:
+    картинка → заголовок → текст → плашки с адресами (нажатие копирует адрес).
+
+    wallets — адреса в ОДНУ строку через запятую, каждый в виде «ВАЛЮТА СЕТЬ: адрес».
+      Первое слово — валюта, остальное — сеть (её можно не писать).
+      Пример: "USDT TON: UQAbc…, USDT TRC20: TXyz…, BTC: bc1q…"
+      Номер карты тоже можно: "Visa: 4441 1111 2222 3333" — на сайте он будет частично
+      скрыт (4441 •••• •••• 3333), а копироваться будет целиком.
+      Пустая строка — вместо плашек тестовая подсказка.
+    image — картинка над заголовком (файл рядом с index.html); "" — без картинки.
+    qr — кнопка «QR-код» у криптоадресов.
+    title, text — на английском, переводы делает скрипт перевода. text "" — без текста.
   */
   support: {
-    enabled: false,                    // true — показать блок (сначала впишите jar и/или адреса ниже)
+    enabled: true,
     views: ["home", "final"],          // где показывать: "home" — старт, "final" — после теста
-    jar: "",                           // ссылка на банку, напр. "https://send.monobank.ua/jar/XXXX"
-    crypto: [
-      { label: "USDT · TON", address: "" },
-      { label: "USDT · TRON (TRC-20)", address: "" }
-    ],
-    qr: true,                          // кнопка «QR-код» у каждого адреса
-    title: "Support the project",
+    wallets: "Tron: THYFmkdTg1gv29WfKFHDkoXEwmVoA8vJws, Ξ EVM: 0xf78619798ef9165a45b17a0b70e23bad304808c4, ◎ Solana: 5sJQdRNp7oKFd1JEp8s4P4VfpAy4tYe19TUe9AJhCEnN, ₿ Bitcoin: bc1qkmdy56ghrmpvaegjrpj2kee3ck2ym93q6catxr, Ł Litecoin ltc1qfmr8ss3c0rsge9tmx7755nxynp8ktrvpn07pj6",
+    image: "support.webp",
+    qr: true,
+    title: "Feed the developer",
     text: "The app is free and needs no sign-up. If you liked it, you can buy the author a coffee ☕"
   },
 
@@ -333,10 +337,12 @@ window.APP_CONFIG = {
     copy: "Copy",
     adLabel: "Ad",
     adTest: "Test banner — your ad goes here",
-    supJar: "Monobank jar — for Ukrainian cards",
     supQR: "QR code",
     supWarn: "Send only on the network shown — a transfer on another network may be lost.",
-    supTest: "Test block: add a jar link or wallet addresses in config.js → support",
+    supTest: "Test block: add addresses to support.wallets in config.js",
+    copiedAddr: "{cur} address copied · {net} network",
+    copiedAddrOnly: "{cur} address copied",
+    copiedCard: "{sys} card number copied",
     appCopied: "App link copied",
     appLinkTitle: "Link to the app",
     appLinkText: "Without your interests — just to invite someone to try.",
