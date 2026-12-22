@@ -1,10 +1,31 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Совпадём?</title>
-<meta name="claude:search" content="Мини-приложение для сравнения интересов в стиле уютного блокнота на желтоватой бумаге в линейку: человек листает категории, отмечая подкатегории, как пункты списка, выделенные маркером, а прогресс показан закладками блокнота. Потом он делится ссылкой со своим выбором, и второй человек видит общие интересы. Похоже на тест совместимости или анкету знакомств по интересам.">
+<title>Do we match? — find shared interests with a friend</title>
+<meta name="description" content="Free mini-app to find shared interests with a friend, partner or new acquaintance. Pick your hobbies in 12 categories, send a link and see what you have in common. No sign-up, no servers, 26 languages.">
+<meta name="keywords" content="shared interests, common interests, hobby match, interests test, compatibility test, find common hobbies, friends, couples, совпадение интересов, общие интересы">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://anonymity-ecosystem.github.io/matchbook/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#5c3b2d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Do we match? · Совпадём?">
+<meta property="og:title" content="Do we match? — find shared interests with a friend">
+<meta property="og:description" content="Pick your hobbies, send the link and see what you have in common. Free, no sign-up, 26 languages.">
+<meta property="og:url" content="https://anonymity-ecosystem.github.io/matchbook/">
+<meta property="og:image" content="https://anonymity-ecosystem.github.io/matchbook/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Do we match? — find shared interests with a friend">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Do we match? — find shared interests with a friend">
+<meta name="twitter:description" content="Pick your hobbies, send the link and see what you have in common.">
+<meta name="twitter:image" content="https://anonymity-ecosystem.github.io/matchbook/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Do we match?","alternateName":"Совпадём?","url":"https://anonymity-ecosystem.github.io/matchbook/","description":"Free mini-app to find shared interests with a friend: pick hobbies in 12 categories, send a link and see what you have in common.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":["en","ru","uk","be","kk","uz","ky","tg","tk","az","hy","ka","ro","lt","lv","et","fr","es","de","pl","sv","nb","da","it","hu","bg"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -132,6 +153,7 @@ button{cursor:pointer}
 .big.pulse{animation:pulse 1.4s ease-in-out infinite}
 .hint{font-size:15px;color:var(--pencil);margin:10px 0 0}
 .sec{padding-top:34px}
+.about p{font-size:15px;line-height:1.55;color:var(--pencil);margin:10px 0 0;max-width:70ch}
 .sec h2{font-size:36px;margin-bottom:10px}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tag{background:none;border:0;padding:2px 4px;border-radius:6px;color:var(--pencil);font-size:13px}
@@ -176,6 +198,13 @@ button.mchip:hover{text-decoration:line-through;text-decoration-color:var(--cora
   <h2 id="picksTitle"></h2>
   <div class="mlist" id="picksList"></div>
   <button class="btn reset" id="resetBtn"><i class="ti ti-eraser"></i><span></span></button>
+ </section>
+ <section class="wrap sec about" id="about">
+  <h2 id="aboutTitle">About “Do we match?”</h2>
+  <div id="aboutText">
+   <p>Do we match? is a free mini-app for finding shared interests with a friend, partner or new acquaintance. Pick your hobbies and interests across 12 categories — music, games, movies, TV series, books, science, sports, going out, lifestyle and more — then send the link.</p>
+   <p>The other person takes the same quick test and instantly sees what you have in common. No sign-up, no servers, no data collection: your picks live only in the link and in your browser. Works in 26 languages on phones and computers.</p>
+  </div>
  </section>
  <section class="wrap fbslot" id="fbHome" hidden></section>
  <div class="wrap langslot" data-langslot="home"></div>
@@ -530,7 +559,7 @@ const linkRow = (id, val, key) => `<div class="lnk"><input id="${id}" readonly v
 /* ---------- render ---------- */
 function render() {
   document.documentElement.lang = lang;
-  document.title = T('appName');
+  document.title = T('appName') + (['ru','uk','en'].includes(lang) ? ' — ' + T('seoTagline') : '');
   $('appName').textContent = T('appName');
   $('q').placeholder = T('searchPh');
   $('appTxt').textContent = T('justShare');
@@ -563,6 +592,8 @@ function render() {
 }
 
 function renderHome(done, total) {
+  $('aboutTitle').textContent = T('aboutTitle');
+  $('aboutText').innerHTML = T('aboutText').split('\n').map(x => `<p>${esc(x)}</p>`).join('');
   $('result').hidden = !result;
   if (result) {
     if (result.broken) { $('resTitle').textContent = T('broken'); $('resSub').textContent = ''; $('resList').innerHTML = ''; }
