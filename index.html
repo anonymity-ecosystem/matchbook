@@ -697,8 +697,8 @@ function renderModal() {
       <div class="mlist">${cm.length ? groupHTML(cm, false) : `<p class="empty">${esc(T('noMatches'))}</p>`}</div>
       <div class="blk"><h3>${esc(T('resultBlock'))}</h3><p class="small">${esc(T('resultHint'))}</p>
         <label for="nm">${esc(T('nameLabel'))}</label><input id="nm" maxlength="30" autocomplete="given-name" value="${esc(st.name)}">
-        <p class="small">${esc(T('nameHint'))}</p>${linkRow('lnkR', resultLink(), 'copyResult')}</div>
-      <div class="blk"><h3>${esc(T('ownInvite'))}</h3><p class="small">${esc(T('ownInviteHint'))}</p>${linkRow('lnkI', inviteLink(), 'copyInvite')}</div>`;
+        <p class="small">${esc(T('nameHint'))}</p>${linkRow('lnkR', resultLink(), 'copyResult')}</div>`
+      + (S.shareOwnInvite ? `<div class="blk"><h3>${esc(T('ownInvite'))}</h3><p class="small">${esc(T('ownInviteHint'))}</p>${linkRow('lnkI', inviteLink(), 'copyInvite')}</div>` : '');
   } else {
     $('mTitle').textContent = T('inviteTitle');
     body.innerHTML = `<p>${esc(T('inviteText'))}</p>${linkRow('lnkI', inviteLink(), 'copyInvite')}`;
