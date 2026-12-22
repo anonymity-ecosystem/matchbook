@@ -388,16 +388,28 @@ body.hasad .toast{bottom:calc(92px + var(--adh,60px))}
 const C = window.APP_CONFIG, S = C.settings;
 
 /* ---------- дополнительные языки из languages.js ---------- */
+/* ---------- тексты: config.js — английский оригинал, languages.js — переводы по id ---------- */
+const asLang = v => (v && typeof v === 'object') ? v : {en: v || ''};
+const UI_EN = (C.ui && C.ui.en) ? C.ui.en : (C.ui || {});
+C.ui = {en: UI_EN};
+for (const c of C.categories) { c.name = asLang(c.name); for (const it of c.items) it.name = asLang(it.name); }
+for (const t of C.tags) t.name = asLang(t.name);
+for (const k of ['support', 'feedback']) if (C[k]) for (const f of ['title', 'text']) C[k][f] = asLang(C[k][f]);
+const AD_SLOTS = (C.ads && C.ads.slots) || {};
+for (const sl of Object.values(AD_SLOTS)) sl.text = asLang(sl.text);
+const OWN_UI = {en: UI_EN};                                   // какие ключи реально переведены (без подстановки английского)
 for (const [l, d] of Object.entries(window.APP_LANGS || {})) {
-  if (!S.languages.includes(l)) continue;
-  C.ui[l] = Object.assign({}, C.ui.en, d.ui || {});
-  C.categories.forEach((c, ci) => {
-    if (d.cats && d.cats[ci]) c.name[l] = d.cats[ci];
-    const arr = (d.items && d.items[ci]) || [];
-    c.items.forEach((it, ii) => { if (arr[ii]) it.name[l] = arr[ii]; });
-  });
-  for (const t of C.tags) if (d.tags && d.tags[t.id]) t.name[l] = d.tags[t.id];
-  for (const k of ['support', 'feedback']) if (d[k] && C[k]) for (const f of ['title', 'text']) if (d[k][f]) { C[k][f] = C[k][f] || {}; C[k][f][l] = d[k][f]; }
+  if (!S.languages.includes(l) || l === 'en') continue;
+  OWN_UI[l] = d.ui || {};
+  C.ui[l] = Object.assign({}, UI_EN, d.ui || {});
+  const cats = d.cats || {}, its = d.items || {}, tags = d.tags || {}, bl = d.blocks || {};
+  for (const c of C.categories) {
+    if (cats[c.id]) c.name[l] = cats[c.id];
+    for (const it of c.items) if (its[it.id]) it.name[l] = its[it.id];
+  }
+  for (const t of C.tags) if (tags[t.id]) t.name[l] = tags[t.id];
+  for (const k of ['support', 'feedback']) if (C[k]) for (const f of ['title', 'text']) if (bl[k + '.' + f]) C[k][f][l] = bl[k + '.' + f];
+  for (const [slot, sl] of Object.entries(AD_SLOTS)) if (bl['ads.' + slot]) sl.text[l] = bl['ads.' + slot];
 }
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -426,8 +438,11 @@ const LANG_NAMES = Object.assign({
   lv: 'Latviešu', et: 'Eesti', fr: 'Français', es: 'Español', de: 'Deutsch', pl: 'Polski', sv: 'Svenska', nb: 'Norsk',
   da: 'Dansk', it: 'Italiano', hu: 'Magyar', bg: 'Български'
 }, C.languageNames || {});
-const T = (k, v = {}) => String((C.ui[lang] || C.ui[S.fallbackLang])[k] ?? k).replace(/\{(\w+)\}/g, (_, x) => v[x] ?? '');
-const nm = o => o.name[lang] || o.name[S.fallbackLang] || Object.values(o.name)[0];
+for (const l of S.languages) if (!LANG_NAMES[l]) {               // новый язык — название берём у браузера
+  try { const n = new Intl.DisplayNames([l], {type: 'language'}).of(l); LANG_NAMES[l] = n.charAt(0).toUpperCase() + n.slice(1); } catch (e) {}
+}
+const T = (k, v = {}) => String((C.ui[lang] || C.ui.en)[k] ?? UI_EN[k] ?? k).replace(/\{(\w+)\}/g, (_, x) => v[x] ?? '');
+const nm = o => o.name[lang] || o.name.en || Object.values(o.name)[0];
 const byName = (a, b) => nm(a).localeCompare(nm(b), lang);
 const cats = () => S.sort === 'alpha' ? C.categories.slice().sort(byName) : C.categories.slice();
 const catItems = c => S.sort === 'alpha' ? c.items.slice().sort(byName) : c.items.slice();
@@ -565,7 +580,7 @@ const linkRow = (id, val, key) => `<div class="lnk"><input id="${id}" readonly v
 /* ---------- render ---------- */
 function render() {
   document.documentElement.lang = lang;
-  document.title = T('appName') + (['ru','uk','en'].includes(lang) ? ' — ' + T('seoTagline') : '');
+  document.title = T('appName') + ((OWN_UI[lang] || {}).seoTagline ? ' — ' + T('seoTagline') : '');
   $('appName').textContent = T('appName');
   $('q').placeholder = T('searchPh');
   $('appTxt').textContent = T('justShare');
@@ -857,7 +872,7 @@ function slotHTML(n) {
   let inner;
   if (sl.html) inner = sl.html;                                   // код рекламной сети из конфига
   else if (sl.url) {
-    const txt = (sl.text && (sl.text[lang] || sl.text[S.fallbackLang])) || sl.url;
+    const txt = (sl.text && (sl.text[lang] || sl.text.en)) || sl.url;
     inner = `<a class="adown" href="${esc(sl.url)}" target="_blank" rel="noopener">${sl.image ? `<img src="${esc(sl.image)}" alt="">` : ''}<span>${esc(txt)}</span><i class="ti ti-arrow-up-right"></i></a>`;
   } else inner = `<div class="adtest"><b>${esc(T('adTest'))}</b><small>${n} · ${h}px · config.js → ads.slots.${n}</small></div>`;
   return `<div class="adbox" style="--h:${h}px"><span class="adlbl">${esc(T('adLabel'))}</span>${inner}</div>`;
@@ -895,7 +910,7 @@ function setupAds() {
 /* ---------- поддержка проекта ---------- */
 const SUP = C.support || {};
 function supportHTML() {
-  const L = o => (o && (o[lang] || o[S.fallbackLang])) || '';
+  const L = o => (o && (o[lang] || o.en)) || '';
   const wallets = (SUP.crypto || []).filter(w => w && w.address);
   if (!SUP.jar && !wallets.length) return `<div class="sup test"><h3>${esc(L(SUP.title) || T('supTest'))}</h3><p>${esc(T('supTest'))}</p></div>`;
   return `<div class="sup"><h3>${esc(L(SUP.title))}</h3>${L(SUP.text) ? `<p>${esc(L(SUP.text))}</p>` : ''}
@@ -961,7 +976,7 @@ document.addEventListener('change', e => {
 /* ---------- обратная связь ---------- */
 const FB = C.feedback || {};
 function feedbackHTML() {
-  const L = o => (o && (o[lang] || o[S.fallbackLang])) || '';
+  const L = o => (o && (o[lang] || o.en)) || '';
   const links = (FB.links || []).filter(x => x && x.url);
   return `<div class="fb"><h3>${esc(L(FB.title))}</h3>${L(FB.text) ? `<p>${esc(L(FB.text))}</p>` : '<span></span>'}
     <div class="fbl">${links.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${x.icon ? `<i class="ti ti-${esc(x.icon)}"></i>` : ''}${esc(x.label || x.url)}</a>`).join('')}</div></div>`;
