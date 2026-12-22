@@ -15,6 +15,7 @@
 window.APP_CONFIG = {
   settings: {
     minSelections: 7,          // минимум выбранных интересов для «Поделиться» (плюс нужно пройти тест)
+    maxPerCategoryPercent: 50, // максимум выбора в одной категории, % от числа её подкатегорий (округление вниз, минимум 1). 0 или 100 — без ограничения. Защищает от «выбрать всё и подсмотреть выбор напарника»
     sort: "alpha",             // "alpha" — по алфавиту (в каждом языке свой), "config" — как в этом файле
     // Языки интерфейса. ru/uk/en — в этом файле, остальные — в languages.js.
     // Язык выбирается автоматически по языку системы; если его нет в списке — fallbackLang.
@@ -341,6 +342,7 @@ window.APP_CONFIG = {
       appLinkText: "Без твоих интересов — просто позвать попробовать.",
       needAll: "Пролистай все категории — тогда можно поделиться интересами. Пройдено {d} из {t}.",
       needPick: "Выбери хотя бы {n}, чтобы поделиться.",
+      limitReached: "В категории «{c}» можно выбрать не больше {n}.",
       tagNote: "Отметки отсюда сохранятся, но в прогресс не идут.",
       searchPh: "Найти интерес — можно с ошибкой",
       share: "Поделиться",
@@ -417,6 +419,7 @@ window.APP_CONFIG = {
       appLinkText: "Без твоїх інтересів — просто запросити спробувати.",
       needAll: "Переглянь усі категорії — тоді можна поділитися інтересами. Пройдено {d} з {t}.",
       needPick: "Обери хоча б {n}, щоб поділитися.",
+      limitReached: "У категорії «{c}» можна обрати не більше {n}.",
       tagNote: "Позначки звідси збережуться, але в прогрес не йдуть.",
       searchPh: "Знайти інтерес — можна з помилкою",
       share: "Поділитися",
@@ -493,6 +496,7 @@ window.APP_CONFIG = {
       appLinkText: "Without your interests — just to invite someone to try.",
       needAll: "Go through all categories to share your interests. Done {d} of {t}.",
       needPick: "Pick at least {n} to share.",
+      limitReached: "You can pick up to {n} in “{c}”.",
       tagNote: "Ticks here are saved but don't count towards progress.",
       searchPh: "Find an interest — typos are fine",
       share: "Share",

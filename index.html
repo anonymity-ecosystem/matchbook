@@ -230,6 +230,7 @@ button.mchip:hover{text-decoration:line-through;text-decoration-color:var(--cora
 .it .tg{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:min(52vw,340px)}
 .it .tg .tag{font-size:13px;min-height:32px;padding:4px 10px;border-radius:4px;background:var(--card);border:1px solid var(--rule);color:var(--pencil);box-shadow:0 1px 0 var(--rule);font-weight:700}
 .it .tg .tag:hover{background:var(--mark);color:var(--ink)}
+.it.full{opacity:.42;cursor:not-allowed}
 .it[aria-checked=true] .nm{background:linear-gradient(transparent 25%,var(--mark) 25%,var(--mark) 90%,transparent 90%);padding-inline:3px;margin-inline:-3px}
 .it[aria-checked=true] .bx::after{content:"✓";font:700 24px/1 Caveat,Manrope,system-ui,sans-serif;color:var(--coral);transform:translate(2px,-3px) rotate(-6deg)}
 .tnav{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--paper2);border-top:2px dashed var(--rule);box-shadow:0 -10px 24px -18px #0007}
@@ -434,8 +435,13 @@ const TOTAL = C.categories.length;
 const TAB_COLORS = ['#e9cdb6', '#d8b195', '#f1e0d2', '#c99f84', '#e2bfa5', '#efd9c7', '#d4a98c', '#ead3c1', '#c5967a', '#f3e6da', '#dcb89d', '#e6c7ae'];
 const p1 = () => st.firstDone ? 1 : st.pos / TOTAL;            // первый проход
 const p2 = () => st.rerun ? st.pos / TOTAL : null;             // повторный проход
-const canShare = () => st.firstDone && sel.size >= S.minSelections;   // тест пройден хотя бы раз + есть выбор
-const shareHint = () => !st.firstDone ? T('needAll', {d: st.pos, t: TOTAL}) : T('needPick', {n: S.minSelections});
+// лимит выбора в категории: % от числа подкатегорий (вниз, минимум 1); 0 или ≥100 — без лимита
+const capOf = c => { const p = +S.maxPerCategoryPercent || 0; return p > 0 && p < 100 ? Math.max(1, Math.floor(c.items.length * p / 100)) : c.items.length; };
+const cntIn = (c, set) => c.items.reduce((n, i) => n + (set.has(i.id) ? 1 : 0), 0);
+const overCat = set => C.categories.find(c => cntIn(c, set) > capOf(c));
+const limitMsg = c => T('limitReached', {c: nm(c), n: capOf(c)});
+const canShare = () => st.firstDone && sel.size >= S.minSelections && !overCat(sel);   // тест пройден + есть выбор + лимиты соблюдены
+const shareHint = () => !st.firstDone ? T('needAll', {d: st.pos, t: TOTAL}) : overCat(sel) ? limitMsg(overCat(sel)) : T('needPick', {n: S.minSelections});
 const pulsing = () => S.pulseShare && st.firstDone && canShare() && !st.seen;
 
 function save() {
@@ -483,8 +489,8 @@ function parseHash(h) {
   invite = null; result = null;
   const p = h.replace(/^#/, '').split('-');
   try {
-    if (p[0] === 'i' && p[2]) { invite = codeToSet(p[2]); if (!invite.size) throw 0; }
-    else if (p[0] === 'r' && p.length >= 5) result = {common: codeToSet(p[2]), a: parseInt(p[3], 36) || 0, b: parseInt(p[4], 36) || 0, name: p[5] ? codeStr(p[5]) : ''};
+    if (p[0] === 'i' && p[2]) { invite = codeToSet(p[2]); if (!invite.size || overCat(invite)) throw 0; }   // приглашение сверх лимита = подделка
+    else if (p[0] === 'r' && p.length >= 5) { result = {common: codeToSet(p[2]), a: parseInt(p[3], 36) || 0, b: parseInt(p[4], 36) || 0, name: p[5] ? codeStr(p[5]) : ''}; if (overCat(result.common)) throw 0; }
   } catch (e) { invite = null; result = {broken: true}; }
 }
 
@@ -632,9 +638,10 @@ function renderTest(done, total) {
   const ci = st.pos, cur = cs[ci];
   const picked = cur.items.filter(i => sel.has(i.id)).length;
   $('homeBtn').querySelector('span').textContent = T('toHome');
-  $('catMeta').textContent = T('catOf', {d: ci + 1, t: cs.length}) + (picked ? ' · ' + T('picked', {n: picked}) : '');
+  const cap = capOf(cur), full = picked >= cap;
+  $('catMeta').textContent = T('catOf', {d: ci + 1, t: cs.length}) + (cap < cur.items.length ? ` · ✓ ${picked} / ${cap}` : picked ? ' · ' + T('picked', {n: picked}) : '');
   $('catTitle').innerHTML = `<span>${esc(cur.emoji)}</span>${esc(nm(cur))}`;
-  $('grid').innerHTML = catItems(cur).map(it => `<div class="it" role="checkbox" tabindex="0" aria-checked="${sel.has(it.id)}" data-id="${it.id}"><span class="bx"></span><i class="ti ti-${esc(it.icon)}"></i><span class="nm">${esc(nm(it))}</span>${S.showTags ? `<span class="tg">${sortTags(it.tags || []).map(tagBtn).join('')}</span>` : '<span></span>'}</div>`).join('');
+  $('grid').innerHTML = catItems(cur).map(it => `<div class="it${full && !sel.has(it.id) ? ' full' : ''}" role="checkbox" tabindex="0" aria-checked="${sel.has(it.id)}"${full && !sel.has(it.id) ? ' aria-disabled="true"' : ''} data-id="${it.id}"><span class="bx"></span><i class="ti ti-${esc(it.icon)}"></i><span class="nm">${esc(nm(it))}</span>${S.showTags ? `<span class="tg">${sortTags(it.tags || []).map(tagBtn).join('')}</span>` : '<span></span>'}</div>`).join('');
   // закладки: цветные = пройдены в первом проходе, текущая длиннее, коралловая полоска = пройдены в повторном проходе
   const tabs = $('tabs');
   tabs.style.setProperty('--n', TOTAL);
@@ -710,6 +717,7 @@ let toastT;
 function toast(msg) { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 2600); }
 function toggle(id) {
   if (!items.has(id)) return;
+  if (!sel.has(id)) { const c = items.get(id).c; if (cntIn(c, sel) >= capOf(c)) { toast(limitMsg(c)); return; } }
   sel.has(id) ? sel.delete(id) : sel.add(id);
   resetArm = false; save(); render();
 }
