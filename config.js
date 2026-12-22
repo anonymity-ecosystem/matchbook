@@ -312,6 +312,9 @@ window.APP_CONFIG = {
   ui: {
     ru: {
       appName: "Совпадём?",
+      seoTagline: "найди общие интересы с другом",
+      aboutTitle: "О приложении «Совпадём?»",
+      aboutText: "«Совпадём?» — бесплатное мини-приложение, чтобы найти общие интересы с другом, партнёром или новым знакомым. Отметь свои хобби и увлечения в 12 категориях — музыка, игры, кино, сериалы, книги, наука, спорт, выход в люди, образ жизни и другие — и отправь ссылку.\nВторой человек проходит тот же короткий тест и сразу видит, что у вас общего. Без регистрации, серверов и сбора данных: выбор хранится только в ссылке и в твоём браузере. Работает на 26 языках, на телефоне и компьютере.",
       start: "Начать выбор интересов",
       startInv: "Узнать общие интересы",
       cont: "Продолжить · {d} из {t}",
@@ -385,6 +388,9 @@ window.APP_CONFIG = {
     },
     uk: {
       appName: "Збігаємося?",
+      seoTagline: "знайди спільні інтереси з другом",
+      aboutTitle: "Про застосунок «Збігаємося?»",
+      aboutText: "«Збігаємося?» — безкоштовний мінізастосунок, щоб знайти спільні інтереси з другом, партнером чи новим знайомим. Познач свої хобі та захоплення у 12 категоріях — музика, ігри, кіно, серіали, книжки, наука, спорт, вихід у люди, спосіб життя та інші — і надішли посилання.\nДруга людина проходить той самий короткий тест і одразу бачить, що у вас спільного. Без реєстрації, серверів і збору даних: вибір зберігається лише в посиланні та у твоєму браузері. Працює 26 мовами, на телефоні й комп’ютері.",
       start: "Почати вибір інтересів",
       startInv: "Дізнатися спільні інтереси",
       cont: "Продовжити · {d} з {t}",
@@ -458,6 +464,9 @@ window.APP_CONFIG = {
     },
     en: {
       appName: "Do we match?",
+      seoTagline: "find shared interests with a friend",
+      aboutTitle: "About “Do we match?”",
+      aboutText: "Do we match? is a free mini-app for finding shared interests with a friend, partner or new acquaintance. Pick your hobbies and interests across 12 categories — music, games, movies, TV series, books, science, sports, going out, lifestyle and more — then send the link.\nThe other person takes the same quick test and instantly sees what you have in common. No sign-up, no servers, no data collection: your picks live only in the link and in your browser. Works in 26 languages on phones and computers.",
       start: "Start picking interests",
       startInv: "Find our common interests",
       cont: "Continue · {d} of {t}",
