@@ -26,8 +26,8 @@ window.APP_CONFIG = {
     maxPerCategoryPercent: 50, // максимум выбора в одной категории, % от числа её подкатегорий (округление вниз, минимум 1). 0 или 100 — без ограничения. Защищает от «выбрать всё и подсмотреть выбор напарника»
     sort: "alpha",             // порядок подкатегорий и списков: "alpha" — по алфавиту (в каждом языке свой), "config" — как в этом файле
     shuffleCategories: true,   // true — категории в тесте идут в случайном порядке (новый порядок на каждое прохождение); false — как в sort
-    nextScrollsFirst: true,    // true — «Далее» сначала прокручивает длинный список вниз (стрелка ↓), и только у конца листает категорию (→)
-    nextScrollStep: 0.33,      // на какую часть высоты экрана прокручивать за одно нажатие (0.33 — треть)
+    nextScrollsFirst: true,    // true — «Далее» сначала прокручивает страницу вниз частями (стрелка ↓), у самого низа листает категорию (→); «Пропустить» докручивает до низа и листает
+    nextScrollStep: 0.33,      // шаг прокрутки «Далее» — часть высоты экрана (0.33 — треть); последний шаг всегда до самого низа
     // Языки сайта. Все тексты в этом файле — на английском; переводы на эти языки лежат в languages.js
     // и создаются скриптом tools/translate.bat. Чтобы добавить язык — допишите его код сюда и запустите скрипт.
     // Язык выбирается автоматически по языку системы; если его нет в списке — fallbackLang.
@@ -370,7 +370,7 @@ window.APP_CONFIG = {
     introTitle: "What are you into?",
     introText: "Go through the categories one by one or search right away. Then send the link and see what you have in common. Everything lives in the link — no servers.",
     invitedTitle: "You've been invited to compare interests",
-    invitedText: "Pick yours and you'll see the matches. The inviter's picks stay hidden.",
+    invitedText: "Take the same quick test and find out what you have in common. Only the matches will be shown.",
     back: "Back", skip: "Skip", next: "Next", finish: "Done",
     catOf: "Category {d} of {t}",
     picked: "{n} picked",
