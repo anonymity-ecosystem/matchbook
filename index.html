@@ -253,6 +253,7 @@ button.mchip:hover{text-decoration:line-through;text-decoration-color:var(--cora
   <div class="thead"><button class="link" id="homeBtn"><i class="ti ti-arrow-left"></i><span></span></button><span id="catMeta"></span></div>
   <h2 class="ctitle" id="catTitle"></h2>
   <div class="grid" id="grid"></div>
+  <div class="langslot" data-langslot="test"></div>
  </main>
  <nav class="tnav">
   <div class="wrap">
@@ -455,6 +456,16 @@ const T = (k, v = {}) => String((C.ui[lang] || C.ui.en)[k] ?? UI_EN[k] ?? k).rep
 const nm = o => o.name[lang] || o.name.en || Object.values(o.name)[0];
 const byName = (a, b) => nm(a).localeCompare(nm(b), lang);
 const cats = () => S.sort === 'alpha' ? C.categories.slice().sort(byName) : C.categories.slice();
+// порядок категорий в тесте: случайный (новый на каждое прохождение) или как в cats()
+const shuffled = arr => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function newOrder() { st.order = S.shuffleCategories ? shuffled(C.categories.map(c => c.id)) : null; }
+function testCats() {
+  if (!S.shuffleCategories) return cats();
+  const byId = new Map(C.categories.map(c => [c.id, c]));
+  const ok = Array.isArray(st.order) && st.order.length === byId.size && st.order.every(id => byId.has(id));
+  if (!ok) { newOrder(); save(); }
+  return st.order.map(id => byId.get(id));
+}
 const catItems = c => S.sort === 'alpha' ? c.items.slice().sort(byName) : c.items.slice();
 const TOTAL = C.categories.length;
 const TAB_COLORS = ['#e9cdb6', '#d8b195', '#f1e0d2', '#c99f84', '#e2bfa5', '#efd9c7', '#d4a98c', '#ead3c1', '#c5967a', '#f3e6da', '#dcb89d', '#e6c7ae'];
@@ -658,7 +669,7 @@ function renderHome(done, total) {
 }
 
 function renderTest(done, total) {
-  const cs = cats();
+  const cs = testCats();
   st.pos = Math.max(0, Math.min(TOTAL - 1, st.pos));
   const ci = st.pos, cur = cs[ci];
   const picked = cur.items.filter(i => sel.has(i.id)).length;
@@ -757,8 +768,10 @@ function go(delta) {
 }
 function startTest() {
   if (invite && st.firstDone && !st.rerun) { setView('final'); return; }
-  if (st.firstDone && (!st.rerun || st.pos >= TOTAL)) { st.rerun = true; st.pos = 0; }
-  if (st.pos >= TOTAL) st.pos = 0;
+  let newPass = false;
+  if (st.firstDone && (!st.rerun || st.pos >= TOTAL)) { st.rerun = true; st.pos = 0; newPass = true; }
+  if (st.pos >= TOTAL) { st.pos = 0; newPass = true; }
+  if (newPass) newOrder();                       // новое прохождение — новый случайный порядок
   setView('test');
 }
 function openOv(id) { $(id).hidden = false; $(id).querySelector('.x').focus(); }
@@ -815,7 +828,7 @@ $('homeBtn').addEventListener('click', () => setView('home'));
 $('backBtn').addEventListener('click', () => go(-1));
 $('skipBtn').addEventListener('click', () => go(1));
 $('nextBtn').addEventListener('click', () => go(1));
-$('finAgain').addEventListener('click', () => { st.rerun = true; st.pos = 0; setView('test'); });
+$('finAgain').addEventListener('click', () => { st.rerun = true; st.pos = 0; newOrder(); setView('test'); });
 $('finHome').addEventListener('click', () => setView('home'));
 $('resetBtn').addEventListener('click', () => {
   if (!resetArm) { resetArm = true; render(); return; }

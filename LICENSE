@@ -1,0 +1,32 @@
+Copyright (c) 2026 Anonymity Ecosystem. All rights reserved.
+
+This repository and the website built from it ("Do we match?" / "Совпадём?"),
+including its source code, design, texts and translations, are proprietary
+and protected by copyright.
+
+Except as expressly stated below, no license or other right is granted.
+Without prior written permission from the copyright holder you may not copy,
+modify, publish, host, mirror, distribute, sublicense or sell any part of
+this project, in whole or in part, or use it to create derivative works.
+
+Permitted without asking:
+- using the official website for its intended purpose;
+- viewing this repository on GitHub, and the limited rights that GitHub's
+  Terms of Service give other GitHub users for public repositories (such as
+  viewing and forking within GitHub). Those rights do not allow hosting,
+  publishing or distributing the project outside GitHub.
+
+Requests for permission: https://t.me/AnthropomorphiCat_bot (@AnthropomorphiCat_bot)
+Official website: https://anonymity-ecosystem.github.io/matchbook/
+
+Third-party components are not covered by this notice and remain under their
+own licenses:
+- qrcode.js: qrcode-generator by Kazuhiko Arase, MIT License
+  (https://github.com/kazuhikoarase/qrcode-generator)
+- Tabler Icons (MIT License) and the Caveat and Nunito fonts (SIL Open Font
+  License 1.1), loaded by the website from external services.
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS",
+WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, AND THE COPYRIGHT HOLDER
+SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM
+THE USE OF THE SOFTWARE.
