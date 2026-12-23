@@ -142,7 +142,11 @@ window.APP_CONFIG = {
     { id: "mystic",     name: "mystic" },
     { id: "online",     name: "online" },
     { id: "nature",     name: "nature" },
-    { id: "nostalgia",  name: "nostalgia" }
+    { id: "nostalgia",  name: "nostalgia" },
+    { id: "food",       name: "foodie" },
+    { id: "animals",    name: "animals" },
+    { id: "travel",     name: "travel" },
+    { id: "style",      name: "style" }
   ],
 
   categories: [
@@ -159,7 +163,9 @@ window.APP_CONFIG = {
       { id: 10, icon: "feather", name: "Folk/ethno", tags: ["niche", "nostalgia"], aka: "народная" },
       { id: 11, icon: "star", name: "K-pop/J-pop", tags: ["niche"], aka: "кейпоп, кпоп, bts" },
       { id: 12, icon: "piano", name: "Jazz", tags: ["niche", "cozy"], aka: "блюз, blues" },
-      { id: 13, icon: "movie", name: "Soundtracks", tags: ["niche"], aka: "ost, музыка из игр, музыка из фильмов" }
+      { id: 13, icon: "movie", name: "Soundtracks", tags: ["niche"], aka: "ost, музыка из игр, музыка из фильмов" },
+      { id: 147, icon: "headphones", name: "Lo-fi/chill", tags: ["popular", "cozy"], aka: "лофай, лоу-фай, чилл, chill, lofi" },
+      { id: 148, icon: "bolt", name: "Punk", tags: ["niche"], aka: "панк, панк-рок, punk rock" }
     ]},
 
     { id: 2, emoji: "🎮", name: "Games", items: [
@@ -176,7 +182,10 @@ window.APP_CONFIG = {
       { id: 24, icon: "puzzle", name: "Puzzle games", tags: ["niche", "smart"] },
       { id: 25, icon: "device-gamepad-2", name: "Indie games", tags: ["niche"] },
       { id: 26, icon: "ghost", name: "Horror games", tags: ["niche", "mystic"], aka: "ужасы" },
-      { id: 27, icon: "book-2", name: "Visual novels", tags: ["rare", "geek"], aka: "vn, новеллы" }
+      { id: 27, icon: "book-2", name: "Visual novels", tags: ["rare", "geek"], aka: "vn, новеллы" },
+      { id: 149, icon: "plant-2", name: "Cozy games", tags: ["popular", "cozy"], aka: "уютные игры, stardew, animal crossing, фермы" },
+      { id: 150, icon: "device-gamepad", name: "Retro games", tags: ["niche", "nostalgia"], aka: "ретро, денди, сега, 8-bit, пиксельные" },
+      { id: 151, icon: "skull", name: "Roguelikes", tags: ["niche", "geek"], aka: "рогалики, roguelite, hades, рогалик" }
     ]},
 
     { id: 3, emoji: "🎬", name: "Movies", items: [
@@ -191,7 +200,10 @@ window.APP_CONFIG = {
       { id: 36, icon: "heart", name: "Romance", tags: ["popular", "cozy"], aka: "мелодрама, ромком" },
       { id: 37, icon: "wand", name: "Fantasy", tags: ["niche", "geek"], aka: "фентези" },
       { id: 38, icon: "video", name: "Documentary", tags: ["niche", "smart"], aka: "документалки" },
-      { id: 39, icon: "movie", name: "Arthouse", tags: ["rare", "smart"], aka: "артхаус, арт-хаус" }
+      { id: 39, icon: "movie", name: "Arthouse", tags: ["rare", "smart"], aka: "артхаус, арт-хаус" },
+      { id: 152, icon: "sword", name: "War films", tags: ["popular"], aka: "военные фильмы, про войну, военное кино" },
+      { id: 153, icon: "fingerprint", name: "Crime films", tags: ["popular"], aka: "криминал, гангстеры, бандиты, детективы" },
+      { id: 154, icon: "mask", name: "Superhero films", tags: ["mainstream"], aka: "супергерои, marvel, марвел, dc, комиксы" }
     ]},
 
     { id: 4, emoji: "📺", name: "TV series", items: [
@@ -203,7 +215,11 @@ window.APP_CONFIG = {
       { id: 45, icon: "flower", name: "K-dramas", tags: ["niche"], aka: "корейские сериалы, dorama" },
       { id: 46, icon: "fingerprint", name: "True crime", tags: ["niche", "mystic"] },
       { id: 47, icon: "camera", name: "Reality shows", tags: ["niche", "party"] },
-      { id: 48, icon: "repeat", name: "Rewatching favourites", tags: ["niche", "cozy", "nostalgia"] }
+      { id: 48, icon: "repeat", name: "Rewatching favourites", tags: ["niche", "cozy", "nostalgia"] },
+      { id: 155, icon: "rocket", name: "Sci-fi series", tags: ["popular", "geek"], aka: "фантастика, научная фантастика, sci-fi" },
+      { id: 156, icon: "mood-crazy-happy", name: "Adult animation", tags: ["popular"], aka: "рик и морти, симпсоны, гриффины, взрослые мультики, мультсериалы" },
+      { id: 157, icon: "crown", name: "Historical dramas", tags: ["popular", "nostalgia"], aka: "исторические, костюмные, история" },
+      { id: 158, icon: "stethoscope", name: "Medical dramas", tags: ["popular"], aka: "медицинские, доктор хаус, анатомия страсти" }
     ]},
 
     { id: 5, emoji: "📚", name: "Books", items: [
@@ -219,7 +235,8 @@ window.APP_CONFIG = {
       { id: 58, icon: "mood-sad", name: "Dramatic fiction", tags: ["niche"] },
       { id: 59, icon: "bulb", name: "Popular science", tags: ["niche", "smart"], aka: "нон-фикшн, non-fiction, нонфикшн" },
       { id: 60, icon: "notebook", name: "Manga/manhwa", tags: ["niche", "geek"], aka: "манга, манхва, комиксы" },
-      { id: 61, icon: "user-circle", name: "Biographies", tags: ["rare", "smart"], aka: "мемуары" }
+      { id: 61, icon: "user-circle", name: "Biographies", tags: ["rare", "smart"], aka: "мемуары" },
+      { id: 159, icon: "books", name: "Classic literature", tags: ["popular", "smart"], aka: "классика, классическая литература, достоевский, толстой" }
     ]},
 
     { id: 6, emoji: "🔬", name: "Science", items: [
@@ -236,7 +253,11 @@ window.APP_CONFIG = {
       { id: 72, icon: "users-group", name: "Sociology", tags: ["niche", "smart"] },
       { id: 73, icon: "infinity", name: "Philosophy", tags: ["niche", "smart"] },
       { id: 74, icon: "language", name: "Linguistics", tags: ["rare", "smart"], aka: "языки, языкознание" },
-      { id: 75, icon: "shovel", name: "Archaeology", tags: ["rare", "smart"], aka: "раскопки" }
+      { id: 75, icon: "shovel", name: "Archaeology", tags: ["rare", "smart"], aka: "раскопки" },
+      { id: 160, icon: "planet", name: "Space/astronomy", tags: ["popular", "smart"], aka: "космос, астрономия, звёзды, планеты, nasa" },
+      { id: 161, icon: "brain", name: "Neuroscience", tags: ["niche", "smart"], aka: "нейронаука, нейробиология, мозг" },
+      { id: 162, icon: "leaf", name: "Ecology", tags: ["niche", "nature"], aka: "экология, климат, природа" },
+      { id: 163, icon: "tool", name: "Engineering", tags: ["niche", "smart"], aka: "инженерия, техника, механика, электроника" }
     ]},
 
     { id: 7, emoji: "💬", name: "Online", items: [
@@ -249,22 +270,28 @@ window.APP_CONFIG = {
       { id: 82, icon: "message-2", name: "Forums", tags: ["niche", "online", "nostalgia"], aka: "reddit, реддит" },
       { id: 83, icon: "brand-discord", name: "Discord communities", tags: ["niche", "online", "geek"], aka: "дискорд" },
       { id: 84, icon: "sparkles", name: "Fandoms/fanfiction", tags: ["niche", "online", "creative"], aka: "фикбук, ao3" },
-      { id: 85, icon: "brand-wikipedia", name: "Wikipedia rabbit holes", tags: ["rare", "online", "smart"] }
+      { id: 85, icon: "brand-wikipedia", name: "Wikipedia rabbit holes", tags: ["rare", "online", "smart"] },
+      { id: 164, icon: "sparkles", name: "AI tools", tags: ["popular", "online", "geek"], aka: "нейросети, ии, ai, chatgpt, claude, midjourney" },
+      { id: 165, icon: "currency-bitcoin", name: "Crypto", tags: ["niche", "online"], aka: "криптовалюта, крипта, биткоин, блокчейн" },
+      { id: 166, icon: "code", name: "Coding as a hobby", tags: ["niche", "geek", "online"], aka: "программирование, код, кодинг, разработка, it" }
     ]},
 
     { id: 8, emoji: "🚶", name: "Out and about", items: [
       { id: 86, icon: "walk", name: "Walks", tags: ["mainstream", "active"] },
-      { id: 87, icon: "coffee", name: "Cafés/pubs", tags: ["mainstream", "party"], aka: "бары, рестораны, бар" },
-      { id: 88, icon: "plane-departure", name: "Travel", tags: ["mainstream", "active"], aka: "туризм" },
+      { id: 87, icon: "coffee", name: "Cafés/pubs", tags: ["mainstream", "party", "food"], aka: "бары, кофейни, бар, паб" },
+      { id: 88, icon: "plane-departure", name: "Travel", tags: ["mainstream", "active", "travel"], aka: "туризм" },
       { id: 89, icon: "speakerphone", name: "Concerts/festivals", tags: ["popular", "party"] },
-      { id: 90, icon: "trees", name: "Time in nature", tags: ["popular", "nature"], aka: "походы, горы, лес, кемпинг" },
+      { id: 90, icon: "trees", name: "Time in nature", tags: ["popular", "nature"], aka: "горы, лес, природа, пикник" },
       { id: 91, icon: "confetti", name: "Parties/clubs", tags: ["popular", "party"] },
       { id: 92, icon: "palette", name: "Exhibitions/museums", tags: ["popular", "smart"], aka: "галерея, искусство" },
       { id: 93, icon: "photo", name: "Photography", tags: ["popular", "creative"], aka: "фото" },
-      { id: 94, icon: "car", name: "Car rides", tags: ["popular"], aka: "машины, автомобили" },
+      { id: 94, icon: "car", name: "Car rides", tags: ["popular", "travel"], aka: "покататься, автопрогулки, дорога, роадтрип" },
       { id: 95, icon: "ticket", name: "Theatre/stand-up", tags: ["niche", "party"], aka: "спектакль, комедия" },
       { id: 96, icon: "key", name: "Quizzes/escape rooms", tags: ["niche", "smart", "party"], aka: "что где когда, квиз" },
-      { id: 97, icon: "fish-hook", name: "Fishing/foraging", tags: ["rare", "nature", "nostalgia"], aka: "грибы, гриби" }
+      { id: 97, icon: "fish-hook", name: "Fishing/foraging", tags: ["rare", "nature", "nostalgia"], aka: "грибы, гриби" },
+      { id: 167, icon: "tent", name: "Hiking/camping", tags: ["popular", "active", "nature", "travel"], aka: "походы, поход, кемпинг, палатка, хайкинг, туризм" },
+      { id: 168, icon: "shopping-bag", name: "Shopping", tags: ["mainstream"], aka: "шопинг, магазины, покупки, торговый центр" },
+      { id: 169, icon: "tools-kitchen-2", name: "Restaurants/food tours", tags: ["popular", "food"], aka: "рестораны, гастротуры, гастрономия, фудис, еда" }
     ]},
 
     { id: 9, emoji: "🏃", name: "Sports", items: [
@@ -279,30 +306,41 @@ window.APP_CONFIG = {
       { id: 106, icon: "karate", name: "Martial arts", tags: ["popular", "active"], aka: "бокс, карате, мма, борьба" },
       { id: 107, icon: "snowflake", name: "Winter sports", tags: ["niche", "active", "nature"], aka: "лыжи, сноуборд, коньки" },
       { id: 108, icon: "mountain", name: "Climbing", tags: ["niche", "active", "nature"], aka: "боулдеринг, альпинизм" },
-      { id: 109, icon: "parachute", name: "Extreme sports", tags: ["niche", "active"], aka: "парашют, мото, сёрфинг" }
+      { id: 109, icon: "parachute", name: "Extreme sports", tags: ["niche", "active"], aka: "парашют, мото, сёрфинг" },
+      { id: 170, icon: "ball-tennis", name: "Tennis/badminton", tags: ["popular", "active"], aka: "теннис, бадминтон, сквош, падел, настольный теннис" },
+      { id: 171, icon: "skateboarding", name: "Skating/rollerblading", tags: ["niche", "active"], aka: "скейт, скейтборд, ролики, роликовые коньки, лонгборд" },
+      { id: 172, icon: "stretching", name: "Stretching/pilates", tags: ["popular", "active"], aka: "растяжка, пилатес, стретчинг" },
+      { id: 173, icon: "horse", name: "Horse riding", tags: ["rare", "active", "nature", "animals"], aka: "конный спорт, лошади, верховая езда" }
     ]},
 
     { id: 10, emoji: "🎨", name: "Hobbies", items: [
       { id: 110, icon: "brush", name: "Drawing", tags: ["popular", "creative"], aka: "живопись, арт, рисунок, рисую, рисовать, скетчинг, скетчи, акварель, иллюстрация, малюю, малювати, drawing, painting, sketching" },
-      { id: 111, icon: "chef-hat", name: "Cooking", tags: ["popular", "cozy", "creative"], aka: "готовка, выпечка, еда" },
+      { id: 111, icon: "chef-hat", name: "Cooking", tags: ["popular", "cozy", "creative", "food"], aka: "готовка, выпечка, еда" },
       { id: 112, icon: "dice-5", name: "Board games", tags: ["popular", "party", "geek"], aka: "настолки" },
-      { id: 113, icon: "dog", name: "Dogs", tags: ["popular", "cozy"], aka: "пёс, собака" },
-      { id: 114, icon: "cat", name: "Cats", tags: ["popular", "cozy"], aka: "кот, котики" },
+      { id: 113, icon: "dog", name: "Dogs", tags: ["popular", "cozy", "animals"], aka: "пёс, собака" },
+      { id: 114, icon: "cat", name: "Cats", tags: ["popular", "cozy", "animals"], aka: "кот, котики" },
       { id: 115, icon: "plant-2", name: "Plants", tags: ["popular", "cozy", "nature"], aka: "цветы, сад, огород, дача" },
       { id: 116, icon: "needle-thread", name: "Crafts", tags: ["niche", "creative", "cozy"], aka: "вязание, вышивка, шитьё" },
       { id: 117, icon: "clef-staff", name: "Playing an instrument", tags: ["niche", "creative"], aka: "гитара, пианино, барабаны" },
       { id: 118, icon: "feather", name: "Poetry", tags: ["niche", "creative"], aka: "стихи" },
       { id: 119, icon: "writing", name: "Writing", tags: ["niche", "creative"], aka: "пишу, рассказы" },
       { id: 120, icon: "stack-2", name: "Collecting", tags: ["niche", "nostalgia"], aka: "коллекция, марки, монеты" },
-      { id: 121, icon: "needle", name: "Piercing/tattoos", tags: ["niche"], aka: "татуировки" },
-      { id: 122, icon: "tools", name: "DIY/making things", tags: ["niche", "creative"], aka: "своими руками, столярка, ремонт" }
+      { id: 121, icon: "needle", name: "Piercing/tattoos", tags: ["niche", "style"], aka: "татуировки" },
+      { id: 122, icon: "tools", name: "DIY/making things", tags: ["niche", "creative"], aka: "своими руками, столярка, ремонт" },
+      { id: 174, icon: "language", name: "Learning languages", tags: ["popular", "smart"], aka: "изучение языков, иностранные языки, английский, duolingo" },
+      { id: 175, icon: "shirt", name: "Fashion/style", tags: ["popular", "creative", "style"], aka: "мода, стиль, одежда, шмотки" },
+      { id: 176, icon: "brush", name: "Makeup/skincare", tags: ["popular", "creative", "style"], aka: "макияж, косметика, уход, бьюти, skincare" },
+      { id: 177, icon: "puzzle", name: "Puzzles/crosswords", tags: ["niche", "cozy", "smart"], aka: "пазлы, кроссворды, судоку, головоломки" },
+      { id: 178, icon: "lego", name: "LEGO/models", tags: ["niche", "creative", "geek"], aka: "лего, модели, моделизм, сборные модели" },
+      { id: 179, icon: "car", name: "Cars/motorbikes", tags: ["popular"], aka: "машины, авто, тачки, мотоциклы, мото" },
+      { id: 180, icon: "feather", name: "Other pets", tags: ["niche", "animals"], aka: "птицы, попугаи, рептилии, хомяки, крысы, рыбки, аквариум" }
     ]},
 
     { id: 11, emoji: "🧩", name: "Alternative", items: [
       { id: 123, icon: "star", name: "Anime", tags: ["popular", "geek"] },
       { id: 124, icon: "device-tv-old", name: "American cartoons", tags: ["popular", "nostalgia"], aka: "симпсоны, рик и морти" },
       { id: 125, icon: "crystal-ball", name: "Esoterics", tags: ["popular", "mystic"], aka: "таро, астрология, гороскоп" },
-      { id: 126, icon: "mask", name: "Cosplay", tags: ["niche", "creative", "geek"] },
+      { id: 126, icon: "mask", name: "Cosplay", tags: ["niche", "creative", "geek", "style"] },
       { id: 127, icon: "candle", name: "Alternative religions", tags: ["niche", "mystic"], aka: "язычество, викка" },
       { id: 128, icon: "puzzle-2", name: "Personality types (MBTI)", tags: ["niche", "online"], aka: "мбти, 16 типов" },
       { id: 129, icon: "ghost-2", name: "Mythology/folklore", tags: ["niche", "mystic", "nostalgia"], aka: "мифы, легенды" },
@@ -310,7 +348,11 @@ window.APP_CONFIG = {
       { id: 131, icon: "dice", name: "D&D/role-playing", tags: ["niche", "geek", "creative"], aka: "днд, dnd, ролевки, ttrpg" },
       { id: 132, icon: "flask-2", name: "Alternative science", tags: ["rare", "mystic"] },
       { id: 133, icon: "building-factory", name: "Urbex", tags: ["rare", "active"], aka: "заброшки, сталк" },
-      { id: 134, icon: "shield", name: "Historical reenactment", tags: ["rare", "active", "nostalgia"], aka: "реконструкция, ролевики, ларп, larp" }
+      { id: 134, icon: "shield", name: "Historical reenactment", tags: ["rare", "active", "nostalgia"], aka: "реконструкция, исторические реконструкции" },
+      { id: 181, icon: "device-tv", name: "VTubers", tags: ["rare", "online", "geek"], aka: "втуберы, vtuber, втубер, hololive" },
+      { id: 182, icon: "paw", name: "Furry", tags: ["rare", "creative"], aka: "фурри, фурсьюты, fursona" },
+      { id: 183, icon: "moon", name: "Lucid dreaming", tags: ["rare", "mystic"], aka: "осознанные сновидения, оср, сны" },
+      { id: 184, icon: "swords", name: "LARP", tags: ["rare", "active", "creative"], aka: "ларп, larp, ролевые игры живого действия, ролёвки" }
     ]},
 
     { id: 12, emoji: "🌗", name: "Lifestyle", items: [
@@ -325,7 +367,10 @@ window.APP_CONFIG = {
       { id: 143, icon: "glass-off", name: "Don't drink", tags: ["niche"], aka: "трезвость, без алкоголя" },
       { id: 144, icon: "salad", name: "Healthy lifestyle", tags: ["niche", "active"], aka: "правильное питание, пп, зсж" },
       { id: 145, icon: "leaf", name: "Therapy/mindfulness", tags: ["niche", "cozy"], aka: "медитация, терапия" },
-      { id: 146, icon: "heart-handshake", name: "Volunteering", tags: ["niche"], aka: "волонтерство, благотворительность, помощь" }
+      { id: 146, icon: "heart-handshake", name: "Volunteering", tags: ["niche"], aka: "волонтерство, благотворительность, помощь" },
+      { id: 185, icon: "carrot", name: "Vegetarian/vegan", tags: ["niche", "food"], aka: "вегетарианство, веганство, веган, без мяса" },
+      { id: 186, icon: "recycle", name: "Eco-friendly habits", tags: ["niche", "nature"], aka: "эко, экология, сортировка мусора, zero waste" },
+      { id: 187, icon: "world", name: "Digital nomad", tags: ["rare", "online", "travel"], aka: "цифровой кочевник, удалёнка, номад, работа из любой точки" }
     ]}
   ],
 

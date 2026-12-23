@@ -123,6 +123,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Джаз",   // Jazz
       "13": "Саундтреки",   // Soundtracks
+      "147": "Lo-fi/чилл",   // Lo-fi/chill
+      "148": "Панк",   // Punk
       // 🎮 Games
       "14": "Шутеры",   // Shooters
       "15": "Экшн",   // Action
@@ -138,6 +140,9 @@ window.APP_LANGS = {
       "25": "Инди-игры",   // Indie games
       "26": "Хорроры",   // Horror games
       "27": "Визуальные новеллы",   // Visual novels
+      "149": "Уютные игры",   // Cozy games
+      "150": "Ретро-игры",   // Retro games
+      "151": "Рогалики",   // Roguelikes
       // 🎬 Movies
       "28": "Комедия",   // Comedy
       "29": "Экшн/боевики",   // Action movies
@@ -151,6 +156,9 @@ window.APP_LANGS = {
       "37": "Фэнтези",   // Fantasy
       "38": "Документальное",   // Documentary
       "39": "Авторское кино",   // Arthouse
+      "152": "Военные фильмы",   // War films
+      "153": "Криминальные фильмы",   // Crime films
+      "154": "Фильмы о супергероях",   // Superhero films
       // 📺 TV series
       "40": "Сериалы вечерами",   // Series in the evening
       "41": "Ситкомы",   // Sitcoms
@@ -161,6 +169,10 @@ window.APP_LANGS = {
       "46": "Тру-крайм",   // True crime
       "47": "Реалити-шоу",   // Reality shows
       "48": "Пересматриваю любимое",   // Rewatching favourites
+      "155": "Научно-фантастические сериалы",   // Sci-fi series
+      "156": "Взрослая анимация",   // Adult animation
+      "157": "Исторические драмы",   // Historical dramas
+      "158": "Медицинские драмы",   // Medical dramas
       // 📚 Books
       "49": "Любовные романы",   // Romance novels
       "50": "Научная фантастика",   // Science fiction
@@ -175,6 +187,7 @@ window.APP_LANGS = {
       "59": "Научпоп",   // Popular science
       "60": "Манга/манхва",   // Manga/manhwa
       "61": "Биографии",   // Biographies
+      "159": "Классическая литература",   // Classic literature
       // 🔬 Science
       "62": "Психология",   // Psychology
       "63": "История",   // History
@@ -190,6 +203,10 @@ window.APP_LANGS = {
       "73": "Философия",   // Philosophy
       "74": "Лингвистика",   // Linguistics
       "75": "Археология",   // Archaeology
+      "160": "Космос/астрономия",   // Space/astronomy
+      "161": "Нейронауки",   // Neuroscience
+      "162": "Экология",   // Ecology
+      "163": "Инженерия",   // Engineering
       // 💬 Online
       "76": "Мемы",   // Memes
       "77": "Подкасты",   // Podcasts
@@ -201,6 +218,9 @@ window.APP_LANGS = {
       "83": "Discord-сообщества",   // Discord communities
       "84": "Фандомы/фанфики",   // Fandoms/fanfiction
       "85": "Залипаю в Википедии",   // Wikipedia rabbit holes
+      "164": "Нейросети/ИИ",   // AI tools
+      "165": "Криптовалюты",   // Crypto
+      "166": "Программирование как хобби",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Прогулки",   // Walks
       "87": "Кафе/пабы",   // Cafés/pubs
@@ -214,6 +234,9 @@ window.APP_LANGS = {
       "95": "Театр/стендап",   // Theatre/stand-up
       "96": "Квизы/квесты",   // Quizzes/escape rooms
       "97": "Рыбалка/тихая охота",   // Fishing/foraging
+      "167": "Походы/кемпинг",   // Hiking/camping
+      "168": "Шопинг",   // Shopping
+      "169": "Рестораны/гастротуры",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Зал",   // Gym
       "99": "Смотрю спорт",   // Watching sports
@@ -227,6 +250,10 @@ window.APP_LANGS = {
       "107": "Зимние виды",   // Winter sports
       "108": "Скалолазание",   // Climbing
       "109": "Экстрим",   // Extreme sports
+      "170": "Теннис/бадминтон",   // Tennis/badminton
+      "171": "Скейт/ролики",   // Skating/rollerblading
+      "172": "Растяжка/пилатес",   // Stretching/pilates
+      "173": "Конный спорт",   // Horse riding
       // 🎨 Hobbies
       "110": "Рисование",   // Drawing
       "111": "Кулинария",   // Cooking
@@ -241,6 +268,13 @@ window.APP_LANGS = {
       "120": "Коллекционирование",   // Collecting
       "121": "Пирсинг/тату",   // Piercing/tattoos
       "122": "DIY/мастерю",   // DIY/making things
+      "174": "Изучение языков",   // Learning languages
+      "175": "Мода/стиль",   // Fashion/style
+      "176": "Макияж/уход",   // Makeup/skincare
+      "177": "Пазлы/кроссворды",   // Puzzles/crosswords
+      "178": "LEGO/модели",   // LEGO/models
+      "179": "Машины/мотоциклы",   // Cars/motorbikes
+      "180": "Другие питомцы",   // Other pets
       // 🧩 Alternative
       "123": "Аниме",   // Anime
       "124": "Американские мультфильмы",   // American cartoons
@@ -254,6 +288,10 @@ window.APP_LANGS = {
       "132": "Альтернативные науки",   // Alternative science
       "133": "Урбекс",   // Urbex
       "134": "Историческая реконструкция",   // Historical reenactment
+      "181": "VTubers",   // VTubers
+      "182": "Фурри",   // Furry
+      "183": "Осознанные сновидения",   // Lucid dreaming
+      "184": "Ролевые игры живого действия (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Сова",   // Night owl
       "136": "Жаворонок",   // Early bird
@@ -266,7 +304,10 @@ window.APP_LANGS = {
       "143": "Не пью",   // Don't drink
       "144": "ЗОЖ",   // Healthy lifestyle
       "145": "Психотерапия/осознанность",   // Therapy/mindfulness
-      "146": "Волонтёрство"   // Volunteering
+      "146": "Волонтёрство",   // Volunteering
+      "185": "Вегетарианство/веганство",   // Vegetarian/vegan
+      "186": "Эко-привычки",   // Eco-friendly habits
+      "187": "Цифровой кочевник"   // Digital nomad
     },
     "tags": {
       "mainstream": "мейнстрим",   // mainstream
@@ -282,7 +323,11 @@ window.APP_LANGS = {
       "mystic": "мистическое",   // mystic
       "online": "онлайн",   // online
       "nature": "природа",   // nature
-      "nostalgia": "ностальгия"   // nostalgia
+      "nostalgia": "ностальгия",   // nostalgia
+      "food": "еда",   // foodie
+      "animals": "животные",   // animals
+      "travel": "путешествия",   // travel
+      "style": "стиль"   // style
     },
     "blocks": {
       "support.title": "Покормить разработчика",
@@ -399,6 +444,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Джаз",   // Jazz
       "13": "Саундтреки",   // Soundtracks
+      "147": "Lo-fi/чил",   // Lo-fi/chill
+      "148": "Панк",   // Punk
       // 🎮 Games
       "14": "Шутери",   // Shooters
       "15": "Екшн",   // Action
@@ -414,6 +461,9 @@ window.APP_LANGS = {
       "25": "Інді-ігри",   // Indie games
       "26": "Горори",   // Horror games
       "27": "Візуальні новели",   // Visual novels
+      "149": "Затишні ігри",   // Cozy games
+      "150": "Ретро-ігри",   // Retro games
+      "151": "Рогалики",   // Roguelikes
       // 🎬 Movies
       "28": "Комедія",   // Comedy
       "29": "Екшн/бойовики",   // Action movies
@@ -427,6 +477,9 @@ window.APP_LANGS = {
       "37": "Фентезі",   // Fantasy
       "38": "Документальне",   // Documentary
       "39": "Авторське кіно",   // Arthouse
+      "152": "Воєнні фільми",   // War films
+      "153": "Кримінальні фільми",   // Crime films
+      "154": "Фільми про супергероїв",   // Superhero films
       // 📺 TV series
       "40": "Серіали вечорами",   // Series in the evening
       "41": "Ситкоми",   // Sitcoms
@@ -437,6 +490,10 @@ window.APP_LANGS = {
       "46": "Тру-крайм",   // True crime
       "47": "Реаліті-шоу",   // Reality shows
       "48": "Передивляюся улюблене",   // Rewatching favourites
+      "155": "Науково-фантастичні серіали",   // Sci-fi series
+      "156": "Доросла анімація",   // Adult animation
+      "157": "Історичні драми",   // Historical dramas
+      "158": "Медичні драми",   // Medical dramas
       // 📚 Books
       "49": "Любовні романи",   // Romance novels
       "50": "Наукова фантастика",   // Science fiction
@@ -451,6 +508,7 @@ window.APP_LANGS = {
       "59": "Науково-популярні",   // Popular science
       "60": "Манґа/манхва",   // Manga/manhwa
       "61": "Біографії",   // Biographies
+      "159": "Класична література",   // Classic literature
       // 🔬 Science
       "62": "Психологія",   // Psychology
       "63": "Історія",   // History
@@ -466,6 +524,10 @@ window.APP_LANGS = {
       "73": "Філософія",   // Philosophy
       "74": "Лінгвістика",   // Linguistics
       "75": "Археологія",   // Archaeology
+      "160": "Космос/астрономія",   // Space/astronomy
+      "161": "Нейронауки",   // Neuroscience
+      "162": "Екологія",   // Ecology
+      "163": "Інженерія",   // Engineering
       // 💬 Online
       "76": "Меми",   // Memes
       "77": "Подкасти",   // Podcasts
@@ -477,6 +539,9 @@ window.APP_LANGS = {
       "83": "Discord-спільноти",   // Discord communities
       "84": "Фандоми/фанфіки",   // Fandoms/fanfiction
       "85": "Залипаю у Вікіпедії",   // Wikipedia rabbit holes
+      "164": "Нейромережі/ШІ",   // AI tools
+      "165": "Криптовалюти",   // Crypto
+      "166": "Програмування як хобі",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Прогулянки",   // Walks
       "87": "Кафе/паби",   // Cafés/pubs
@@ -490,6 +555,9 @@ window.APP_LANGS = {
       "95": "Театр/стендап",   // Theatre/stand-up
       "96": "Квізи/квести",   // Quizzes/escape rooms
       "97": "Риболовля/тихе полювання",   // Fishing/foraging
+      "167": "Походи/кемпінг",   // Hiking/camping
+      "168": "Шопінг",   // Shopping
+      "169": "Ресторани/гастротури",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Зал",   // Gym
       "99": "Дивлюся спорт",   // Watching sports
@@ -503,6 +571,10 @@ window.APP_LANGS = {
       "107": "Зимові види",   // Winter sports
       "108": "Скелелазіння",   // Climbing
       "109": "Екстрим",   // Extreme sports
+      "170": "Теніс/бадмінтон",   // Tennis/badminton
+      "171": "Скейт/ролики",   // Skating/rollerblading
+      "172": "Розтяжка/пілатес",   // Stretching/pilates
+      "173": "Кінний спорт",   // Horse riding
       // 🎨 Hobbies
       "110": "Малювання",   // Drawing
       "111": "Кулінарія",   // Cooking
@@ -517,6 +589,13 @@ window.APP_LANGS = {
       "120": "Колекціонування",   // Collecting
       "121": "Пірсинг/тату",   // Piercing/tattoos
       "122": "DIY/майструю",   // DIY/making things
+      "174": "Вивчення мов",   // Learning languages
+      "175": "Мода/стиль",   // Fashion/style
+      "176": "Макіяж/догляд",   // Makeup/skincare
+      "177": "Пазли/кросворди",   // Puzzles/crosswords
+      "178": "LEGO/моделі",   // LEGO/models
+      "179": "Машини/мотоцикли",   // Cars/motorbikes
+      "180": "Інші домашні тварини",   // Other pets
       // 🧩 Alternative
       "123": "Аніме",   // Anime
       "124": "Американські мультфільми",   // American cartoons
@@ -530,6 +609,10 @@ window.APP_LANGS = {
       "132": "Альтернативні науки",   // Alternative science
       "133": "Урбекс",   // Urbex
       "134": "Історична реконструкція",   // Historical reenactment
+      "181": "VTubers",   // VTubers
+      "182": "Фурі",   // Furry
+      "183": "Усвідомлені сновидіння",   // Lucid dreaming
+      "184": "Рольові ігри живої дії (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Сова",   // Night owl
       "136": "Жайворонок",   // Early bird
@@ -542,7 +625,10 @@ window.APP_LANGS = {
       "143": "Не п'ю",   // Don't drink
       "144": "Здоровий спосіб життя",   // Healthy lifestyle
       "145": "Психотерапія/усвідомленість",   // Therapy/mindfulness
-      "146": "Волонтерство"   // Volunteering
+      "146": "Волонтерство",   // Volunteering
+      "185": "Вегетаріанство/веганство",   // Vegetarian/vegan
+      "186": "Екозвички",   // Eco-friendly habits
+      "187": "Цифровий кочівник"   // Digital nomad
     },
     "tags": {
       "mainstream": "мейнстрим",   // mainstream
@@ -558,7 +644,11 @@ window.APP_LANGS = {
       "mystic": "містичне",   // mystic
       "online": "онлайн",   // online
       "nature": "природа",   // nature
-      "nostalgia": "ностальгія"   // nostalgia
+      "nostalgia": "ностальгія",   // nostalgia
+      "food": "їжа",   // foodie
+      "animals": "тварини",   // animals
+      "travel": "подорожі",   // travel
+      "style": "стиль"   // style
     },
     "blocks": {
       "support.title": "Погодувати розробника",
@@ -675,6 +765,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Джаз",   // Jazz
       "13": "Саўндтрэкі",   // Soundtracks
+      "147": "Lo-fi/чыл",   // Lo-fi/chill
+      "148": "Панк",   // Punk
       // 🎮 Games
       "14": "Шутэры",   // Shooters
       "15": "Экшн",   // Action
@@ -690,6 +782,9 @@ window.APP_LANGS = {
       "25": "Індзі-гульні",   // Indie games
       "26": "Хорары",   // Horror games
       "27": "Візуальныя навэлы",   // Visual novels
+      "149": "Утульныя гульні",   // Cozy games
+      "150": "Рэтра-гульні",   // Retro games
+      "151": "Рогалікі",   // Roguelikes
       // 🎬 Movies
       "28": "Камедыя",   // Comedy
       "29": "Экшн/баевікі",   // Action movies
@@ -703,6 +798,9 @@ window.APP_LANGS = {
       "37": "Фэнтэзі",   // Fantasy
       "38": "Дакументальнае",   // Documentary
       "39": "Аўтарскае кіно",   // Arthouse
+      "152": "Ваенныя фільмы",   // War films
+      "153": "Крымінальныя фільмы",   // Crime films
+      "154": "Фільмы пра супергерояў",   // Superhero films
       // 📺 TV series
       "40": "Серыялы вечарамі",   // Series in the evening
       "41": "Сіткомы",   // Sitcoms
@@ -713,6 +811,10 @@ window.APP_LANGS = {
       "46": "Тру-крайм",   // True crime
       "47": "Рэаліці-шоў",   // Reality shows
       "48": "Перагледжваю любімае",   // Rewatching favourites
+      "155": "Навукова-фантастычныя серыялы",   // Sci-fi series
+      "156": "Дарослая анімацыя",   // Adult animation
+      "157": "Гістарычныя драмы",   // Historical dramas
+      "158": "Медыцынскія драмы",   // Medical dramas
       // 📚 Books
       "49": "Любоўныя раманы",   // Romance novels
       "50": "Навуковая фантастыка",   // Science fiction
@@ -727,6 +829,7 @@ window.APP_LANGS = {
       "59": "Навукапоп",   // Popular science
       "60": "Манга/манхва",   // Manga/manhwa
       "61": "Біяграфіі",   // Biographies
+      "159": "Класічная літаратура",   // Classic literature
       // 🔬 Science
       "62": "Псіхалогія",   // Psychology
       "63": "Гісторыя",   // History
@@ -742,6 +845,10 @@ window.APP_LANGS = {
       "73": "Філасофія",   // Philosophy
       "74": "Лінгвістыка",   // Linguistics
       "75": "Археалогія",   // Archaeology
+      "160": "Космас/астраномія",   // Space/astronomy
+      "161": "Нейранавукі",   // Neuroscience
+      "162": "Экалогія",   // Ecology
+      "163": "Інжынерыя",   // Engineering
       // 💬 Online
       "76": "Мемы",   // Memes
       "77": "Падкасты",   // Podcasts
@@ -753,6 +860,9 @@ window.APP_LANGS = {
       "83": "Discord-суполкі",   // Discord communities
       "84": "Фандомы/фанфікі",   // Fandoms/fanfiction
       "85": "Заліпаю ў Вікіпедыі",   // Wikipedia rabbit holes
+      "164": "Нейрасеткі/ШІ",   // AI tools
+      "165": "Крыптавалюты",   // Crypto
+      "166": "Праграмаванне як хобі",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Шпацыры",   // Walks
       "87": "Кавярні/пабы",   // Cafés/pubs
@@ -766,6 +876,9 @@ window.APP_LANGS = {
       "95": "Тэатр/стэндап",   // Theatre/stand-up
       "96": "Квізы/квэсты",   // Quizzes/escape rooms
       "97": "Рыбалка/ціхае паляванне",   // Fishing/foraging
+      "167": "Паходы/кемпінг",   // Hiking/camping
+      "168": "Шопінг",   // Shopping
+      "169": "Рэстараны/гастратуры",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Зала",   // Gym
       "99": "Гляджу спорт",   // Watching sports
@@ -779,6 +892,10 @@ window.APP_LANGS = {
       "107": "Зімовыя віды",   // Winter sports
       "108": "Скалалажанне",   // Climbing
       "109": "Экстрым",   // Extreme sports
+      "170": "Тэніс/бадмінтон",   // Tennis/badminton
+      "171": "Скейт/ролікі",   // Skating/rollerblading
+      "172": "Расцяжка/пілатэс",   // Stretching/pilates
+      "173": "Конны спорт",   // Horse riding
       // 🎨 Hobbies
       "110": "Маляванне",   // Drawing
       "111": "Кулінарыя",   // Cooking
@@ -793,6 +910,13 @@ window.APP_LANGS = {
       "120": "Калекцыянаванне",   // Collecting
       "121": "Пірсінг/тату",   // Piercing/tattoos
       "122": "DIY/майструю",   // DIY/making things
+      "174": "Вывучэнне моў",   // Learning languages
+      "175": "Мода/стыль",   // Fashion/style
+      "176": "Макіяж/догляд",   // Makeup/skincare
+      "177": "Пазлы/красворды",   // Puzzles/crosswords
+      "178": "LEGO/мадэлі",   // LEGO/models
+      "179": "Машыны/матацыклы",   // Cars/motorbikes
+      "180": "Іншыя гадаванцы",   // Other pets
       // 🧩 Alternative
       "123": "Анімэ",   // Anime
       "124": "Амерыканскія мультфільмы",   // American cartoons
@@ -806,6 +930,10 @@ window.APP_LANGS = {
       "132": "Альтэрнатыўныя навукі",   // Alternative science
       "133": "Урбекс",   // Urbex
       "134": "Гістарычная рэканструкцыя",   // Historical reenactment
+      "181": "VTubers",   // VTubers
+      "182": "Фуры",   // Furry
+      "183": "Усвядомленыя сны",   // Lucid dreaming
+      "184": "Ролевыя гульні жывога дзеяння (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Сава",   // Night owl
       "136": "Жаваранак",   // Early bird
@@ -818,7 +946,10 @@ window.APP_LANGS = {
       "143": "Не п'ю",   // Don't drink
       "144": "Здаровы лад жыцця",   // Healthy lifestyle
       "145": "Псіхатэрапія/усвядомленасць",   // Therapy/mindfulness
-      "146": "Валанцёрства"   // Volunteering
+      "146": "Валанцёрства",   // Volunteering
+      "185": "Вегетарыянства/веганства",   // Vegetarian/vegan
+      "186": "Эка-звычкі",   // Eco-friendly habits
+      "187": "Лічбавы качэўнік"   // Digital nomad
     },
     "tags": {
       "mainstream": "мэйнстрым",   // mainstream
@@ -834,7 +965,11 @@ window.APP_LANGS = {
       "mystic": "містычнае",   // mystic
       "online": "анлайн",   // online
       "nature": "прырода",   // nature
-      "nostalgia": "настальгія"   // nostalgia
+      "nostalgia": "настальгія",   // nostalgia
+      "food": "ежа",   // foodie
+      "animals": "жывёлы",   // animals
+      "travel": "падарожжы",   // travel
+      "style": "стыль"   // style
     },
     "blocks": {
       "support.title": "Пакарміць распрацоўшчыка",
@@ -951,6 +1086,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Джаз",   // Jazz
       "13": "Саундтректер",   // Soundtracks
+      "147": "Lo-fi/чилл",   // Lo-fi/chill
+      "148": "Панк",   // Punk
       // 🎮 Games
       "14": "Шутерлер",   // Shooters
       "15": "Экшн",   // Action
@@ -966,6 +1103,9 @@ window.APP_LANGS = {
       "25": "Инди-ойындар",   // Indie games
       "26": "Қорқынышты ойындар",   // Horror games
       "27": "Визуалды новеллалар",   // Visual novels
+      "149": "Жайлы ойындар",   // Cozy games
+      "150": "Ретро ойындар",   // Retro games
+      "151": "Роглайктар",   // Roguelikes
       // 🎬 Movies
       "28": "Комедия",   // Comedy
       "29": "Экшн/боевиктер",   // Action movies
@@ -979,6 +1119,9 @@ window.APP_LANGS = {
       "37": "Фэнтези",   // Fantasy
       "38": "Деректі фильмдер",   // Documentary
       "39": "Авторлық кино",   // Arthouse
+      "152": "Соғыс фильмдері",   // War films
+      "153": "Қылмыстық фильмдер",   // Crime films
+      "154": "Суперқаһармандар туралы фильмдер",   // Superhero films
       // 📺 TV series
       "40": "Кешкі телехикаялар",   // Series in the evening
       "41": "Ситкомдар",   // Sitcoms
@@ -989,6 +1132,10 @@ window.APP_LANGS = {
       "46": "Тру-крайм",   // True crime
       "47": "Реалити-шоу",   // Reality shows
       "48": "Сүйіктілерімді қайта көремін",   // Rewatching favourites
+      "155": "Ғылыми-фантастикалық телехикаялар",   // Sci-fi series
+      "156": "Ересектерге арналған анимация",   // Adult animation
+      "157": "Тарихи драмалар",   // Historical dramas
+      "158": "Медициналық драмалар",   // Medical dramas
       // 📚 Books
       "49": "Махаббат романдары",   // Romance novels
       "50": "Ғылыми фантастика",   // Science fiction
@@ -1003,6 +1150,7 @@ window.APP_LANGS = {
       "59": "Ғылыми-көпшілік",   // Popular science
       "60": "Манга/манхва",   // Manga/manhwa
       "61": "Өмірбаяндар",   // Biographies
+      "159": "Классикалық әдебиет",   // Classic literature
       // 🔬 Science
       "62": "Психология",   // Psychology
       "63": "Тарих",   // History
@@ -1018,6 +1166,10 @@ window.APP_LANGS = {
       "73": "Философия",   // Philosophy
       "74": "Тіл білімі",   // Linguistics
       "75": "Археология",   // Archaeology
+      "160": "Ғарыш/астрономия",   // Space/astronomy
+      "161": "Нейроғылым",   // Neuroscience
+      "162": "Экология",   // Ecology
+      "163": "Инженерия",   // Engineering
       // 💬 Online
       "76": "Мемдер",   // Memes
       "77": "Подкасттар",   // Podcasts
@@ -1029,6 +1181,9 @@ window.APP_LANGS = {
       "83": "Discord-қауымдастықтар",   // Discord communities
       "84": "Фандомдар/фанфиктер",   // Fandoms/fanfiction
       "85": "Уикипедияға берілемін",   // Wikipedia rabbit holes
+      "164": "Нейрожелілер/ЖИ",   // AI tools
+      "165": "Криптовалюта",   // Crypto
+      "166": "Хобби ретінде бағдарламалау",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Серуендеу",   // Walks
       "87": "Кафе/пабтар",   // Cafés/pubs
@@ -1042,6 +1197,9 @@ window.APP_LANGS = {
       "95": "Театр/стендап",   // Theatre/stand-up
       "96": "Квиздер/квесттер",   // Quizzes/escape rooms
       "97": "Балық аулау/саңырауқұлақ теру",   // Fishing/foraging
+      "167": "Жорықтар/кемпинг",   // Hiking/camping
+      "168": "Шопинг",   // Shopping
+      "169": "Мейрамханалар/гастротурлар",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Жаттығу залы",   // Gym
       "99": "Спорт көремін",   // Watching sports
@@ -1055,6 +1213,10 @@ window.APP_LANGS = {
       "107": "Қысқы спорт",   // Winter sports
       "108": "Жартасқа өрмелеу",   // Climbing
       "109": "Экстрим",   // Extreme sports
+      "170": "Теннис/бадминтон",   // Tennis/badminton
+      "171": "Скейт/роликтер",   // Skating/rollerblading
+      "172": "Созылу/пилатес",   // Stretching/pilates
+      "173": "Атспорты",   // Horse riding
       // 🎨 Hobbies
       "110": "Сурет салу",   // Drawing
       "111": "Аспаздық",   // Cooking
@@ -1069,6 +1231,13 @@ window.APP_LANGS = {
       "120": "Коллекция жинау",   // Collecting
       "121": "Пирсинг/тату",   // Piercing/tattoos
       "122": "DIY/өз қолыммен жасаймын",   // DIY/making things
+      "174": "Тіл үйрену",   // Learning languages
+      "175": "Сән/стиль",   // Fashion/style
+      "176": "Макияж/күтім",   // Makeup/skincare
+      "177": "Пазлдар/сөзжұмбақтар",   // Puzzles/crosswords
+      "178": "LEGO/модельдер",   // LEGO/models
+      "179": "Көліктер/мотоциклдер",   // Cars/motorbikes
+      "180": "Басқа үй жануарлары",   // Other pets
       // 🧩 Alternative
       "123": "Аниме",   // Anime
       "124": "Америка мультфильмдері",   // American cartoons
@@ -1082,6 +1251,10 @@ window.APP_LANGS = {
       "132": "Балама ғылымдар",   // Alternative science
       "133": "Урбекс",   // Urbex
       "134": "Тарихи реконструкция",   // Historical reenactment
+      "181": "VTubers",   // VTubers
+      "182": "Фурри",   // Furry
+      "183": "Саналы түс көру",   // Lucid dreaming
+      "184": "Тірі рөлдік ойындар (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Түнгі құс",   // Night owl
       "136": "Ерте тұрамын",   // Early bird
@@ -1094,7 +1267,10 @@ window.APP_LANGS = {
       "143": "Ішімдік ішпеймін",   // Don't drink
       "144": "Салауатты өмір салты",   // Healthy lifestyle
       "145": "Психотерапия/саналылық",   // Therapy/mindfulness
-      "146": "Волонтерлік"   // Volunteering
+      "146": "Волонтерлік",   // Volunteering
+      "185": "Вегетариандық/вегандық",   // Vegetarian/vegan
+      "186": "Эко-әдеттер",   // Eco-friendly habits
+      "187": "Цифрлық көшпенді"   // Digital nomad
     },
     "tags": {
       "mainstream": "мейнстрим",   // mainstream
@@ -1110,7 +1286,11 @@ window.APP_LANGS = {
       "mystic": "мистикалық",   // mystic
       "online": "онлайн",   // online
       "nature": "табиғат",   // nature
-      "nostalgia": "ностальгия"   // nostalgia
+      "nostalgia": "ностальгия",   // nostalgia
+      "food": "тағам",   // foodie
+      "animals": "жануарлар",   // animals
+      "travel": "саяхат",   // travel
+      "style": "стиль"   // style
     },
     "blocks": {
       "support.title": "Әзірлеушіні тамақтандыру",
@@ -1227,6 +1407,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jaz",   // Jazz
       "13": "Saundtreklar",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Pank",   // Punk
       // 🎮 Games
       "14": "Shuterlar",   // Shooters
       "15": "Ekshn",   // Action
@@ -1242,6 +1424,9 @@ window.APP_LANGS = {
       "25": "Indi o‘yinlar",   // Indie games
       "26": "Qo‘rqinchli o‘yinlar",   // Horror games
       "27": "Vizual romanlar",   // Visual novels
+      "149": "Shinam oʻyinlar",   // Cozy games
+      "150": "Retro oʻyinlar",   // Retro games
+      "151": "Roguelike oʻyinlar",   // Roguelikes
       // 🎬 Movies
       "28": "Komediya",   // Comedy
       "29": "Ekshn/jangari filmlar",   // Action movies
@@ -1255,6 +1440,9 @@ window.APP_LANGS = {
       "37": "Fentezi",   // Fantasy
       "38": "Hujjatli filmlar",   // Documentary
       "39": "Mualliflik kinosi",   // Arthouse
+      "152": "Urush haqidagi filmlar",   // War films
+      "153": "Kriminal filmlar",   // Crime films
+      "154": "Superqahramonlar haqidagi filmlar",   // Superhero films
       // 📺 TV series
       "40": "Kechki seriallar",   // Series in the evening
       "41": "Sitkomlar",   // Sitcoms
@@ -1265,6 +1453,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Realiti-shou",   // Reality shows
       "48": "Sevimlilarimni qayta ko‘raman",   // Rewatching favourites
+      "155": "Ilmiy-fantastik seriallar",   // Sci-fi series
+      "156": "Kattalar uchun animatsiya",   // Adult animation
+      "157": "Tarixiy dramalar",   // Historical dramas
+      "158": "Tibbiy dramalar",   // Medical dramas
       // 📚 Books
       "49": "Sevgi romanlari",   // Romance novels
       "50": "Ilmiy fantastika",   // Science fiction
@@ -1279,6 +1471,7 @@ window.APP_LANGS = {
       "59": "Ilmiy-ommabop",   // Popular science
       "60": "Manga/manxva",   // Manga/manhwa
       "61": "Biografiyalar",   // Biographies
+      "159": "Klassik adabiyot",   // Classic literature
       // 🔬 Science
       "62": "Psixologiya",   // Psychology
       "63": "Tarix",   // History
@@ -1294,6 +1487,10 @@ window.APP_LANGS = {
       "73": "Falsafa",   // Philosophy
       "74": "Tilshunoslik",   // Linguistics
       "75": "Arxeologiya",   // Archaeology
+      "160": "Koinot/astronomiya",   // Space/astronomy
+      "161": "Neyrofan",   // Neuroscience
+      "162": "Ekologiya",   // Ecology
+      "163": "Muhandislik",   // Engineering
       // 💬 Online
       "76": "Memlar",   // Memes
       "77": "Podkastlar",   // Podcasts
@@ -1305,6 +1502,9 @@ window.APP_LANGS = {
       "83": "Discord hamjamiyatlari",   // Discord communities
       "84": "Fandomlar/fanfiklar",   // Fandoms/fanfiction
       "85": "Vikipediyaga sho‘ng‘iyman",   // Wikipedia rabbit holes
+      "164": "Neyrotarmoqlar/SI",   // AI tools
+      "165": "Kriptovalyuta",   // Crypto
+      "166": "Hobbi sifatida dasturlash",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Sayr",   // Walks
       "87": "Kafe/pablar",   // Cafés/pubs
@@ -1318,6 +1518,9 @@ window.APP_LANGS = {
       "95": "Teatr/stendap",   // Theatre/stand-up
       "96": "Kvizlar/kvestlar",   // Quizzes/escape rooms
       "97": "Baliq ovi/qo‘ziqorin terish",   // Fishing/foraging
+      "167": "Piyoda sayr/kemping",   // Hiking/camping
+      "168": "Shoping",   // Shopping
+      "169": "Restoranlar/gastroturlar",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Sport zali",   // Gym
       "99": "Sport tomosha qilaman",   // Watching sports
@@ -1331,6 +1534,10 @@ window.APP_LANGS = {
       "107": "Qishki sport",   // Winter sports
       "108": "Qoyaga chiqish",   // Climbing
       "109": "Ekstrim",   // Extreme sports
+      "170": "Tennis/badminton",   // Tennis/badminton
+      "171": "Skeytbord/rolik",   // Skating/rollerblading
+      "172": "Choʻzilish/pilates",   // Stretching/pilates
+      "173": "Ot sporti",   // Horse riding
       // 🎨 Hobbies
       "110": "Rasm chizish",   // Drawing
       "111": "Pazandalik",   // Cooking
@@ -1345,6 +1552,13 @@ window.APP_LANGS = {
       "120": "Kolleksiya yig‘ish",   // Collecting
       "121": "Pirsing/tatu",   // Piercing/tattoos
       "122": "DIY/o‘zim yasayman",   // DIY/making things
+      "174": "Til oʻrganish",   // Learning languages
+      "175": "Moda/uslub",   // Fashion/style
+      "176": "Makiyaj/parvarish",   // Makeup/skincare
+      "177": "Boshqotirmalar/krossvordlar",   // Puzzles/crosswords
+      "178": "LEGO/modellar",   // LEGO/models
+      "179": "Mashinalar/mototsikllar",   // Cars/motorbikes
+      "180": "Boshqa uy hayvonlari",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerika multfilmlari",   // American cartoons
@@ -1358,6 +1572,10 @@ window.APP_LANGS = {
       "132": "Muqobil fanlar",   // Alternative science
       "133": "Urbeks",   // Urbex
       "134": "Tarixiy rekonstruksiya",   // Historical reenactment
+      "181": "VTuberlar",   // VTubers
+      "182": "Furri",   // Furry
+      "183": "Ongli tushlar",   // Lucid dreaming
+      "184": "Jonli rolli oʻyinlar (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Boyqush",   // Night owl
       "136": "Erta turuvchi",   // Early bird
@@ -1370,7 +1588,10 @@ window.APP_LANGS = {
       "143": "Ichmayman",   // Don't drink
       "144": "Sog‘lom turmush tarzi",   // Healthy lifestyle
       "145": "Psixoterapiya/ongli yashash",   // Therapy/mindfulness
-      "146": "Volontyorlik"   // Volunteering
+      "146": "Volontyorlik",   // Volunteering
+      "185": "Vegetarianlik/veganlik",   // Vegetarian/vegan
+      "186": "Eko-odatlar",   // Eco-friendly habits
+      "187": "Raqamli koʻchmanchi"   // Digital nomad
     },
     "tags": {
       "mainstream": "meynstrim",   // mainstream
@@ -1386,7 +1607,11 @@ window.APP_LANGS = {
       "mystic": "mistik",   // mystic
       "online": "onlayn",   // online
       "nature": "tabiat",   // nature
-      "nostalgia": "nostalgiya"   // nostalgia
+      "nostalgia": "nostalgiya",   // nostalgia
+      "food": "taom",   // foodie
+      "animals": "hayvonlar",   // animals
+      "travel": "sayohat",   // travel
+      "style": "uslub"   // style
     },
     "blocks": {
       "support.title": "Dasturchini boqish",
@@ -1503,6 +1728,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Джаз",   // Jazz
       "13": "Саундтректер",   // Soundtracks
+      "147": "Lo-fi/чилл",   // Lo-fi/chill
+      "148": "Панк",   // Punk
       // 🎮 Games
       "14": "Шутерлер",   // Shooters
       "15": "Экшн",   // Action
@@ -1518,6 +1745,9 @@ window.APP_LANGS = {
       "25": "Инди-оюндар",   // Indie games
       "26": "Коркунучтуу оюндар",   // Horror games
       "27": "Визуалдык новеллалар",   // Visual novels
+      "149": "Жайлуу оюндар",   // Cozy games
+      "150": "Ретро оюндар",   // Retro games
+      "151": "Роглайктар",   // Roguelikes
       // 🎬 Movies
       "28": "Комедия",   // Comedy
       "29": "Экшн/боевиктер",   // Action movies
@@ -1531,6 +1761,9 @@ window.APP_LANGS = {
       "37": "Фэнтези",   // Fantasy
       "38": "Документалдык тасмалар",   // Documentary
       "39": "Автордук кино",   // Arthouse
+      "152": "Согуш тасмалары",   // War films
+      "153": "Кылмыш тасмалары",   // Crime films
+      "154": "Супербаатырлар жөнүндө тасмалар",   // Superhero films
       // 📺 TV series
       "40": "Кечки сериалдар",   // Series in the evening
       "41": "Ситкомдор",   // Sitcoms
@@ -1541,6 +1774,10 @@ window.APP_LANGS = {
       "46": "Тру-крайм",   // True crime
       "47": "Реалити-шоу",   // Reality shows
       "48": "Сүйүктүүлөрүмдү кайра көрөм",   // Rewatching favourites
+      "155": "Илимий-фантастикалык сериалдар",   // Sci-fi series
+      "156": "Чоңдорго арналган анимация",   // Adult animation
+      "157": "Тарыхый драмалар",   // Historical dramas
+      "158": "Медициналык драмалар",   // Medical dramas
       // 📚 Books
       "49": "Сүйүү романдары",   // Romance novels
       "50": "Илимий фантастика",   // Science fiction
@@ -1555,6 +1792,7 @@ window.APP_LANGS = {
       "59": "Илимий-популярдуу",   // Popular science
       "60": "Манга/манхва",   // Manga/manhwa
       "61": "Өмүр баяндар",   // Biographies
+      "159": "Классикалык адабият",   // Classic literature
       // 🔬 Science
       "62": "Психология",   // Psychology
       "63": "Тарых",   // History
@@ -1570,6 +1808,10 @@ window.APP_LANGS = {
       "73": "Философия",   // Philosophy
       "74": "Тил илими",   // Linguistics
       "75": "Археология",   // Archaeology
+      "160": "Космос/астрономия",   // Space/astronomy
+      "161": "Нейроилим",   // Neuroscience
+      "162": "Экология",   // Ecology
+      "163": "Инженерия",   // Engineering
       // 💬 Online
       "76": "Мемдер",   // Memes
       "77": "Подкасттар",   // Podcasts
@@ -1581,6 +1823,9 @@ window.APP_LANGS = {
       "83": "Discord-жамааттар",   // Discord communities
       "84": "Фандомдор/фанфиктер",   // Fandoms/fanfiction
       "85": "Википедияга батып калам",   // Wikipedia rabbit holes
+      "164": "Нейротармактар/ЖИ",   // AI tools
+      "165": "Криптовалюта",   // Crypto
+      "166": "Хобби катары программалоо",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Сейилдөө",   // Walks
       "87": "Кафе/пабдар",   // Cafés/pubs
@@ -1594,6 +1839,9 @@ window.APP_LANGS = {
       "95": "Театр/стендап",   // Theatre/stand-up
       "96": "Квиздер/квесттер",   // Quizzes/escape rooms
       "97": "Балык уулоо/козу карын терүү",   // Fishing/foraging
+      "167": "Жөө саякат/кемпинг",   // Hiking/camping
+      "168": "Шопинг",   // Shopping
+      "169": "Ресторандар/гастротурлар",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Спорт зал",   // Gym
       "99": "Спорт көрөм",   // Watching sports
@@ -1607,6 +1855,10 @@ window.APP_LANGS = {
       "107": "Кышкы спорт",   // Winter sports
       "108": "Аскага чыгуу",   // Climbing
       "109": "Экстрим",   // Extreme sports
+      "170": "Теннис/бадминтон",   // Tennis/badminton
+      "171": "Скейт/роликтер",   // Skating/rollerblading
+      "172": "Созулуу/пилатес",   // Stretching/pilates
+      "173": "Ат спорту",   // Horse riding
       // 🎨 Hobbies
       "110": "Сүрөт тартуу",   // Drawing
       "111": "Ашпозчулук",   // Cooking
@@ -1621,6 +1873,13 @@ window.APP_LANGS = {
       "120": "Коллекция чогултуу",   // Collecting
       "121": "Пирсинг/тату",   // Piercing/tattoos
       "122": "DIY/өзүм жасайм",   // DIY/making things
+      "174": "Тил үйрөнүү",   // Learning languages
+      "175": "Мода/стиль",   // Fashion/style
+      "176": "Макияж/кам көрүү",   // Makeup/skincare
+      "177": "Пазлдар/кроссворддор",   // Puzzles/crosswords
+      "178": "LEGO/моделдер",   // LEGO/models
+      "179": "Машиналар/мотоциклдер",   // Cars/motorbikes
+      "180": "Башка үй жаныбарлары",   // Other pets
       // 🧩 Alternative
       "123": "Аниме",   // Anime
       "124": "Америка мультфильмдери",   // American cartoons
@@ -1634,6 +1893,10 @@ window.APP_LANGS = {
       "132": "Альтернативдик илимдер",   // Alternative science
       "133": "Урбекс",   // Urbex
       "134": "Тарыхый реконструкция",   // Historical reenactment
+      "181": "VTuberлер",   // VTubers
+      "182": "Фурри",   // Furry
+      "183": "Аң-сезимдүү түш көрүү",   // Lucid dreaming
+      "184": "Тирүү ролдук оюндар (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Түнкү куш",   // Night owl
       "136": "Эрте турам",   // Early bird
@@ -1646,7 +1909,10 @@ window.APP_LANGS = {
       "143": "Ичпейм",   // Don't drink
       "144": "Сергек жашоо образы",   // Healthy lifestyle
       "145": "Психотерапия/аң-сезимдүүлүк",   // Therapy/mindfulness
-      "146": "Волонтёрлук"   // Volunteering
+      "146": "Волонтёрлук",   // Volunteering
+      "185": "Вегетариандык/вегандык",   // Vegetarian/vegan
+      "186": "Эко-адаттар",   // Eco-friendly habits
+      "187": "Санариптик көчмөн"   // Digital nomad
     },
     "tags": {
       "mainstream": "мейнстрим",   // mainstream
@@ -1662,7 +1928,11 @@ window.APP_LANGS = {
       "mystic": "мистикалык",   // mystic
       "online": "онлайн",   // online
       "nature": "жаратылыш",   // nature
-      "nostalgia": "ностальгия"   // nostalgia
+      "nostalgia": "ностальгия",   // nostalgia
+      "food": "тамак-аш",   // foodie
+      "animals": "жаныбарлар",   // animals
+      "travel": "саякат",   // travel
+      "style": "стиль"   // style
     },
     "blocks": {
       "support.title": "Иштеп чыгуучуну тамактандыруу",
@@ -1779,6 +2049,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Ҷаз",   // Jazz
       "13": "Саундтрекҳо",   // Soundtracks
+      "147": "Lo-fi/чилл",   // Lo-fi/chill
+      "148": "Панк",   // Punk
       // 🎮 Games
       "14": "Шутерҳо",   // Shooters
       "15": "Экшн",   // Action
@@ -1794,6 +2066,9 @@ window.APP_LANGS = {
       "25": "Бозиҳои инди",   // Indie games
       "26": "Бозиҳои даҳшатнок",   // Horror games
       "27": "Навеллаҳои визуалӣ",   // Visual novels
+      "149": "Бозиҳои бароҳат",   // Cozy games
+      "150": "Бозиҳои ретро",   // Retro games
+      "151": "Роглайкҳо",   // Roguelikes
       // 🎬 Movies
       "28": "Мазҳака",   // Comedy
       "29": "Экшн/ҷангӣ",   // Action movies
@@ -1807,6 +2082,9 @@ window.APP_LANGS = {
       "37": "Фэнтези",   // Fantasy
       "38": "Филмҳои ҳуҷҷатӣ",   // Documentary
       "39": "Кинои муаллифӣ",   // Arthouse
+      "152": "Филмҳои ҷангӣ",   // War films
+      "153": "Филмҳои ҷиноӣ",   // Crime films
+      "154": "Филмҳо дар бораи суперқаҳрамонон",   // Superhero films
       // 📺 TV series
       "40": "Сериалҳои шомгоҳӣ",   // Series in the evening
       "41": "Ситкомҳо",   // Sitcoms
@@ -1817,6 +2095,10 @@ window.APP_LANGS = {
       "46": "Тру-крайм",   // True crime
       "47": "Реалити-шоу",   // Reality shows
       "48": "Дӯстдоштаҳоро аз нав тамошо мекунам",   // Rewatching favourites
+      "155": "Сериалҳои илмӣ-тахайюлӣ",   // Sci-fi series
+      "156": "Аниматсия барои калонсолон",   // Adult animation
+      "157": "Драмаҳои таърихӣ",   // Historical dramas
+      "158": "Драмаҳои тиббӣ",   // Medical dramas
       // 📚 Books
       "49": "Романҳои ишқӣ",   // Romance novels
       "50": "Фантастикаи илмӣ",   // Science fiction
@@ -1831,6 +2113,7 @@ window.APP_LANGS = {
       "59": "Илмӣ-оммавӣ",   // Popular science
       "60": "Манга/манхва",   // Manga/manhwa
       "61": "Тарҷумаи ҳолҳо",   // Biographies
+      "159": "Адабиёти классикӣ",   // Classic literature
       // 🔬 Science
       "62": "Равоншиносӣ",   // Psychology
       "63": "Таърих",   // History
@@ -1846,6 +2129,10 @@ window.APP_LANGS = {
       "73": "Фалсафа",   // Philosophy
       "74": "Забоншиносӣ",   // Linguistics
       "75": "Бостоншиносӣ",   // Archaeology
+      "160": "Кайҳон/астрономия",   // Space/astronomy
+      "161": "Нейроилм",   // Neuroscience
+      "162": "Экология",   // Ecology
+      "163": "Муҳандисӣ",   // Engineering
       // 💬 Online
       "76": "Мемҳо",   // Memes
       "77": "Подкастҳо",   // Podcasts
@@ -1857,6 +2144,9 @@ window.APP_LANGS = {
       "83": "Ҷамоаҳои Discord",   // Discord communities
       "84": "Фандомҳо/фанфикҳо",   // Fandoms/fanfiction
       "85": "Ба Википедия ғарқ мешавам",   // Wikipedia rabbit holes
+      "164": "Шабакаҳои нейронӣ/ЗС",   // AI tools
+      "165": "Криптовалюта",   // Crypto
+      "166": "Барномасозӣ ҳамчун хоббӣ",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Сайругашт",   // Walks
       "87": "Қаҳвахонаҳо/пабҳо",   // Cafés/pubs
@@ -1870,6 +2160,9 @@ window.APP_LANGS = {
       "95": "Театр/стендап",   // Theatre/stand-up
       "96": "Квизҳо/квестҳо",   // Quizzes/escape rooms
       "97": "Моҳигирӣ/ҷамъоварии занбӯруғ",   // Fishing/foraging
+      "167": "Пиёдагардӣ/кемпинг",   // Hiking/camping
+      "168": "Харид",   // Shopping
+      "169": "Тарабхонаҳо/гастротурҳо",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Толори варзиш",   // Gym
       "99": "Варзиш тамошо мекунам",   // Watching sports
@@ -1883,6 +2176,10 @@ window.APP_LANGS = {
       "107": "Варзиши зимистонӣ",   // Winter sports
       "108": "Ба санг баромадан",   // Climbing
       "109": "Экстрим",   // Extreme sports
+      "170": "Теннис/бадминтон",   // Tennis/badminton
+      "171": "Скейт/роликҳо",   // Skating/rollerblading
+      "172": "Кашиш/пилатес",   // Stretching/pilates
+      "173": "Аспсаворӣ",   // Horse riding
       // 🎨 Hobbies
       "110": "Расмкашӣ",   // Drawing
       "111": "Ошпазӣ",   // Cooking
@@ -1897,6 +2194,13 @@ window.APP_LANGS = {
       "120": "Коллексиякунӣ",   // Collecting
       "121": "Пирсинг/тату",   // Piercing/tattoos
       "122": "DIY/худам месозам",   // DIY/making things
+      "174": "Омӯзиши забонҳо",   // Learning languages
+      "175": "Мӯд/услуб",   // Fashion/style
+      "176": "Ороиш/нигоҳубин",   // Makeup/skincare
+      "177": "Пазлҳо/кроссвордҳо",   // Puzzles/crosswords
+      "178": "LEGO/моделҳо",   // LEGO/models
+      "179": "Мошинҳо/мотосиклҳо",   // Cars/motorbikes
+      "180": "Дигар ҳайвоноти хонагӣ",   // Other pets
       // 🧩 Alternative
       "123": "Аниме",   // Anime
       "124": "Мултфилмҳои амрикоӣ",   // American cartoons
@@ -1910,6 +2214,10 @@ window.APP_LANGS = {
       "132": "Илмҳои алтернативӣ",   // Alternative science
       "133": "Урбекс",   // Urbex
       "134": "Барқарорсозии таърихӣ",   // Historical reenactment
+      "181": "VTuber-ҳо",   // VTubers
+      "182": "Фурри",   // Furry
+      "183": "Хобҳои бошуурона",   // Lucid dreaming
+      "184": "Бозиҳои нақшии зинда (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Шабзиндадор",   // Night owl
       "136": "Саҳархез",   // Early bird
@@ -1922,7 +2230,10 @@ window.APP_LANGS = {
       "143": "Машрубот наменӯшам",   // Don't drink
       "144": "Тарзи ҳаёти солим",   // Healthy lifestyle
       "145": "Психотерапия/огоҳӣ",   // Therapy/mindfulness
-      "146": "Волонтёрӣ"   // Volunteering
+      "146": "Волонтёрӣ",   // Volunteering
+      "185": "Гиёҳхорӣ/веганӣ",   // Vegetarian/vegan
+      "186": "Одатҳои экологӣ",   // Eco-friendly habits
+      "187": "Кӯчманчии рақамӣ"   // Digital nomad
     },
     "tags": {
       "mainstream": "мейнстрим",   // mainstream
@@ -1938,7 +2249,11 @@ window.APP_LANGS = {
       "mystic": "мистикӣ",   // mystic
       "online": "онлайн",   // online
       "nature": "табиат",   // nature
-      "nostalgia": "ностальгия"   // nostalgia
+      "nostalgia": "ностальгия",   // nostalgia
+      "food": "хӯрок",   // foodie
+      "animals": "ҳайвонот",   // animals
+      "travel": "сафар",   // travel
+      "style": "услуб"   // style
     },
     "blocks": {
       "support.title": "Таҳиягарро хӯрок диҳед",
@@ -2055,6 +2370,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jaz",   // Jazz
       "13": "Saundtreklar",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Pank",   // Punk
       // 🎮 Games
       "14": "Şuterler",   // Shooters
       "15": "Ekşn",   // Action
@@ -2070,6 +2387,9 @@ window.APP_LANGS = {
       "25": "Indi oýunlar",   // Indie games
       "26": "Gorkunç oýunlar",   // Horror games
       "27": "Wizual romanlar",   // Visual novels
+      "149": "Rahat oýunlar",   // Cozy games
+      "150": "Retro oýunlar",   // Retro games
+      "151": "Roguelike oýunlar",   // Roguelikes
       // 🎬 Movies
       "28": "Komediýa",   // Comedy
       "29": "Ekşn/söweşjeň filmler",   // Action movies
@@ -2083,6 +2403,9 @@ window.APP_LANGS = {
       "37": "Fentezi",   // Fantasy
       "38": "Dokumental filmler",   // Documentary
       "39": "Awtor kinosy",   // Arthouse
+      "152": "Uruş filmleri",   // War films
+      "153": "Jenaýat filmleri",   // Crime films
+      "154": "Superkahrymanlar barada filmler",   // Superhero films
       // 📺 TV series
       "40": "Agşamky seriallar",   // Series in the evening
       "41": "Sitkomlar",   // Sitcoms
@@ -2093,6 +2416,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Realiti-şou",   // Reality shows
       "48": "Halanlarymy gaýtadan görýärin",   // Rewatching favourites
+      "155": "Ylmy-fantastik seriallar",   // Sci-fi series
+      "156": "Ulular üçin animasiýa",   // Adult animation
+      "157": "Taryhy dramalar",   // Historical dramas
+      "158": "Lukmançylyk dramalary",   // Medical dramas
       // 📚 Books
       "49": "Söýgi romanlary",   // Romance novels
       "50": "Ylmy fantastika",   // Science fiction
@@ -2107,6 +2434,7 @@ window.APP_LANGS = {
       "59": "Ylmy-köpçülikleýin",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Terjimehallar",   // Biographies
+      "159": "Nusgawy edebiýat",   // Classic literature
       // 🔬 Science
       "62": "Psihologiýa",   // Psychology
       "63": "Taryh",   // History
@@ -2122,6 +2450,10 @@ window.APP_LANGS = {
       "73": "Filosofiýa",   // Philosophy
       "74": "Dil bilimi",   // Linguistics
       "75": "Arheologiýa",   // Archaeology
+      "160": "Kosmos/astronomiýa",   // Space/astronomy
+      "161": "Neýroylym",   // Neuroscience
+      "162": "Ekologiýa",   // Ecology
+      "163": "Inženerçilik",   // Engineering
       // 💬 Online
       "76": "Memler",   // Memes
       "77": "Podkastlar",   // Podcasts
@@ -2133,6 +2465,9 @@ window.APP_LANGS = {
       "83": "Discord jemgyýetleri",   // Discord communities
       "84": "Fandomlar/fanfikler",   // Fandoms/fanfiction
       "85": "Wikipediýa çümýärin",   // Wikipedia rabbit holes
+      "164": "Neýron torlar/EA",   // AI tools
+      "165": "Kriptowalýuta",   // Crypto
+      "166": "Hobbi hökmünde programmirleme",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Gezelenç",   // Walks
       "87": "Kafe/pablar",   // Cafés/pubs
@@ -2146,6 +2481,9 @@ window.APP_LANGS = {
       "95": "Teatr/stendap",   // Theatre/stand-up
       "96": "Kwizler/kwestler",   // Quizzes/escape rooms
       "97": "Balyk tutmak/kömelek ýygnamak",   // Fishing/foraging
+      "167": "Pyýada syýahat/kemping",   // Hiking/camping
+      "168": "Söwda-satyk",   // Shopping
+      "169": "Restoranlar/gastrotur",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Sport zaly",   // Gym
       "99": "Sport görýärin",   // Watching sports
@@ -2159,6 +2497,10 @@ window.APP_LANGS = {
       "107": "Gyş sporty",   // Winter sports
       "108": "Gaýa çykmak",   // Climbing
       "109": "Ekstrim",   // Extreme sports
+      "170": "Tennis/badminton",   // Tennis/badminton
+      "171": "Skeýt/rolik",   // Skating/rollerblading
+      "172": "Süýnme/pilates",   // Stretching/pilates
+      "173": "At sporty",   // Horse riding
       // 🎨 Hobbies
       "110": "Surat çekmek",   // Drawing
       "111": "Aşpezlik",   // Cooking
@@ -2173,6 +2515,13 @@ window.APP_LANGS = {
       "120": "Kolleksiýa ýygnamak",   // Collecting
       "121": "Pirsing/tatu",   // Piercing/tattoos
       "122": "DIY/öz elim bilen ýasaýaryn",   // DIY/making things
+      "174": "Dil öwrenmek",   // Learning languages
+      "175": "Moda/stil",   // Fashion/style
+      "176": "Makiýaž/ideg",   // Makeup/skincare
+      "177": "Pazllar/krosswordlar",   // Puzzles/crosswords
+      "178": "LEGO/modeller",   // LEGO/models
+      "179": "Maşynlar/motosikller",   // Cars/motorbikes
+      "180": "Beýleki öý haýwanlary",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerikan multfilmleri",   // American cartoons
@@ -2186,6 +2535,10 @@ window.APP_LANGS = {
       "132": "Alternatiw ylymlar",   // Alternative science
       "133": "Urbeks",   // Urbex
       "134": "Taryhy rekonstruksiýa",   // Historical reenactment
+      "181": "VTuberlar",   // VTubers
+      "182": "Furri",   // Furry
+      "183": "Aňly düýşler",   // Lucid dreaming
+      "184": "Janly rol oýunlary (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Gijeki adam",   // Night owl
       "136": "Ir turýan",   // Early bird
@@ -2198,7 +2551,10 @@ window.APP_LANGS = {
       "143": "Içmeýärin",   // Don't drink
       "144": "Sagdyn durmuş",   // Healthy lifestyle
       "145": "Psihoterapiýa/aňlylyk",   // Therapy/mindfulness
-      "146": "Meýletinçilik"   // Volunteering
+      "146": "Meýletinçilik",   // Volunteering
+      "185": "Wegetarianlyk/weganlyk",   // Vegetarian/vegan
+      "186": "Eko-endikler",   // Eco-friendly habits
+      "187": "Sanly göçme"   // Digital nomad
     },
     "tags": {
       "mainstream": "meýnstrim",   // mainstream
@@ -2214,7 +2570,11 @@ window.APP_LANGS = {
       "mystic": "mistiki",   // mystic
       "online": "onlaýn",   // online
       "nature": "tebigat",   // nature
-      "nostalgia": "nostalgiýa"   // nostalgia
+      "nostalgia": "nostalgiýa",   // nostalgia
+      "food": "iýmit",   // foodie
+      "animals": "haýwanlar",   // animals
+      "travel": "syýahat",   // travel
+      "style": "stil"   // style
     },
     "blocks": {
       "support.title": "Döredijini iýmitlendiriň",
@@ -2331,6 +2691,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Caz",   // Jazz
       "13": "Saundtreklər",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Pank",   // Punk
       // 🎮 Games
       "14": "Şuterlər",   // Shooters
       "15": "Ekşn",   // Action
@@ -2346,6 +2708,9 @@ window.APP_LANGS = {
       "25": "İndi oyunlar",   // Indie games
       "26": "Qorxu oyunları",   // Horror games
       "27": "Vizual romanlar",   // Visual novels
+      "149": "Rahat oyunlar",   // Cozy games
+      "150": "Retro oyunlar",   // Retro games
+      "151": "Roguelike oyunlar",   // Roguelikes
       // 🎬 Movies
       "28": "Komediya",   // Comedy
       "29": "Ekşn/döyüş filmləri",   // Action movies
@@ -2359,6 +2724,9 @@ window.APP_LANGS = {
       "37": "Fentezi",   // Fantasy
       "38": "Sənədli filmlər",   // Documentary
       "39": "Müəllif kinosu",   // Arthouse
+      "152": "Müharibə filmləri",   // War films
+      "153": "Kriminal filmlər",   // Crime films
+      "154": "Superqəhrəman filmləri",   // Superhero films
       // 📺 TV series
       "40": "Axşam serialları",   // Series in the evening
       "41": "Sitkomlar",   // Sitcoms
@@ -2369,6 +2737,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Realiti-şou",   // Reality shows
       "48": "Sevdiklərimə yenidən baxıram",   // Rewatching favourites
+      "155": "Elmi-fantastik seriallar",   // Sci-fi series
+      "156": "Böyüklər üçün animasiya",   // Adult animation
+      "157": "Tarixi dramlar",   // Historical dramas
+      "158": "Tibbi dramlar",   // Medical dramas
       // 📚 Books
       "49": "Sevgi romanları",   // Romance novels
       "50": "Elmi fantastika",   // Science fiction
@@ -2383,6 +2755,7 @@ window.APP_LANGS = {
       "59": "Elmi-populyar",   // Popular science
       "60": "Manqa/manhva",   // Manga/manhwa
       "61": "Bioqrafiyalar",   // Biographies
+      "159": "Klassik ədəbiyyat",   // Classic literature
       // 🔬 Science
       "62": "Psixologiya",   // Psychology
       "63": "Tarix",   // History
@@ -2398,6 +2771,10 @@ window.APP_LANGS = {
       "73": "Fəlsəfə",   // Philosophy
       "74": "Dilçilik",   // Linguistics
       "75": "Arxeologiya",   // Archaeology
+      "160": "Kosmos/astronomiya",   // Space/astronomy
+      "161": "Neyroelm",   // Neuroscience
+      "162": "Ekologiya",   // Ecology
+      "163": "Mühəndislik",   // Engineering
       // 💬 Online
       "76": "Memlər",   // Memes
       "77": "Podkastlar",   // Podcasts
@@ -2409,6 +2786,9 @@ window.APP_LANGS = {
       "83": "Discord icmaları",   // Discord communities
       "84": "Fandomlar/fanfiklər",   // Fandoms/fanfiction
       "85": "Vikipediyaya dalıram",   // Wikipedia rabbit holes
+      "164": "Neyroşəbəkələr/Sİ",   // AI tools
+      "165": "Kriptovalyuta",   // Crypto
+      "166": "Hobbi kimi proqramlaşdırma",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Gəzinti",   // Walks
       "87": "Kafe/pablar",   // Cafés/pubs
@@ -2422,6 +2802,9 @@ window.APP_LANGS = {
       "95": "Teatr/stendap",   // Theatre/stand-up
       "96": "Kvizlər/kvestlər",   // Quizzes/escape rooms
       "97": "Balıq ovu/göbələk yığmaq",   // Fishing/foraging
+      "167": "Yürüş/kempinq",   // Hiking/camping
+      "168": "Alış-veriş",   // Shopping
+      "169": "Restoranlar/qastroturlar",   // Restaurants/food tours
       // 🏃 Sports
       "98": "İdman zalı",   // Gym
       "99": "İdmana baxıram",   // Watching sports
@@ -2435,6 +2818,10 @@ window.APP_LANGS = {
       "107": "Qış idmanı",   // Winter sports
       "108": "Qayaya dırmanma",   // Climbing
       "109": "Ekstrim",   // Extreme sports
+      "170": "Tennis/badminton",   // Tennis/badminton
+      "171": "Skeyt/rolik",   // Skating/rollerblading
+      "172": "Dartınma/pilates",   // Stretching/pilates
+      "173": "Atçılıq",   // Horse riding
       // 🎨 Hobbies
       "110": "Rəsm çəkmək",   // Drawing
       "111": "Kulinariya",   // Cooking
@@ -2449,6 +2836,13 @@ window.APP_LANGS = {
       "120": "Kolleksiyaçılıq",   // Collecting
       "121": "Pirsinq/tatu",   // Piercing/tattoos
       "122": "DIY/öz əlimlə düzəldirəm",   // DIY/making things
+      "174": "Dil öyrənmək",   // Learning languages
+      "175": "Moda/üslub",   // Fashion/style
+      "176": "Makiyaj/baxım",   // Makeup/skincare
+      "177": "Bulmacalar/krossvordlar",   // Puzzles/crosswords
+      "178": "LEGO/modellər",   // LEGO/models
+      "179": "Maşınlar/motosikllər",   // Cars/motorbikes
+      "180": "Digər ev heyvanları",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerika cizgi filmləri",   // American cartoons
@@ -2462,6 +2856,10 @@ window.APP_LANGS = {
       "132": "Alternativ elmlər",   // Alternative science
       "133": "Urbeks",   // Urbex
       "134": "Tarixi rekonstruksiya",   // Historical reenactment
+      "181": "VTuberlər",   // VTubers
+      "182": "Furri",   // Furry
+      "183": "Şüurlu yuxular",   // Lucid dreaming
+      "184": "Canlı rol oyunları (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Bayquş",   // Night owl
       "136": "Tezdən duran",   // Early bird
@@ -2474,7 +2872,10 @@ window.APP_LANGS = {
       "143": "İçki içmirəm",   // Don't drink
       "144": "Sağlam həyat tərzi",   // Healthy lifestyle
       "145": "Psixoterapiya/şüurluluq",   // Therapy/mindfulness
-      "146": "Könüllülük"   // Volunteering
+      "146": "Könüllülük",   // Volunteering
+      "185": "Vegetarianlıq/veqanlıq",   // Vegetarian/vegan
+      "186": "Eko-vərdişlər",   // Eco-friendly habits
+      "187": "Rəqəmsal köçəri"   // Digital nomad
     },
     "tags": {
       "mainstream": "meynstrim",   // mainstream
@@ -2490,7 +2891,11 @@ window.APP_LANGS = {
       "mystic": "mistik",   // mystic
       "online": "onlayn",   // online
       "nature": "təbiət",   // nature
-      "nostalgia": "nostalji"   // nostalgia
+      "nostalgia": "nostalji",   // nostalgia
+      "food": "yemək",   // foodie
+      "animals": "heyvanlar",   // animals
+      "travel": "səyahət",   // travel
+      "style": "üslub"   // style
     },
     "blocks": {
       "support.title": "Tərtibatçını yedizdir",
@@ -2607,6 +3012,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Ջազ",   // Jazz
       "13": "Սաունդթրեքներ",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Պանկ",   // Punk
       // 🎮 Games
       "14": "Շութերներ",   // Shooters
       "15": "Էքշն",   // Action
@@ -2622,6 +3029,9 @@ window.APP_LANGS = {
       "25": "Ինդի խաղեր",   // Indie games
       "26": "Սարսափ խաղեր",   // Horror games
       "27": "Վիզուալ վեպեր",   // Visual novels
+      "149": "Հարմարավետ խաղեր",   // Cozy games
+      "150": "Ռետրո խաղեր",   // Retro games
+      "151": "Ռոգլայքներ",   // Roguelikes
       // 🎬 Movies
       "28": "Կատակերգություն",   // Comedy
       "29": "Էքշն/մարտաֆիլմեր",   // Action movies
@@ -2635,6 +3045,9 @@ window.APP_LANGS = {
       "37": "Ֆենթեզի",   // Fantasy
       "38": "Վավերագրական ֆիլմեր",   // Documentary
       "39": "Հեղինակային կինո",   // Arthouse
+      "152": "Պատերազմական ֆիլմեր",   // War films
+      "153": "Քրեական ֆիլմեր",   // Crime films
+      "154": "Գերհերոսների մասին ֆիլմեր",   // Superhero films
       // 📺 TV series
       "40": "Երեկոյան սերիալներ",   // Series in the evening
       "41": "Սիթքոմներ",   // Sitcoms
@@ -2645,6 +3058,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Ռեալիթի շոու",   // Reality shows
       "48": "Վերադիտում եմ սիրելիները",   // Rewatching favourites
+      "155": "Գիտաֆանտաստիկ սերիալներ",   // Sci-fi series
+      "156": "Մեծահասակների անիմացիա",   // Adult animation
+      "157": "Պատմական դրամաներ",   // Historical dramas
+      "158": "Բժշկական դրամաներ",   // Medical dramas
       // 📚 Books
       "49": "Սիրավեպեր",   // Romance novels
       "50": "Գիտական ֆանտաստիկա",   // Science fiction
@@ -2659,6 +3076,7 @@ window.APP_LANGS = {
       "59": "Գիտահանրամատչելի",   // Popular science
       "60": "Մանգա/մանհվա",   // Manga/manhwa
       "61": "Կենսագրություններ",   // Biographies
+      "159": "Դասական գրականություն",   // Classic literature
       // 🔬 Science
       "62": "Հոգեբանություն",   // Psychology
       "63": "Պատմություն",   // History
@@ -2674,6 +3092,10 @@ window.APP_LANGS = {
       "73": "Փիլիսոփայություն",   // Philosophy
       "74": "Լեզվաբանություն",   // Linguistics
       "75": "Հնագիտություն",   // Archaeology
+      "160": "Տիեզերք/աստղագիտություն",   // Space/astronomy
+      "161": "Նյարդագիտություն",   // Neuroscience
+      "162": "Էկոլոգիա",   // Ecology
+      "163": "Ճարտարագիտություն",   // Engineering
       // 💬 Online
       "76": "Մեմեր",   // Memes
       "77": "Փոդքասթներ",   // Podcasts
@@ -2685,6 +3107,9 @@ window.APP_LANGS = {
       "83": "Discord համայնքներ",   // Discord communities
       "84": "Ֆանդոմներ/ֆանֆիկներ",   // Fandoms/fanfiction
       "85": "Խորասուզվում եմ Վիքիպեդիայում",   // Wikipedia rabbit holes
+      "164": "Նեյրոցանցեր/ԱԲ",   // AI tools
+      "165": "Կրիպտոարժույթ",   // Crypto
+      "166": "Ծրագրավորումը որպես հոբբի",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Զբոսանքներ",   // Walks
       "87": "Սրճարաններ/փաբեր",   // Cafés/pubs
@@ -2698,6 +3123,9 @@ window.APP_LANGS = {
       "95": "Թատրոն/սթենդափ",   // Theatre/stand-up
       "96": "Քվիզներ/քվեստներ",   // Quizzes/escape rooms
       "97": "Ձկնորսություն/սնկահավաք",   // Fishing/foraging
+      "167": "Արշավներ/քեմփինգ",   // Hiking/camping
+      "168": "Գնումներ",   // Shopping
+      "169": "Ռեստորաններ/գաստրոտուրեր",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Մարզասրահ",   // Gym
       "99": "Սպորտ եմ դիտում",   // Watching sports
@@ -2711,6 +3139,10 @@ window.APP_LANGS = {
       "107": "Ձմեռային սպորտ",   // Winter sports
       "108": "Ժայռամագլցում",   // Climbing
       "109": "Էքստրիմ",   // Extreme sports
+      "170": "Թենիս/բադմինտոն",   // Tennis/badminton
+      "171": "Սքեյթ/անվաչմուշկներ",   // Skating/rollerblading
+      "172": "Ձգումներ/պիլատես",   // Stretching/pilates
+      "173": "Ձիասպորտ",   // Horse riding
       // 🎨 Hobbies
       "110": "Նկարչություն",   // Drawing
       "111": "Խոհարարություն",   // Cooking
@@ -2725,6 +3157,13 @@ window.APP_LANGS = {
       "120": "Հավաքորդություն",   // Collecting
       "121": "Փիրսինգ/դաջվածք",   // Piercing/tattoos
       "122": "DIY/պատրաստում եմ ինքս",   // DIY/making things
+      "174": "Լեզուներ սովորել",   // Learning languages
+      "175": "Նորաձևություն/ոճ",   // Fashion/style
+      "176": "Դիմահարդարում/խնամք",   // Makeup/skincare
+      "177": "Փազլներ/խաչբառեր",   // Puzzles/crosswords
+      "178": "LEGO/մոդելներ",   // LEGO/models
+      "179": "Մեքենաներ/մոտոցիկլներ",   // Cars/motorbikes
+      "180": "Այլ ընտանի կենդանիներ",   // Other pets
       // 🧩 Alternative
       "123": "Անիմե",   // Anime
       "124": "Ամերիկյան մուլտֆիլմեր",   // American cartoons
@@ -2738,6 +3177,10 @@ window.APP_LANGS = {
       "132": "Այլընտրանքային գիտություններ",   // Alternative science
       "133": "Ուրբեքս",   // Urbex
       "134": "Պատմական վերակառուցում",   // Historical reenactment
+      "181": "VTuber-ներ",   // VTubers
+      "182": "Ֆուրի",   // Furry
+      "183": "Գիտակցված երազներ",   // Lucid dreaming
+      "184": "Կենդանի դերային խաղեր (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Բու",   // Night owl
       "136": "Վաղ արթնացող",   // Early bird
@@ -2750,7 +3193,10 @@ window.APP_LANGS = {
       "143": "Չեմ խմում",   // Don't drink
       "144": "Առողջ ապրելակերպ",   // Healthy lifestyle
       "145": "Հոգեթերապիա/գիտակցվածություն",   // Therapy/mindfulness
-      "146": "Կամավորություն"   // Volunteering
+      "146": "Կամավորություն",   // Volunteering
+      "185": "Բուսակերություն/վեգանություն",   // Vegetarian/vegan
+      "186": "Էկո-սովորություններ",   // Eco-friendly habits
+      "187": "Թվային քոչվոր"   // Digital nomad
     },
     "tags": {
       "mainstream": "մեյնսթրիմ",   // mainstream
@@ -2766,7 +3212,11 @@ window.APP_LANGS = {
       "mystic": "միստիկ",   // mystic
       "online": "օնլայն",   // online
       "nature": "բնություն",   // nature
-      "nostalgia": "նոստալգիա"   // nostalgia
+      "nostalgia": "նոստալգիա",   // nostalgia
+      "food": "ուտելիք",   // foodie
+      "animals": "կենդանիներ",   // animals
+      "travel": "ճամփորդություն",   // travel
+      "style": "ոճ"   // style
     },
     "blocks": {
       "support.title": "Կերակրիր ծրագրավորողին",
@@ -2883,6 +3333,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "ჯაზი",   // Jazz
       "13": "საუნდტრეკები",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "პანკი",   // Punk
       // 🎮 Games
       "14": "შუტერები",   // Shooters
       "15": "ექშენი",   // Action
@@ -2898,6 +3350,9 @@ window.APP_LANGS = {
       "25": "ინდი თამაშები",   // Indie games
       "26": "საშინელებათა თამაშები",   // Horror games
       "27": "ვიზუალური ნოველები",   // Visual novels
+      "149": "მყუდრო თამაშები",   // Cozy games
+      "150": "რეტრო თამაშები",   // Retro games
+      "151": "როგლაიკები",   // Roguelikes
       // 🎬 Movies
       "28": "კომედია",   // Comedy
       "29": "ექშენი/საბრძოლო ფილმები",   // Action movies
@@ -2911,6 +3366,9 @@ window.APP_LANGS = {
       "37": "ფენტეზი",   // Fantasy
       "38": "დოკუმენტური ფილმები",   // Documentary
       "39": "საავტორო კინო",   // Arthouse
+      "152": "საომარი ფილმები",   // War films
+      "153": "კრიმინალური ფილმები",   // Crime films
+      "154": "სუპერგმირების ფილმები",   // Superhero films
       // 📺 TV series
       "40": "საღამოს სერიალები",   // Series in the evening
       "41": "სიტკომები",   // Sitcoms
@@ -2921,6 +3379,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "რეალითი შოუ",   // Reality shows
       "48": "საყვარელს თავიდან ვუყურებ",   // Rewatching favourites
+      "155": "სამეცნიერო ფანტასტიკის სერიალები",   // Sci-fi series
+      "156": "ანიმაცია ზრდასრულთათვის",   // Adult animation
+      "157": "ისტორიული დრამები",   // Historical dramas
+      "158": "სამედიცინო დრამები",   // Medical dramas
       // 📚 Books
       "49": "სასიყვარულო რომანები",   // Romance novels
       "50": "სამეცნიერო ფანტასტიკა",   // Science fiction
@@ -2935,6 +3397,7 @@ window.APP_LANGS = {
       "59": "სამეცნიერო-პოპულარული",   // Popular science
       "60": "მანგა/მანჰვა",   // Manga/manhwa
       "61": "ბიოგრაფიები",   // Biographies
+      "159": "კლასიკური ლიტერატურა",   // Classic literature
       // 🔬 Science
       "62": "ფსიქოლოგია",   // Psychology
       "63": "ისტორია",   // History
@@ -2950,6 +3413,10 @@ window.APP_LANGS = {
       "73": "ფილოსოფია",   // Philosophy
       "74": "ლინგვისტიკა",   // Linguistics
       "75": "არქეოლოგია",   // Archaeology
+      "160": "კოსმოსი/ასტრონომია",   // Space/astronomy
+      "161": "ნეირომეცნიერება",   // Neuroscience
+      "162": "ეკოლოგია",   // Ecology
+      "163": "ინჟინერია",   // Engineering
       // 💬 Online
       "76": "მემები",   // Memes
       "77": "პოდკასტები",   // Podcasts
@@ -2961,6 +3428,9 @@ window.APP_LANGS = {
       "83": "Discord-ის საზოგადოებები",   // Discord communities
       "84": "ფანდომები/ფანფიკები",   // Fandoms/fanfiction
       "85": "ვიკიპედიაში ვიძირები",   // Wikipedia rabbit holes
+      "164": "ნეიროქსელები/ხელოვნური ინტელექტი",   // AI tools
+      "165": "კრიპტოვალუტა",   // Crypto
+      "166": "პროგრამირება, როგორც ჰობი",   // Coding as a hobby
       // 🚶 Out and about
       "86": "სეირნობა",   // Walks
       "87": "კაფეები/პაბები",   // Cafés/pubs
@@ -2974,6 +3444,9 @@ window.APP_LANGS = {
       "95": "თეატრი/სტენდაპი",   // Theatre/stand-up
       "96": "ქვიზები/ქვესტები",   // Quizzes/escape rooms
       "97": "თევზაობა/სოკოს კრეფა",   // Fishing/foraging
+      "167": "ლაშქრობა/კემპინგი",   // Hiking/camping
+      "168": "შოპინგი",   // Shopping
+      "169": "რესტორნები/გასტროტურები",   // Restaurants/food tours
       // 🏃 Sports
       "98": "სპორტული დარბაზი",   // Gym
       "99": "სპორტს ვუყურებ",   // Watching sports
@@ -2987,6 +3460,10 @@ window.APP_LANGS = {
       "107": "ზამთრის სპორტი",   // Winter sports
       "108": "კლდეზე ცოცვა",   // Climbing
       "109": "ექსტრიმი",   // Extreme sports
+      "170": "ჩოგბურთი/ბადმინტონი",   // Tennis/badminton
+      "171": "სკეიტი/როლიკები",   // Skating/rollerblading
+      "172": "გაჭიმვა/პილატესი",   // Stretching/pilates
+      "173": "ცხენოსნობა",   // Horse riding
       // 🎨 Hobbies
       "110": "ხატვა",   // Drawing
       "111": "კულინარია",   // Cooking
@@ -3001,6 +3478,13 @@ window.APP_LANGS = {
       "120": "კოლექციონირება",   // Collecting
       "121": "პირსინგი/ტატუ",   // Piercing/tattoos
       "122": "DIY/ჩემი ხელით ვაკეთებ",   // DIY/making things
+      "174": "ენების სწავლა",   // Learning languages
+      "175": "მოდა/სტილი",   // Fashion/style
+      "176": "მაკიაჟი/მოვლა",   // Makeup/skincare
+      "177": "ფაზლები/კროსვორდები",   // Puzzles/crosswords
+      "178": "LEGO/მოდელები",   // LEGO/models
+      "179": "მანქანები/მოტოციკლები",   // Cars/motorbikes
+      "180": "სხვა შინაური ცხოველები",   // Other pets
       // 🧩 Alternative
       "123": "ანიმე",   // Anime
       "124": "ამერიკული მულტფილმები",   // American cartoons
@@ -3014,6 +3498,10 @@ window.APP_LANGS = {
       "132": "ალტერნატიული მეცნიერებები",   // Alternative science
       "133": "ურბექსი",   // Urbex
       "134": "ისტორიული რეკონსტრუქცია",   // Historical reenactment
+      "181": "VTuber-ები",   // VTubers
+      "182": "ფურები",   // Furry
+      "183": "ცნობიერი სიზმრები",   // Lucid dreaming
+      "184": "ცოცხალი როლური თამაშები (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "ბუ",   // Night owl
       "136": "ადრე ამდგომი",   // Early bird
@@ -3026,7 +3514,10 @@ window.APP_LANGS = {
       "143": "არ ვსვამ",   // Don't drink
       "144": "ჯანსაღი ცხოვრების წესი",   // Healthy lifestyle
       "145": "ფსიქოთერაპია/გაცნობიერებულობა",   // Therapy/mindfulness
-      "146": "მოხალისეობა"   // Volunteering
+      "146": "მოხალისეობა",   // Volunteering
+      "185": "ვეგეტარიანობა/ვეგანობა",   // Vegetarian/vegan
+      "186": "ეკო-ჩვევები",   // Eco-friendly habits
+      "187": "ციფრული მომთაბარე"   // Digital nomad
     },
     "tags": {
       "mainstream": "მეინსტრიმი",   // mainstream
@@ -3042,7 +3533,11 @@ window.APP_LANGS = {
       "mystic": "მისტიკური",   // mystic
       "online": "ონლაინ",   // online
       "nature": "ბუნება",   // nature
-      "nostalgia": "ნოსტალგია"   // nostalgia
+      "nostalgia": "ნოსტალგია",   // nostalgia
+      "food": "საჭმელი",   // foodie
+      "animals": "ცხოველები",   // animals
+      "travel": "მოგზაურობა",   // travel
+      "style": "სტილი"   // style
     },
     "blocks": {
       "support.title": "გამოკვებე დეველოპერი",
@@ -3159,6 +3654,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Coloane sonore",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Shootere",   // Shooters
       "15": "Acțiune",   // Action
@@ -3174,6 +3671,9 @@ window.APP_LANGS = {
       "25": "Jocuri indie",   // Indie games
       "26": "Jocuri horror",   // Horror games
       "27": "Romane vizuale",   // Visual novels
+      "149": "Jocuri cozy",   // Cozy games
+      "150": "Jocuri retro",   // Retro games
+      "151": "Roguelike",   // Roguelikes
       // 🎬 Movies
       "28": "Comedie",   // Comedy
       "29": "Filme de acțiune",   // Action movies
@@ -3187,6 +3687,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Documentare",   // Documentary
       "39": "Film de autor",   // Arthouse
+      "152": "Filme de război",   // War films
+      "153": "Filme polițiste",   // Crime films
+      "154": "Filme cu supereroi",   // Superhero films
       // 📺 TV series
       "40": "Seriale seara",   // Series in the evening
       "41": "Sitcomuri",   // Sitcoms
@@ -3197,6 +3700,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Reality show-uri",   // Reality shows
       "48": "Revăd ce-mi place",   // Rewatching favourites
+      "155": "Seriale SF",   // Sci-fi series
+      "156": "Animație pentru adulți",   // Adult animation
+      "157": "Drame istorice",   // Historical dramas
+      "158": "Drame medicale",   // Medical dramas
       // 📚 Books
       "49": "Romane de dragoste",   // Romance novels
       "50": "Science-fiction",   // Science fiction
@@ -3211,6 +3718,7 @@ window.APP_LANGS = {
       "59": "Popularizare științifică",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Biografii",   // Biographies
+      "159": "Literatură clasică",   // Classic literature
       // 🔬 Science
       "62": "Psihologie",   // Psychology
       "63": "Istorie",   // History
@@ -3226,6 +3734,10 @@ window.APP_LANGS = {
       "73": "Filosofie",   // Philosophy
       "74": "Lingvistică",   // Linguistics
       "75": "Arheologie",   // Archaeology
+      "160": "Spațiu/astronomie",   // Space/astronomy
+      "161": "Neuroștiințe",   // Neuroscience
+      "162": "Ecologie",   // Ecology
+      "163": "Inginerie",   // Engineering
       // 💬 Online
       "76": "Meme",   // Memes
       "77": "Podcasturi",   // Podcasts
@@ -3237,6 +3749,9 @@ window.APP_LANGS = {
       "83": "Comunități Discord",   // Discord communities
       "84": "Fandomuri/fanfiction",   // Fandoms/fanfiction
       "85": "Mă pierd pe Wikipedia",   // Wikipedia rabbit holes
+      "164": "Inteligență artificială",   // AI tools
+      "165": "Criptomonede",   // Crypto
+      "166": "Programare ca hobby",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Plimbări",   // Walks
       "87": "Cafenele/puburi",   // Cafés/pubs
@@ -3250,6 +3765,9 @@ window.APP_LANGS = {
       "95": "Teatru/stand-up",   // Theatre/stand-up
       "96": "Quizuri/escape room",   // Quizzes/escape rooms
       "97": "Pescuit/cules ciuperci",   // Fishing/foraging
+      "167": "Drumeții/camping",   // Hiking/camping
+      "168": "Shopping",   // Shopping
+      "169": "Restaurante/tururi culinare",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Sală de forță",   // Gym
       "99": "Mă uit la sport",   // Watching sports
@@ -3263,6 +3781,10 @@ window.APP_LANGS = {
       "107": "Sporturi de iarnă",   // Winter sports
       "108": "Escaladă",   // Climbing
       "109": "Sporturi extreme",   // Extreme sports
+      "170": "Tenis/badminton",   // Tennis/badminton
+      "171": "Skateboard/role",   // Skating/rollerblading
+      "172": "Stretching/pilates",   // Stretching/pilates
+      "173": "Călărie",   // Horse riding
       // 🎨 Hobbies
       "110": "Desen",   // Drawing
       "111": "Gătit",   // Cooking
@@ -3277,6 +3799,13 @@ window.APP_LANGS = {
       "120": "Colecționare",   // Collecting
       "121": "Piercing/tatuaje",   // Piercing/tattoos
       "122": "DIY/meșteresc",   // DIY/making things
+      "174": "Învățarea limbilor",   // Learning languages
+      "175": "Modă/stil",   // Fashion/style
+      "176": "Machiaj/îngrijire",   // Makeup/skincare
+      "177": "Puzzle-uri/rebusuri",   // Puzzles/crosswords
+      "178": "LEGO/machete",   // LEGO/models
+      "179": "Mașini/motociclete",   // Cars/motorbikes
+      "180": "Alte animale de companie",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Desene animate americane",   // American cartoons
@@ -3290,6 +3819,10 @@ window.APP_LANGS = {
       "132": "Științe alternative",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Reconstituire istorică",   // Historical reenactment
+      "181": "VTuberi",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Vise lucide",   // Lucid dreaming
+      "184": "Jocuri de rol live (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Bufniță",   // Night owl
       "136": "Matinal",   // Early bird
@@ -3302,7 +3835,10 @@ window.APP_LANGS = {
       "143": "Nu beau",   // Don't drink
       "144": "Stil de viață sănătos",   // Healthy lifestyle
       "145": "Terapie/mindfulness",   // Therapy/mindfulness
-      "146": "Voluntariat"   // Volunteering
+      "146": "Voluntariat",   // Volunteering
+      "185": "Vegetarianism/veganism",   // Vegetarian/vegan
+      "186": "Obiceiuri eco",   // Eco-friendly habits
+      "187": "Nomad digital"   // Digital nomad
     },
     "tags": {
       "mainstream": "mainstream",   // mainstream
@@ -3318,7 +3854,11 @@ window.APP_LANGS = {
       "mystic": "mistic",   // mystic
       "online": "online",   // online
       "nature": "natură",   // nature
-      "nostalgia": "nostalgie"   // nostalgia
+      "nostalgia": "nostalgie",   // nostalgia
+      "food": "mâncare",   // foodie
+      "animals": "animale",   // animals
+      "travel": "călătorii",   // travel
+      "style": "stil"   // style
     },
     "blocks": {
       "support.title": "Hrănește dezvoltatorul",
@@ -3435,6 +3975,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Džiazas",   // Jazz
       "13": "Garso takeliai",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Pankas",   // Punk
       // 🎮 Games
       "14": "Šaudyklės",   // Shooters
       "15": "Veiksmo žaidimai",   // Action
@@ -3450,6 +3992,9 @@ window.APP_LANGS = {
       "25": "Indie žaidimai",   // Indie games
       "26": "Siaubo žaidimai",   // Horror games
       "27": "Vizualiniai romanai",   // Visual novels
+      "149": "Jaukūs žaidimai",   // Cozy games
+      "150": "Retro žaidimai",   // Retro games
+      "151": "Roguelike žaidimai",   // Roguelikes
       // 🎬 Movies
       "28": "Komedija",   // Comedy
       "29": "Veiksmo filmai",   // Action movies
@@ -3463,6 +4008,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Dokumentika",   // Documentary
       "39": "Autorinis kinas",   // Arthouse
+      "152": "Kariniai filmai",   // War films
+      "153": "Kriminaliniai filmai",   // Crime films
+      "154": "Filmai apie superherojus",   // Superhero films
       // 📺 TV series
       "40": "Serialai vakarais",   // Series in the evening
       "41": "Situacijų komedijos",   // Sitcoms
@@ -3473,6 +4021,10 @@ window.APP_LANGS = {
       "46": "Tikri nusikaltimai",   // True crime
       "47": "Realybės šou",   // Reality shows
       "48": "Žiūriu mėgstamus iš naujo",   // Rewatching favourites
+      "155": "Mokslinės fantastikos serialai",   // Sci-fi series
+      "156": "Animacija suaugusiesiems",   // Adult animation
+      "157": "Istorinės dramos",   // Historical dramas
+      "158": "Medicininės dramos",   // Medical dramas
       // 📚 Books
       "49": "Meilės romanai",   // Romance novels
       "50": "Mokslinė fantastika",   // Science fiction
@@ -3487,6 +4039,7 @@ window.APP_LANGS = {
       "59": "Mokslo populiarinimas",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Biografijos",   // Biographies
+      "159": "Klasikinė literatūra",   // Classic literature
       // 🔬 Science
       "62": "Psichologija",   // Psychology
       "63": "Istorija",   // History
@@ -3502,6 +4055,10 @@ window.APP_LANGS = {
       "73": "Filosofija",   // Philosophy
       "74": "Lingvistika",   // Linguistics
       "75": "Archeologija",   // Archaeology
+      "160": "Kosmosas/astronomija",   // Space/astronomy
+      "161": "Neuromokslai",   // Neuroscience
+      "162": "Ekologija",   // Ecology
+      "163": "Inžinerija",   // Engineering
       // 💬 Online
       "76": "Memai",   // Memes
       "77": "Tinklalaidės",   // Podcasts
@@ -3513,6 +4070,9 @@ window.APP_LANGS = {
       "83": "Discord bendruomenės",   // Discord communities
       "84": "Fandomai/fanfikai",   // Fandoms/fanfiction
       "85": "Paskęstu Vikipedijoje",   // Wikipedia rabbit holes
+      "164": "Dirbtinis intelektas",   // AI tools
+      "165": "Kriptovaliutos",   // Crypto
+      "166": "Programavimas kaip hobis",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Pasivaikščiojimai",   // Walks
       "87": "Kavinės/barai",   // Cafés/pubs
@@ -3526,6 +4086,9 @@ window.APP_LANGS = {
       "95": "Teatras/stand-up",   // Theatre/stand-up
       "96": "Protmūšiai/pabėgimo kambariai",   // Quizzes/escape rooms
       "97": "Žvejyba/grybavimas",   // Fishing/foraging
+      "167": "Žygiai/stovyklavimas",   // Hiking/camping
+      "168": "Apsipirkimas",   // Shopping
+      "169": "Restoranai/gastronominės kelionės",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Sporto salė",   // Gym
       "99": "Žiūriu sportą",   // Watching sports
@@ -3539,6 +4102,10 @@ window.APP_LANGS = {
       "107": "Žiemos sportas",   // Winter sports
       "108": "Laipiojimas",   // Climbing
       "109": "Ekstremalus sportas",   // Extreme sports
+      "170": "Tenisas/badmintonas",   // Tennis/badminton
+      "171": "Riedlentės/riedučiai",   // Skating/rollerblading
+      "172": "Tempimo pratimai/pilatesas",   // Stretching/pilates
+      "173": "Jojimas",   // Horse riding
       // 🎨 Hobbies
       "110": "Piešimas",   // Drawing
       "111": "Kulinarija",   // Cooking
@@ -3553,6 +4120,13 @@ window.APP_LANGS = {
       "120": "Kolekcionavimas",   // Collecting
       "121": "Pirsingas/tatuiruotės",   // Piercing/tattoos
       "122": "DIY/meistrauju",   // DIY/making things
+      "174": "Kalbų mokymasis",   // Learning languages
+      "175": "Mada/stilius",   // Fashion/style
+      "176": "Makiažas/priežiūra",   // Makeup/skincare
+      "177": "Dėlionės/kryžiažodžiai",   // Puzzles/crosswords
+      "178": "LEGO/modeliai",   // LEGO/models
+      "179": "Automobiliai/motociklai",   // Cars/motorbikes
+      "180": "Kiti augintiniai",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerikietiški animaciniai filmai",   // American cartoons
@@ -3566,6 +4140,10 @@ window.APP_LANGS = {
       "132": "Alternatyvūs mokslai",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Istorinė rekonstrukcija",   // Historical reenactment
+      "181": "VTuberiai",   // VTubers
+      "182": "Furiai",   // Furry
+      "183": "Sąmoningi sapnai",   // Lucid dreaming
+      "184": "Gyvo veiksmo vaidmenų žaidimai (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Pelėda",   // Night owl
       "136": "Vyturys",   // Early bird
@@ -3578,7 +4156,10 @@ window.APP_LANGS = {
       "143": "Negeriu",   // Don't drink
       "144": "Sveika gyvensena",   // Healthy lifestyle
       "145": "Terapija/sąmoningumas",   // Therapy/mindfulness
-      "146": "Savanorystė"   // Volunteering
+      "146": "Savanorystė",   // Volunteering
+      "185": "Vegetarizmas/veganizmas",   // Vegetarian/vegan
+      "186": "Ekologiški įpročiai",   // Eco-friendly habits
+      "187": "Skaitmeninis klajoklis"   // Digital nomad
     },
     "tags": {
       "mainstream": "masinis",   // mainstream
@@ -3594,7 +4175,11 @@ window.APP_LANGS = {
       "mystic": "mistiška",   // mystic
       "online": "internete",   // online
       "nature": "gamta",   // nature
-      "nostalgia": "nostalgija"   // nostalgia
+      "nostalgia": "nostalgija",   // nostalgia
+      "food": "maistas",   // foodie
+      "animals": "gyvūnai",   // animals
+      "travel": "kelionės",   // travel
+      "style": "stilius"   // style
     },
     "blocks": {
       "support.title": "Pamaitink kūrėją",
@@ -3711,6 +4296,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Džezs",   // Jazz
       "13": "Skaņu celiņi",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Panks",   // Punk
       // 🎮 Games
       "14": "Šāvēji",   // Shooters
       "15": "Asa sižeta spēles",   // Action
@@ -3726,6 +4313,9 @@ window.APP_LANGS = {
       "25": "Indie spēles",   // Indie games
       "26": "Šausmu spēles",   // Horror games
       "27": "Vizuālie romāni",   // Visual novels
+      "149": "Omulīgas spēles",   // Cozy games
+      "150": "Retro spēles",   // Retro games
+      "151": "Roguelike spēles",   // Roguelikes
       // 🎬 Movies
       "28": "Komēdija",   // Comedy
       "29": "Asa sižeta filmas",   // Action movies
@@ -3739,6 +4329,9 @@ window.APP_LANGS = {
       "37": "Fantāzija",   // Fantasy
       "38": "Dokumentālās filmas",   // Documentary
       "39": "Autorkino",   // Arthouse
+      "152": "Kara filmas",   // War films
+      "153": "Kriminālfilmas",   // Crime films
+      "154": "Supervaroņu filmas",   // Superhero films
       // 📺 TV series
       "40": "Seriāli vakaros",   // Series in the evening
       "41": "Situāciju komēdijas",   // Sitcoms
@@ -3749,6 +4342,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Realitātes šovi",   // Reality shows
       "48": "Pārskatu mīļākos",   // Rewatching favourites
+      "155": "Zinātniskās fantastikas seriāli",   // Sci-fi series
+      "156": "Animācija pieaugušajiem",   // Adult animation
+      "157": "Vēsturiskās drāmas",   // Historical dramas
+      "158": "Medicīnas drāmas",   // Medical dramas
       // 📚 Books
       "49": "Mīlas romāni",   // Romance novels
       "50": "Zinātniskā fantastika",   // Science fiction
@@ -3763,6 +4360,7 @@ window.APP_LANGS = {
       "59": "Populārzinātne",   // Popular science
       "60": "Manga/manhva",   // Manga/manhwa
       "61": "Biogrāfijas",   // Biographies
+      "159": "Klasiskā literatūra",   // Classic literature
       // 🔬 Science
       "62": "Psiholoģija",   // Psychology
       "63": "Vēsture",   // History
@@ -3778,6 +4376,10 @@ window.APP_LANGS = {
       "73": "Filozofija",   // Philosophy
       "74": "Valodniecība",   // Linguistics
       "75": "Arheoloģija",   // Archaeology
+      "160": "Kosmoss/astronomija",   // Space/astronomy
+      "161": "Neirozinātne",   // Neuroscience
+      "162": "Ekoloģija",   // Ecology
+      "163": "Inženierija",   // Engineering
       // 💬 Online
       "76": "Mēmi",   // Memes
       "77": "Podkāsti",   // Podcasts
@@ -3789,6 +4391,9 @@ window.APP_LANGS = {
       "83": "Discord kopienas",   // Discord communities
       "84": "Fandomi/fanfikcija",   // Fandoms/fanfiction
       "85": "Iegrimstu Vikipēdijā",   // Wikipedia rabbit holes
+      "164": "Mākslīgais intelekts",   // AI tools
+      "165": "Kriptovalūtas",   // Crypto
+      "166": "Programmēšana kā hobijs",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Pastaigas",   // Walks
       "87": "Kafejnīcas/krogi",   // Cafés/pubs
@@ -3802,6 +4407,9 @@ window.APP_LANGS = {
       "95": "Teātris/stand-up",   // Theatre/stand-up
       "96": "Viktorīnas/izlaušanās istabas",   // Quizzes/escape rooms
       "97": "Makšķerēšana/sēņošana",   // Fishing/foraging
+      "167": "Pārgājieni/kempings",   // Hiking/camping
+      "168": "Iepirkšanās",   // Shopping
+      "169": "Restorāni/gastrotūres",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Sporta zāle",   // Gym
       "99": "Skatos sportu",   // Watching sports
@@ -3815,6 +4423,10 @@ window.APP_LANGS = {
       "107": "Ziemas sports",   // Winter sports
       "108": "Klinšu kāpšana",   // Climbing
       "109": "Ekstrēmais sports",   // Extreme sports
+      "170": "Teniss/badmintons",   // Tennis/badminton
+      "171": "Skrituļdēlis/skrituļslidas",   // Skating/rollerblading
+      "172": "Stiepšanās/pilates",   // Stretching/pilates
+      "173": "Jāšanas sports",   // Horse riding
       // 🎨 Hobbies
       "110": "Zīmēšana",   // Drawing
       "111": "Kulinārija",   // Cooking
@@ -3829,6 +4441,13 @@ window.APP_LANGS = {
       "120": "Kolekcionēšana",   // Collecting
       "121": "Pīrsings/tetovējumi",   // Piercing/tattoos
       "122": "DIY/meistaroju",   // DIY/making things
+      "174": "Valodu apguve",   // Learning languages
+      "175": "Mode/stils",   // Fashion/style
+      "176": "Grims/ādas kopšana",   // Makeup/skincare
+      "177": "Puzles/krustvārdu mīklas",   // Puzzles/crosswords
+      "178": "LEGO/modeļi",   // LEGO/models
+      "179": "Mašīnas/motocikli",   // Cars/motorbikes
+      "180": "Citi mājdzīvnieki",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerikāņu multfilmas",   // American cartoons
@@ -3842,6 +4461,10 @@ window.APP_LANGS = {
       "132": "Alternatīvās zinātnes",   // Alternative science
       "133": "Urbekss",   // Urbex
       "134": "Vēsturiskā rekonstrukcija",   // Historical reenactment
+      "181": "VTuberi",   // VTubers
+      "182": "Furiji",   // Furry
+      "183": "Apzinātie sapņi",   // Lucid dreaming
+      "184": "Dzīvās darbības lomu spēles (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Pūce",   // Night owl
       "136": "Cīrulis",   // Early bird
@@ -3854,7 +4477,10 @@ window.APP_LANGS = {
       "143": "Nedzeru",   // Don't drink
       "144": "Veselīgs dzīvesveids",   // Healthy lifestyle
       "145": "Terapija/apzinātība",   // Therapy/mindfulness
-      "146": "Brīvprātīgais darbs"   // Volunteering
+      "146": "Brīvprātīgais darbs",   // Volunteering
+      "185": "Veģetārisms/vegānisms",   // Vegetarian/vegan
+      "186": "Ekoloģiski ieradumi",   // Eco-friendly habits
+      "187": "Digitālais nomads"   // Digital nomad
     },
     "tags": {
       "mainstream": "meinstrīms",   // mainstream
@@ -3870,7 +4496,11 @@ window.APP_LANGS = {
       "mystic": "mistisks",   // mystic
       "online": "tiešsaistē",   // online
       "nature": "daba",   // nature
-      "nostalgia": "nostalģija"   // nostalgia
+      "nostalgia": "nostalģija",   // nostalgia
+      "food": "ēdiens",   // foodie
+      "animals": "dzīvnieki",   // animals
+      "travel": "ceļojumi",   // travel
+      "style": "stils"   // style
     },
     "blocks": {
       "support.title": "Pabaro izstrādātāju",
@@ -3987,6 +4617,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Džäss",   // Jazz
       "13": "Filmimuusika",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Tulistamismängud",   // Shooters
       "15": "Märulimängud",   // Action
@@ -4002,6 +4634,9 @@ window.APP_LANGS = {
       "25": "Indie-mängud",   // Indie games
       "26": "Õudusmängud",   // Horror games
       "27": "Visuaalromaanid",   // Visual novels
+      "149": "Hubased mängud",   // Cozy games
+      "150": "Retromängud",   // Retro games
+      "151": "Roguelike-mängud",   // Roguelikes
       // 🎬 Movies
       "28": "Komöödia",   // Comedy
       "29": "Märulifilmid",   // Action movies
@@ -4015,6 +4650,9 @@ window.APP_LANGS = {
       "37": "Fantaasia",   // Fantasy
       "38": "Dokumentaalfilmid",   // Documentary
       "39": "Autorikino",   // Arthouse
+      "152": "Sõjafilmid",   // War films
+      "153": "Krimifilmid",   // Crime films
+      "154": "Superkangelaste filmid",   // Superhero films
       // 📺 TV series
       "40": "Sarjad õhtuti",   // Series in the evening
       "41": "Situatsioonikomöödiad",   // Sitcoms
@@ -4025,6 +4663,10 @@ window.APP_LANGS = {
       "46": "Tõsielukrimi",   // True crime
       "47": "Tõsielusaated",   // Reality shows
       "48": "Vaatan lemmikuid uuesti",   // Rewatching favourites
+      "155": "Ulmesarjad",   // Sci-fi series
+      "156": "Täiskasvanute animatsioon",   // Adult animation
+      "157": "Ajaloolised draamad",   // Historical dramas
+      "158": "Meditsiinidraamad",   // Medical dramas
       // 📚 Books
       "49": "Armastusromaanid",   // Romance novels
       "50": "Ulmekirjandus",   // Science fiction
@@ -4039,6 +4681,7 @@ window.APP_LANGS = {
       "59": "Populaarteadus",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Elulood",   // Biographies
+      "159": "Klassikaline kirjandus",   // Classic literature
       // 🔬 Science
       "62": "Psühholoogia",   // Psychology
       "63": "Ajalugu",   // History
@@ -4054,6 +4697,10 @@ window.APP_LANGS = {
       "73": "Filosoofia",   // Philosophy
       "74": "Keeleteadus",   // Linguistics
       "75": "Arheoloogia",   // Archaeology
+      "160": "Kosmos/astronoomia",   // Space/astronomy
+      "161": "Neuroteadus",   // Neuroscience
+      "162": "Ökoloogia",   // Ecology
+      "163": "Inseneeria",   // Engineering
       // 💬 Online
       "76": "Meemid",   // Memes
       "77": "Taskuhäälingud",   // Podcasts
@@ -4065,6 +4712,9 @@ window.APP_LANGS = {
       "83": "Discordi kogukonnad",   // Discord communities
       "84": "Fändomid/fänfiktsioon",   // Fandoms/fanfiction
       "85": "Uputan end Vikipeediasse",   // Wikipedia rabbit holes
+      "164": "Tehisintellekt",   // AI tools
+      "165": "Krüptoraha",   // Crypto
+      "166": "Programmeerimine hobina",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Jalutuskäigud",   // Walks
       "87": "Kohvikud/pubid",   // Cafés/pubs
@@ -4078,6 +4728,9 @@ window.APP_LANGS = {
       "95": "Teater/stand-up",   // Theatre/stand-up
       "96": "Viktoriinid/põgenemistoad",   // Quizzes/escape rooms
       "97": "Kalapüük/seenel käimine",   // Fishing/foraging
+      "167": "Matkamine/telkimine",   // Hiking/camping
+      "168": "Šoppamine",   // Shopping
+      "169": "Restoranid/toiduretked",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Jõusaal",   // Gym
       "99": "Vaatan sporti",   // Watching sports
@@ -4091,6 +4744,10 @@ window.APP_LANGS = {
       "107": "Talispordialad",   // Winter sports
       "108": "Ronimine",   // Climbing
       "109": "Ekstreemsport",   // Extreme sports
+      "170": "Tennis/sulgpall",   // Tennis/badminton
+      "171": "Rula/rulluisud",   // Skating/rollerblading
+      "172": "Venitamine/pilates",   // Stretching/pilates
+      "173": "Ratsutamine",   // Horse riding
       // 🎨 Hobbies
       "110": "Joonistamine",   // Drawing
       "111": "Kokkamine",   // Cooking
@@ -4105,6 +4762,13 @@ window.APP_LANGS = {
       "120": "Kogumine",   // Collecting
       "121": "Augustamine/tätoveeringud",   // Piercing/tattoos
       "122": "DIY/meisterdan",   // DIY/making things
+      "174": "Keelte õppimine",   // Learning languages
+      "175": "Mood/stiil",   // Fashion/style
+      "176": "Meik/nahahooldus",   // Makeup/skincare
+      "177": "Pusled/ristsõnad",   // Puzzles/crosswords
+      "178": "LEGO/mudelid",   // LEGO/models
+      "179": "Autod/mootorrattad",   // Cars/motorbikes
+      "180": "Muud lemmikloomad",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Ameerika multifilmid",   // American cartoons
@@ -4118,6 +4782,10 @@ window.APP_LANGS = {
       "132": "Alternatiivteadused",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Ajalooline rekonstruktsioon",   // Historical reenactment
+      "181": "VTuberid",   // VTubers
+      "182": "Furryd",   // Furry
+      "183": "Selged unenäod",   // Lucid dreaming
+      "184": "Elavad rollimängud (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Öökull",   // Night owl
       "136": "Lõoke",   // Early bird
@@ -4130,7 +4798,10 @@ window.APP_LANGS = {
       "143": "Ei joo",   // Don't drink
       "144": "Tervislik eluviis",   // Healthy lifestyle
       "145": "Teraapia/teadvelolek",   // Therapy/mindfulness
-      "146": "Vabatahtlik töö"   // Volunteering
+      "146": "Vabatahtlik töö",   // Volunteering
+      "185": "Taimetoitlus/veganlus",   // Vegetarian/vegan
+      "186": "Keskkonnasõbralikud harjumused",   // Eco-friendly habits
+      "187": "Digitaalne nomaad"   // Digital nomad
     },
     "tags": {
       "mainstream": "peavool",   // mainstream
@@ -4146,7 +4817,11 @@ window.APP_LANGS = {
       "mystic": "müstiline",   // mystic
       "online": "veebis",   // online
       "nature": "loodus",   // nature
-      "nostalgia": "nostalgia"   // nostalgia
+      "nostalgia": "nostalgia",   // nostalgia
+      "food": "toit",   // foodie
+      "animals": "loomad",   // animals
+      "travel": "reisimine",   // travel
+      "style": "stiil"   // style
     },
     "blocks": {
       "support.title": "Toida arendajat",
@@ -4263,6 +4938,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Bandes originales",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Jeux de tir",   // Shooters
       "15": "Action",   // Action
@@ -4278,6 +4955,9 @@ window.APP_LANGS = {
       "25": "Jeux indé",   // Indie games
       "26": "Jeux d'horreur",   // Horror games
       "27": "Visual novels",   // Visual novels
+      "149": "Jeux cosy",   // Cozy games
+      "150": "Jeux rétro",   // Retro games
+      "151": "Roguelikes",   // Roguelikes
       // 🎬 Movies
       "28": "Comédie",   // Comedy
       "29": "Films d'action",   // Action movies
@@ -4291,6 +4971,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Documentaires",   // Documentary
       "39": "Cinéma d'auteur",   // Arthouse
+      "152": "Films de guerre",   // War films
+      "153": "Films policiers",   // Crime films
+      "154": "Films de super-héros",   // Superhero films
       // 📺 TV series
       "40": "Séries le soir",   // Series in the evening
       "41": "Sitcoms",   // Sitcoms
@@ -4301,6 +4984,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Téléréalité",   // Reality shows
       "48": "Je revois mes préférées",   // Rewatching favourites
+      "155": "Séries de science-fiction",   // Sci-fi series
+      "156": "Animation pour adultes",   // Adult animation
+      "157": "Drames historiques",   // Historical dramas
+      "158": "Séries médicales",   // Medical dramas
       // 📚 Books
       "49": "Romans d'amour",   // Romance novels
       "50": "Science-fiction",   // Science fiction
@@ -4315,6 +5002,7 @@ window.APP_LANGS = {
       "59": "Vulgarisation scientifique",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Biographies",   // Biographies
+      "159": "Littérature classique",   // Classic literature
       // 🔬 Science
       "62": "Psychologie",   // Psychology
       "63": "Histoire",   // History
@@ -4330,6 +5018,10 @@ window.APP_LANGS = {
       "73": "Philosophie",   // Philosophy
       "74": "Linguistique",   // Linguistics
       "75": "Archéologie",   // Archaeology
+      "160": "Espace/astronomie",   // Space/astronomy
+      "161": "Neurosciences",   // Neuroscience
+      "162": "Écologie",   // Ecology
+      "163": "Ingénierie",   // Engineering
       // 💬 Online
       "76": "Mèmes",   // Memes
       "77": "Podcasts",   // Podcasts
@@ -4341,6 +5033,9 @@ window.APP_LANGS = {
       "83": "Communautés Discord",   // Discord communities
       "84": "Fandoms/fanfictions",   // Fandoms/fanfiction
       "85": "Je me perds sur Wikipédia",   // Wikipedia rabbit holes
+      "164": "IA",   // AI tools
+      "165": "Cryptomonnaies",   // Crypto
+      "166": "Programmation en loisir",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Balades",   // Walks
       "87": "Cafés/bars",   // Cafés/pubs
@@ -4354,6 +5049,9 @@ window.APP_LANGS = {
       "95": "Théâtre/stand-up",   // Theatre/stand-up
       "96": "Quiz/escape games",   // Quizzes/escape rooms
       "97": "Pêche/cueillette de champignons",   // Fishing/foraging
+      "167": "Randonnée/camping",   // Hiking/camping
+      "168": "Shopping",   // Shopping
+      "169": "Restaurants/tours gastronomiques",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Salle de sport",   // Gym
       "99": "Je regarde le sport",   // Watching sports
@@ -4367,6 +5065,10 @@ window.APP_LANGS = {
       "107": "Sports d'hiver",   // Winter sports
       "108": "Escalade",   // Climbing
       "109": "Sports extrêmes",   // Extreme sports
+      "170": "Tennis/badminton",   // Tennis/badminton
+      "171": "Skate/roller",   // Skating/rollerblading
+      "172": "Stretching/pilates",   // Stretching/pilates
+      "173": "Équitation",   // Horse riding
       // 🎨 Hobbies
       "110": "Dessin",   // Drawing
       "111": "Cuisine",   // Cooking
@@ -4381,6 +5083,13 @@ window.APP_LANGS = {
       "120": "Collection",   // Collecting
       "121": "Piercings/tatouages",   // Piercing/tattoos
       "122": "DIY/bricolage",   // DIY/making things
+      "174": "Apprendre des langues",   // Learning languages
+      "175": "Mode/style",   // Fashion/style
+      "176": "Maquillage/soins",   // Makeup/skincare
+      "177": "Puzzles/mots croisés",   // Puzzles/crosswords
+      "178": "LEGO/maquettes",   // LEGO/models
+      "179": "Voitures/motos",   // Cars/motorbikes
+      "180": "Autres animaux de compagnie",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Dessins animés américains",   // American cartoons
@@ -4394,6 +5103,10 @@ window.APP_LANGS = {
       "132": "Sciences alternatives",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Reconstitution historique",   // Historical reenactment
+      "181": "VTubers",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Rêves lucides",   // Lucid dreaming
+      "184": "Jeux de rôle grandeur nature (GN)",   // LARP
       // 🌗 Lifestyle
       "135": "Oiseau de nuit",   // Night owl
       "136": "Lève-tôt",   // Early bird
@@ -4406,7 +5119,10 @@ window.APP_LANGS = {
       "143": "Je ne bois pas",   // Don't drink
       "144": "Mode de vie sain",   // Healthy lifestyle
       "145": "Thérapie/pleine conscience",   // Therapy/mindfulness
-      "146": "Bénévolat"   // Volunteering
+      "146": "Bénévolat",   // Volunteering
+      "185": "Végétarisme/véganisme",   // Vegetarian/vegan
+      "186": "Gestes écolos",   // Eco-friendly habits
+      "187": "Nomade digital"   // Digital nomad
     },
     "tags": {
       "mainstream": "grand public",   // mainstream
@@ -4422,7 +5138,11 @@ window.APP_LANGS = {
       "mystic": "mystique",   // mystic
       "online": "en ligne",   // online
       "nature": "nature",   // nature
-      "nostalgia": "nostalgie"   // nostalgia
+      "nostalgia": "nostalgie",   // nostalgia
+      "food": "gourmand",   // foodie
+      "animals": "animaux",   // animals
+      "travel": "voyage",   // travel
+      "style": "style"   // style
     },
     "blocks": {
       "support.title": "Nourrir le développeur",
@@ -4539,6 +5259,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Bandas sonoras",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Shooters",   // Shooters
       "15": "Acción",   // Action
@@ -4554,6 +5276,9 @@ window.APP_LANGS = {
       "25": "Juegos indie",   // Indie games
       "26": "Juegos de terror",   // Horror games
       "27": "Novelas visuales",   // Visual novels
+      "149": "Juegos cozy",   // Cozy games
+      "150": "Juegos retro",   // Retro games
+      "151": "Roguelikes",   // Roguelikes
       // 🎬 Movies
       "28": "Comedia",   // Comedy
       "29": "Películas de acción",   // Action movies
@@ -4567,6 +5292,9 @@ window.APP_LANGS = {
       "37": "Fantasía",   // Fantasy
       "38": "Documentales",   // Documentary
       "39": "Cine de autor",   // Arthouse
+      "152": "Películas bélicas",   // War films
+      "153": "Películas de crimen",   // Crime films
+      "154": "Películas de superhéroes",   // Superhero films
       // 📺 TV series
       "40": "Series por la noche",   // Series in the evening
       "41": "Sitcoms",   // Sitcoms
@@ -4577,6 +5305,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Realities",   // Reality shows
       "48": "Vuelvo a ver mis favoritas",   // Rewatching favourites
+      "155": "Series de ciencia ficción",   // Sci-fi series
+      "156": "Animación para adultos",   // Adult animation
+      "157": "Dramas históricos",   // Historical dramas
+      "158": "Dramas médicos",   // Medical dramas
       // 📚 Books
       "49": "Novela romántica",   // Romance novels
       "50": "Ciencia ficción",   // Science fiction
@@ -4591,6 +5323,7 @@ window.APP_LANGS = {
       "59": "Divulgación científica",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Biografías",   // Biographies
+      "159": "Literatura clásica",   // Classic literature
       // 🔬 Science
       "62": "Psicología",   // Psychology
       "63": "Historia",   // History
@@ -4606,6 +5339,10 @@ window.APP_LANGS = {
       "73": "Filosofía",   // Philosophy
       "74": "Lingüística",   // Linguistics
       "75": "Arqueología",   // Archaeology
+      "160": "Espacio/astronomía",   // Space/astronomy
+      "161": "Neurociencia",   // Neuroscience
+      "162": "Ecología",   // Ecology
+      "163": "Ingeniería",   // Engineering
       // 💬 Online
       "76": "Memes",   // Memes
       "77": "Pódcasts",   // Podcasts
@@ -4617,6 +5354,9 @@ window.APP_LANGS = {
       "83": "Comunidades de Discord",   // Discord communities
       "84": "Fandoms/fanfics",   // Fandoms/fanfiction
       "85": "Me pierdo en Wikipedia",   // Wikipedia rabbit holes
+      "164": "IA",   // AI tools
+      "165": "Criptomonedas",   // Crypto
+      "166": "Programar como hobby",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Paseos",   // Walks
       "87": "Cafés/bares",   // Cafés/pubs
@@ -4630,6 +5370,9 @@ window.APP_LANGS = {
       "95": "Teatro/monólogos",   // Theatre/stand-up
       "96": "Trivias/escape rooms",   // Quizzes/escape rooms
       "97": "Pesca/recoger setas",   // Fishing/foraging
+      "167": "Senderismo/acampada",   // Hiking/camping
+      "168": "Ir de compras",   // Shopping
+      "169": "Restaurantes/rutas gastronómicas",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Gimnasio",   // Gym
       "99": "Veo deporte",   // Watching sports
@@ -4643,6 +5386,10 @@ window.APP_LANGS = {
       "107": "Deportes de invierno",   // Winter sports
       "108": "Escalada",   // Climbing
       "109": "Deportes extremos",   // Extreme sports
+      "170": "Tenis/bádminton",   // Tennis/badminton
+      "171": "Skate/patines",   // Skating/rollerblading
+      "172": "Estiramientos/pilates",   // Stretching/pilates
+      "173": "Equitación",   // Horse riding
       // 🎨 Hobbies
       "110": "Dibujo",   // Drawing
       "111": "Cocina",   // Cooking
@@ -4657,6 +5404,13 @@ window.APP_LANGS = {
       "120": "Coleccionismo",   // Collecting
       "121": "Piercings/tatuajes",   // Piercing/tattoos
       "122": "Bricolaje/DIY",   // DIY/making things
+      "174": "Aprender idiomas",   // Learning languages
+      "175": "Moda/estilo",   // Fashion/style
+      "176": "Maquillaje/cuidado de la piel",   // Makeup/skincare
+      "177": "Puzles/crucigramas",   // Puzzles/crosswords
+      "178": "LEGO/maquetas",   // LEGO/models
+      "179": "Coches/motos",   // Cars/motorbikes
+      "180": "Otras mascotas",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Dibujos animados estadounidenses",   // American cartoons
@@ -4670,6 +5424,10 @@ window.APP_LANGS = {
       "132": "Ciencias alternativas",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Recreación histórica",   // Historical reenactment
+      "181": "VTubers",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Sueños lúcidos",   // Lucid dreaming
+      "184": "Rol en vivo (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Búho nocturno",   // Night owl
       "136": "Madrugador",   // Early bird
@@ -4682,7 +5440,10 @@ window.APP_LANGS = {
       "143": "No bebo",   // Don't drink
       "144": "Vida sana",   // Healthy lifestyle
       "145": "Terapia/mindfulness",   // Therapy/mindfulness
-      "146": "Voluntariado"   // Volunteering
+      "146": "Voluntariado",   // Volunteering
+      "185": "Vegetarianismo/veganismo",   // Vegetarian/vegan
+      "186": "Hábitos ecológicos",   // Eco-friendly habits
+      "187": "Nómada digital"   // Digital nomad
     },
     "tags": {
       "mainstream": "mainstream",   // mainstream
@@ -4698,7 +5459,11 @@ window.APP_LANGS = {
       "mystic": "místico",   // mystic
       "online": "en línea",   // online
       "nature": "naturaleza",   // nature
-      "nostalgia": "nostalgia"   // nostalgia
+      "nostalgia": "nostalgia",   // nostalgia
+      "food": "comida",   // foodie
+      "animals": "animales",   // animals
+      "travel": "viajes",   // travel
+      "style": "estilo"   // style
     },
     "blocks": {
       "support.title": "Alimenta al desarrollador",
@@ -4815,6 +5580,8 @@ window.APP_LANGS = {
       "11": "K-Pop/J-Pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Soundtracks",   // Soundtracks
+      "147": "Lo-fi/Chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Shooter",   // Shooters
       "15": "Action",   // Action
@@ -4830,6 +5597,9 @@ window.APP_LANGS = {
       "25": "Indie-Spiele",   // Indie games
       "26": "Horrorspiele",   // Horror games
       "27": "Visual Novels",   // Visual novels
+      "149": "Cozy Games",   // Cozy games
+      "150": "Retro-Games",   // Retro games
+      "151": "Roguelikes",   // Roguelikes
       // 🎬 Movies
       "28": "Komödie",   // Comedy
       "29": "Actionfilme",   // Action movies
@@ -4843,6 +5613,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Dokumentarfilme",   // Documentary
       "39": "Arthouse",   // Arthouse
+      "152": "Kriegsfilme",   // War films
+      "153": "Krimis",   // Crime films
+      "154": "Superheldenfilme",   // Superhero films
       // 📺 TV series
       "40": "Serien am Abend",   // Series in the evening
       "41": "Sitcoms",   // Sitcoms
@@ -4853,6 +5626,10 @@ window.APP_LANGS = {
       "46": "True Crime",   // True crime
       "47": "Reality-Shows",   // Reality shows
       "48": "Lieblinge immer wieder schauen",   // Rewatching favourites
+      "155": "Science-Fiction-Serien",   // Sci-fi series
+      "156": "Animation für Erwachsene",   // Adult animation
+      "157": "Historiendramen",   // Historical dramas
+      "158": "Arztserien",   // Medical dramas
       // 📚 Books
       "49": "Liebesromane",   // Romance novels
       "50": "Science-Fiction",   // Science fiction
@@ -4867,6 +5644,7 @@ window.APP_LANGS = {
       "59": "Populärwissenschaft",   // Popular science
       "60": "Manga/Manhwa",   // Manga/manhwa
       "61": "Biografien",   // Biographies
+      "159": "Klassische Literatur",   // Classic literature
       // 🔬 Science
       "62": "Psychologie",   // Psychology
       "63": "Geschichte",   // History
@@ -4882,6 +5660,10 @@ window.APP_LANGS = {
       "73": "Philosophie",   // Philosophy
       "74": "Linguistik",   // Linguistics
       "75": "Archäologie",   // Archaeology
+      "160": "Weltraum/Astronomie",   // Space/astronomy
+      "161": "Neurowissenschaften",   // Neuroscience
+      "162": "Ökologie",   // Ecology
+      "163": "Ingenieurwesen",   // Engineering
       // 💬 Online
       "76": "Memes",   // Memes
       "77": "Podcasts",   // Podcasts
@@ -4893,6 +5675,9 @@ window.APP_LANGS = {
       "83": "Discord-Communitys",   // Discord communities
       "84": "Fandoms/Fanfiction",   // Fandoms/fanfiction
       "85": "Wikipedia-Kaninchenbau",   // Wikipedia rabbit holes
+      "164": "KI-Tools",   // AI tools
+      "165": "Kryptowährungen",   // Crypto
+      "166": "Programmieren als Hobby",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Spaziergänge",   // Walks
       "87": "Cafés/Kneipen",   // Cafés/pubs
@@ -4906,6 +5691,9 @@ window.APP_LANGS = {
       "95": "Theater/Stand-up",   // Theatre/stand-up
       "96": "Quiz/Escape Rooms",   // Quizzes/escape rooms
       "97": "Angeln/Pilze sammeln",   // Fishing/foraging
+      "167": "Wandern/Camping",   // Hiking/camping
+      "168": "Shoppen",   // Shopping
+      "169": "Restaurants/Food-Touren",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Fitnessstudio",   // Gym
       "99": "Ich schaue Sport",   // Watching sports
@@ -4919,6 +5707,10 @@ window.APP_LANGS = {
       "107": "Wintersport",   // Winter sports
       "108": "Klettern",   // Climbing
       "109": "Extremsport",   // Extreme sports
+      "170": "Tennis/Badminton",   // Tennis/badminton
+      "171": "Skaten/Inliner",   // Skating/rollerblading
+      "172": "Stretching/Pilates",   // Stretching/pilates
+      "173": "Reiten",   // Horse riding
       // 🎨 Hobbies
       "110": "Zeichnen",   // Drawing
       "111": "Kochen",   // Cooking
@@ -4933,6 +5725,13 @@ window.APP_LANGS = {
       "120": "Sammeln",   // Collecting
       "121": "Piercings/Tattoos",   // Piercing/tattoos
       "122": "DIY/Basteln",   // DIY/making things
+      "174": "Sprachen lernen",   // Learning languages
+      "175": "Mode/Stil",   // Fashion/style
+      "176": "Make-up/Hautpflege",   // Makeup/skincare
+      "177": "Puzzles/Kreuzworträtsel",   // Puzzles/crosswords
+      "178": "LEGO/Modellbau",   // LEGO/models
+      "179": "Autos/Motorräder",   // Cars/motorbikes
+      "180": "Andere Haustiere",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "US-Zeichentrickserien",   // American cartoons
@@ -4946,6 +5745,10 @@ window.APP_LANGS = {
       "132": "Alternative Wissenschaften",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Historisches Reenactment",   // Historical reenactment
+      "181": "VTuber",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Klarträume",   // Lucid dreaming
+      "184": "Live-Rollenspiel (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Nachteule",   // Night owl
       "136": "Frühaufsteher",   // Early bird
@@ -4958,7 +5761,10 @@ window.APP_LANGS = {
       "143": "Ich trinke nicht",   // Don't drink
       "144": "Gesunder Lebensstil",   // Healthy lifestyle
       "145": "Therapie/Achtsamkeit",   // Therapy/mindfulness
-      "146": "Ehrenamt"   // Volunteering
+      "146": "Ehrenamt",   // Volunteering
+      "185": "Vegetarisch/vegan",   // Vegetarian/vegan
+      "186": "Öko-Gewohnheiten",   // Eco-friendly habits
+      "187": "Digitaler Nomade"   // Digital nomad
     },
     "tags": {
       "mainstream": "Mainstream",   // mainstream
@@ -4974,7 +5780,11 @@ window.APP_LANGS = {
       "mystic": "mystisch",   // mystic
       "online": "online",   // online
       "nature": "Natur",   // nature
-      "nostalgia": "Nostalgie"   // nostalgia
+      "nostalgia": "Nostalgie",   // nostalgia
+      "food": "Essen",   // foodie
+      "animals": "Tiere",   // animals
+      "travel": "Reisen",   // travel
+      "style": "Stil"   // style
     },
     "blocks": {
       "support.title": "Füttere den Entwickler",
@@ -5091,6 +5901,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Ścieżki dźwiękowe",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Strzelanki",   // Shooters
       "15": "Gry akcji",   // Action
@@ -5106,6 +5918,9 @@ window.APP_LANGS = {
       "25": "Gry indie",   // Indie games
       "26": "Horrory",   // Horror games
       "27": "Visual novels",   // Visual novels
+      "149": "Przytulne gry",   // Cozy games
+      "150": "Gry retro",   // Retro games
+      "151": "Roguelike'i",   // Roguelikes
       // 🎬 Movies
       "28": "Komedia",   // Comedy
       "29": "Filmy akcji",   // Action movies
@@ -5119,6 +5934,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Dokumenty",   // Documentary
       "39": "Kino autorskie",   // Arthouse
+      "152": "Filmy wojenne",   // War films
+      "153": "Filmy kryminalne",   // Crime films
+      "154": "Filmy o superbohaterach",   // Superhero films
       // 📺 TV series
       "40": "Seriale wieczorem",   // Series in the evening
       "41": "Sitcomy",   // Sitcoms
@@ -5129,6 +5947,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Reality show",   // Reality shows
       "48": "Oglądam ulubione od nowa",   // Rewatching favourites
+      "155": "Seriale sci-fi",   // Sci-fi series
+      "156": "Animacja dla dorosłych",   // Adult animation
+      "157": "Dramaty historyczne",   // Historical dramas
+      "158": "Seriale medyczne",   // Medical dramas
       // 📚 Books
       "49": "Romanse",   // Romance novels
       "50": "Science fiction",   // Science fiction
@@ -5143,6 +5965,7 @@ window.APP_LANGS = {
       "59": "Popularnonaukowe",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Biografie",   // Biographies
+      "159": "Literatura klasyczna",   // Classic literature
       // 🔬 Science
       "62": "Psychologia",   // Psychology
       "63": "Historia",   // History
@@ -5158,6 +5981,10 @@ window.APP_LANGS = {
       "73": "Filozofia",   // Philosophy
       "74": "Językoznawstwo",   // Linguistics
       "75": "Archeologia",   // Archaeology
+      "160": "Kosmos/astronomia",   // Space/astronomy
+      "161": "Neuronauka",   // Neuroscience
+      "162": "Ekologia",   // Ecology
+      "163": "Inżynieria",   // Engineering
       // 💬 Online
       "76": "Memy",   // Memes
       "77": "Podcasty",   // Podcasts
@@ -5169,6 +5996,9 @@ window.APP_LANGS = {
       "83": "Społeczności Discord",   // Discord communities
       "84": "Fandomy/fanfiki",   // Fandoms/fanfiction
       "85": "Przepadam w Wikipedii",   // Wikipedia rabbit holes
+      "164": "Sztuczna inteligencja",   // AI tools
+      "165": "Kryptowaluty",   // Crypto
+      "166": "Programowanie jako hobby",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Spacery",   // Walks
       "87": "Kawiarnie/puby",   // Cafés/pubs
@@ -5182,6 +6012,9 @@ window.APP_LANGS = {
       "95": "Teatr/stand-up",   // Theatre/stand-up
       "96": "Quizy/escape roomy",   // Quizzes/escape rooms
       "97": "Wędkowanie/grzybobranie",   // Fishing/foraging
+      "167": "Wędrówki/biwakowanie",   // Hiking/camping
+      "168": "Zakupy",   // Shopping
+      "169": "Restauracje/podróże kulinarne",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Siłownia",   // Gym
       "99": "Oglądam sport",   // Watching sports
@@ -5195,6 +6028,10 @@ window.APP_LANGS = {
       "107": "Sporty zimowe",   // Winter sports
       "108": "Wspinaczka",   // Climbing
       "109": "Sporty ekstremalne",   // Extreme sports
+      "170": "Tenis/badminton",   // Tennis/badminton
+      "171": "Deskorolka/rolki",   // Skating/rollerblading
+      "172": "Rozciąganie/pilates",   // Stretching/pilates
+      "173": "Jeździectwo",   // Horse riding
       // 🎨 Hobbies
       "110": "Rysowanie",   // Drawing
       "111": "Gotowanie",   // Cooking
@@ -5209,6 +6046,13 @@ window.APP_LANGS = {
       "120": "Kolekcjonowanie",   // Collecting
       "121": "Piercing/tatuaże",   // Piercing/tattoos
       "122": "DIY/majsterkowanie",   // DIY/making things
+      "174": "Nauka języków",   // Learning languages
+      "175": "Moda/styl",   // Fashion/style
+      "176": "Makijaż/pielęgnacja",   // Makeup/skincare
+      "177": "Puzzle/krzyżówki",   // Puzzles/crosswords
+      "178": "LEGO/modelarstwo",   // LEGO/models
+      "179": "Samochody/motocykle",   // Cars/motorbikes
+      "180": "Inne zwierzaki",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerykańskie kreskówki",   // American cartoons
@@ -5222,6 +6066,10 @@ window.APP_LANGS = {
       "132": "Nauki alternatywne",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Rekonstrukcja historyczna",   // Historical reenactment
+      "181": "VTuberzy",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Świadome sny",   // Lucid dreaming
+      "184": "Gry fabularne na żywo (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Nocny marek",   // Night owl
       "136": "Ranny ptaszek",   // Early bird
@@ -5234,7 +6082,10 @@ window.APP_LANGS = {
       "143": "Nie piję",   // Don't drink
       "144": "Zdrowy styl życia",   // Healthy lifestyle
       "145": "Terapia/uważność",   // Therapy/mindfulness
-      "146": "Wolontariat"   // Volunteering
+      "146": "Wolontariat",   // Volunteering
+      "185": "Wegetarianizm/weganizm",   // Vegetarian/vegan
+      "186": "Eko-nawyki",   // Eco-friendly habits
+      "187": "Cyfrowy nomada"   // Digital nomad
     },
     "tags": {
       "mainstream": "mainstream",   // mainstream
@@ -5250,7 +6101,11 @@ window.APP_LANGS = {
       "mystic": "mistyczne",   // mystic
       "online": "online",   // online
       "nature": "natura",   // nature
-      "nostalgia": "nostalgia"   // nostalgia
+      "nostalgia": "nostalgia",   // nostalgia
+      "food": "jedzenie",   // foodie
+      "animals": "zwierzęta",   // animals
+      "travel": "podróże",   // travel
+      "style": "styl"   // style
     },
     "blocks": {
       "support.title": "Nakarm twórcę",
@@ -5367,6 +6222,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Soundtracks",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Skjutspel",   // Shooters
       "15": "Action",   // Action
@@ -5382,6 +6239,9 @@ window.APP_LANGS = {
       "25": "Indiespel",   // Indie games
       "26": "Skräckspel",   // Horror games
       "27": "Visuella romaner",   // Visual novels
+      "149": "Mysiga spel",   // Cozy games
+      "150": "Retrospel",   // Retro games
+      "151": "Roguelikes",   // Roguelikes
       // 🎬 Movies
       "28": "Komedi",   // Comedy
       "29": "Actionfilmer",   // Action movies
@@ -5395,6 +6255,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Dokumentärer",   // Documentary
       "39": "Arthouse",   // Arthouse
+      "152": "Krigsfilmer",   // War films
+      "153": "Kriminalfilmer",   // Crime films
+      "154": "Superhjältefilmer",   // Superhero films
       // 📺 TV series
       "40": "Serier på kvällen",   // Series in the evening
       "41": "Sitcoms",   // Sitcoms
@@ -5405,6 +6268,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Dokusåpor",   // Reality shows
       "48": "Ser om mina favoriter",   // Rewatching favourites
+      "155": "Sci-fi-serier",   // Sci-fi series
+      "156": "Animation för vuxna",   // Adult animation
+      "157": "Historiska dramer",   // Historical dramas
+      "158": "Sjukhusdramer",   // Medical dramas
       // 📚 Books
       "49": "Kärleksromaner",   // Romance novels
       "50": "Science fiction",   // Science fiction
@@ -5419,6 +6286,7 @@ window.APP_LANGS = {
       "59": "Populärvetenskap",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Biografier",   // Biographies
+      "159": "Klassisk litteratur",   // Classic literature
       // 🔬 Science
       "62": "Psykologi",   // Psychology
       "63": "Historia",   // History
@@ -5434,6 +6302,10 @@ window.APP_LANGS = {
       "73": "Filosofi",   // Philosophy
       "74": "Lingvistik",   // Linguistics
       "75": "Arkeologi",   // Archaeology
+      "160": "Rymden/astronomi",   // Space/astronomy
+      "161": "Neurovetenskap",   // Neuroscience
+      "162": "Ekologi",   // Ecology
+      "163": "Ingenjörskonst",   // Engineering
       // 💬 Online
       "76": "Memes",   // Memes
       "77": "Poddar",   // Podcasts
@@ -5445,6 +6317,9 @@ window.APP_LANGS = {
       "83": "Discord-communities",   // Discord communities
       "84": "Fandoms/fanfiction",   // Fandoms/fanfiction
       "85": "Fastnar på Wikipedia",   // Wikipedia rabbit holes
+      "164": "AI-verktyg",   // AI tools
+      "165": "Kryptovalutor",   // Crypto
+      "166": "Programmering som hobby",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Promenader",   // Walks
       "87": "Kaféer/pubar",   // Cafés/pubs
@@ -5458,6 +6333,9 @@ window.APP_LANGS = {
       "95": "Teater/stand-up",   // Theatre/stand-up
       "96": "Quiz/escape rooms",   // Quizzes/escape rooms
       "97": "Fiske/svampplockning",   // Fishing/foraging
+      "167": "Vandring/camping",   // Hiking/camping
+      "168": "Shopping",   // Shopping
+      "169": "Restauranger/matresor",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Gym",   // Gym
       "99": "Tittar på sport",   // Watching sports
@@ -5471,6 +6349,10 @@ window.APP_LANGS = {
       "107": "Vintersport",   // Winter sports
       "108": "Klättring",   // Climbing
       "109": "Extremsport",   // Extreme sports
+      "170": "Tennis/badminton",   // Tennis/badminton
+      "171": "Skateboard/inlines",   // Skating/rollerblading
+      "172": "Stretching/pilates",   // Stretching/pilates
+      "173": "Ridning",   // Horse riding
       // 🎨 Hobbies
       "110": "Teckning",   // Drawing
       "111": "Matlagning",   // Cooking
@@ -5485,6 +6367,13 @@ window.APP_LANGS = {
       "120": "Samlande",   // Collecting
       "121": "Piercingar/tatueringar",   // Piercing/tattoos
       "122": "DIY/pyssel",   // DIY/making things
+      "174": "Lära sig språk",   // Learning languages
+      "175": "Mode/stil",   // Fashion/style
+      "176": "Smink/hudvård",   // Makeup/skincare
+      "177": "Pussel/korsord",   // Puzzles/crosswords
+      "178": "LEGO/modellbygge",   // LEGO/models
+      "179": "Bilar/motorcyklar",   // Cars/motorbikes
+      "180": "Andra husdjur",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerikanska tecknade serier",   // American cartoons
@@ -5498,6 +6387,10 @@ window.APP_LANGS = {
       "132": "Alternativa vetenskaper",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Historiskt reenactment",   // Historical reenactment
+      "181": "VTubers",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Klardrömmar",   // Lucid dreaming
+      "184": "Lajv (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Nattuggla",   // Night owl
       "136": "Morgonpigg",   // Early bird
@@ -5510,7 +6403,10 @@ window.APP_LANGS = {
       "143": "Dricker inte",   // Don't drink
       "144": "Hälsosam livsstil",   // Healthy lifestyle
       "145": "Terapi/mindfulness",   // Therapy/mindfulness
-      "146": "Volontärarbete"   // Volunteering
+      "146": "Volontärarbete",   // Volunteering
+      "185": "Vegetarian/vegan",   // Vegetarian/vegan
+      "186": "Miljövänliga vanor",   // Eco-friendly habits
+      "187": "Digital nomad"   // Digital nomad
     },
     "tags": {
       "mainstream": "mainstream",   // mainstream
@@ -5526,7 +6422,11 @@ window.APP_LANGS = {
       "mystic": "mystiskt",   // mystic
       "online": "online",   // online
       "nature": "natur",   // nature
-      "nostalgia": "nostalgi"   // nostalgia
+      "nostalgia": "nostalgi",   // nostalgia
+      "food": "mat",   // foodie
+      "animals": "djur",   // animals
+      "travel": "resor",   // travel
+      "style": "stil"   // style
     },
     "blocks": {
       "support.title": "Mata utvecklaren",
@@ -5643,6 +6543,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Filmmusikk",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Skytespill",   // Shooters
       "15": "Action",   // Action
@@ -5658,6 +6560,9 @@ window.APP_LANGS = {
       "25": "Indiespill",   // Indie games
       "26": "Skrekkspill",   // Horror games
       "27": "Visuelle romaner",   // Visual novels
+      "149": "Koselige spill",   // Cozy games
+      "150": "Retrospill",   // Retro games
+      "151": "Roguelikes",   // Roguelikes
       // 🎬 Movies
       "28": "Komedie",   // Comedy
       "29": "Actionfilmer",   // Action movies
@@ -5671,6 +6576,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Dokumentarer",   // Documentary
       "39": "Kunstfilm",   // Arthouse
+      "152": "Krigsfilmer",   // War films
+      "153": "Krimfilmer",   // Crime films
+      "154": "Superheltfilmer",   // Superhero films
       // 📺 TV series
       "40": "Serier om kvelden",   // Series in the evening
       "41": "Sitcomer",   // Sitcoms
@@ -5681,6 +6589,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Realityserier",   // Reality shows
       "48": "Ser favorittene på nytt",   // Rewatching favourites
+      "155": "Sci-fi-serier",   // Sci-fi series
+      "156": "Animasjon for voksne",   // Adult animation
+      "157": "Historiske dramaer",   // Historical dramas
+      "158": "Sykehusdramaer",   // Medical dramas
       // 📚 Books
       "49": "Kjærlighetsromaner",   // Romance novels
       "50": "Science fiction",   // Science fiction
@@ -5695,6 +6607,7 @@ window.APP_LANGS = {
       "59": "Populærvitenskap",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Biografier",   // Biographies
+      "159": "Klassisk litteratur",   // Classic literature
       // 🔬 Science
       "62": "Psykologi",   // Psychology
       "63": "Historie",   // History
@@ -5710,6 +6623,10 @@ window.APP_LANGS = {
       "73": "Filosofi",   // Philosophy
       "74": "Lingvistikk",   // Linguistics
       "75": "Arkeologi",   // Archaeology
+      "160": "Verdensrommet/astronomi",   // Space/astronomy
+      "161": "Nevrovitenskap",   // Neuroscience
+      "162": "Økologi",   // Ecology
+      "163": "Ingeniørfag",   // Engineering
       // 💬 Online
       "76": "Memer",   // Memes
       "77": "Podkaster",   // Podcasts
@@ -5721,6 +6638,9 @@ window.APP_LANGS = {
       "83": "Discord-fellesskap",   // Discord communities
       "84": "Fandomer/fanfiction",   // Fandoms/fanfiction
       "85": "Går meg vill på Wikipedia",   // Wikipedia rabbit holes
+      "164": "KI-verktøy",   // AI tools
+      "165": "Kryptovaluta",   // Crypto
+      "166": "Programmering som hobby",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Turer",   // Walks
       "87": "Kafeer/puber",   // Cafés/pubs
@@ -5734,6 +6654,9 @@ window.APP_LANGS = {
       "95": "Teater/standup",   // Theatre/stand-up
       "96": "Quiz/escape rooms",   // Quizzes/escape rooms
       "97": "Fiske/sopptur",   // Fishing/foraging
+      "167": "Fjelltur/camping",   // Hiking/camping
+      "168": "Shopping",   // Shopping
+      "169": "Restauranter/matreiser",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Treningssenter",   // Gym
       "99": "Ser på sport",   // Watching sports
@@ -5747,6 +6670,10 @@ window.APP_LANGS = {
       "107": "Vintersport",   // Winter sports
       "108": "Klatring",   // Climbing
       "109": "Ekstremsport",   // Extreme sports
+      "170": "Tennis/badminton",   // Tennis/badminton
+      "171": "Skateboard/rulleskøyter",   // Skating/rollerblading
+      "172": "Tøying/pilates",   // Stretching/pilates
+      "173": "Ridning",   // Horse riding
       // 🎨 Hobbies
       "110": "Tegning",   // Drawing
       "111": "Matlaging",   // Cooking
@@ -5761,6 +6688,13 @@ window.APP_LANGS = {
       "120": "Samling",   // Collecting
       "121": "Piercinger/tatoveringer",   // Piercing/tattoos
       "122": "DIY/snekring",   // DIY/making things
+      "174": "Lære språk",   // Learning languages
+      "175": "Mote/stil",   // Fashion/style
+      "176": "Sminke/hudpleie",   // Makeup/skincare
+      "177": "Puslespill/kryssord",   // Puzzles/crosswords
+      "178": "LEGO/modellbygging",   // LEGO/models
+      "179": "Biler/motorsykler",   // Cars/motorbikes
+      "180": "Andre kjæledyr",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerikanske tegnefilmer",   // American cartoons
@@ -5774,6 +6708,10 @@ window.APP_LANGS = {
       "132": "Alternativ vitenskap",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Historisk rekonstruksjon",   // Historical reenactment
+      "181": "VTubere",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Klardrømmer",   // Lucid dreaming
+      "184": "Levende rollespill (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Nattugle",   // Night owl
       "136": "A-menneske",   // Early bird
@@ -5786,7 +6724,10 @@ window.APP_LANGS = {
       "143": "Drikker ikke",   // Don't drink
       "144": "Sunn livsstil",   // Healthy lifestyle
       "145": "Terapi/mindfulness",   // Therapy/mindfulness
-      "146": "Frivillig arbeid"   // Volunteering
+      "146": "Frivillig arbeid",   // Volunteering
+      "185": "Vegetar/veganer",   // Vegetarian/vegan
+      "186": "Miljøvennlige vaner",   // Eco-friendly habits
+      "187": "Digital nomade"   // Digital nomad
     },
     "tags": {
       "mainstream": "mainstream",   // mainstream
@@ -5802,7 +6743,11 @@ window.APP_LANGS = {
       "mystic": "mystisk",   // mystic
       "online": "online",   // online
       "nature": "natur",   // nature
-      "nostalgia": "nostalgi"   // nostalgia
+      "nostalgia": "nostalgi",   // nostalgia
+      "food": "mat",   // foodie
+      "animals": "dyr",   // animals
+      "travel": "reise",   // travel
+      "style": "stil"   // style
     },
     "blocks": {
       "support.title": "Mat utvikleren",
@@ -5919,6 +6864,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Soundtracks",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Skydespil",   // Shooters
       "15": "Action",   // Action
@@ -5934,6 +6881,9 @@ window.APP_LANGS = {
       "25": "Indiespil",   // Indie games
       "26": "Gyserspil",   // Horror games
       "27": "Visuelle romaner",   // Visual novels
+      "149": "Hyggelige spil",   // Cozy games
+      "150": "Retrospil",   // Retro games
+      "151": "Roguelikes",   // Roguelikes
       // 🎬 Movies
       "28": "Komedie",   // Comedy
       "29": "Actionfilm",   // Action movies
@@ -5947,6 +6897,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Dokumentarer",   // Documentary
       "39": "Kunstfilm",   // Arthouse
+      "152": "Krigsfilm",   // War films
+      "153": "Krimier",   // Crime films
+      "154": "Superheltefilm",   // Superhero films
       // 📺 TV series
       "40": "Serier om aftenen",   // Series in the evening
       "41": "Sitcoms",   // Sitcoms
@@ -5957,6 +6910,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Realityshows",   // Reality shows
       "48": "Ser mine favoritter igen",   // Rewatching favourites
+      "155": "Sci-fi-serier",   // Sci-fi series
+      "156": "Animation for voksne",   // Adult animation
+      "157": "Historiske dramaer",   // Historical dramas
+      "158": "Hospitalsserier",   // Medical dramas
       // 📚 Books
       "49": "Kærlighedsromaner",   // Romance novels
       "50": "Science fiction",   // Science fiction
@@ -5971,6 +6928,7 @@ window.APP_LANGS = {
       "59": "Populærvidenskab",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Biografier",   // Biographies
+      "159": "Klassisk litteratur",   // Classic literature
       // 🔬 Science
       "62": "Psykologi",   // Psychology
       "63": "Historie",   // History
@@ -5986,6 +6944,10 @@ window.APP_LANGS = {
       "73": "Filosofi",   // Philosophy
       "74": "Lingvistik",   // Linguistics
       "75": "Arkæologi",   // Archaeology
+      "160": "Rummet/astronomi",   // Space/astronomy
+      "161": "Neurovidenskab",   // Neuroscience
+      "162": "Økologi",   // Ecology
+      "163": "Ingeniørkunst",   // Engineering
       // 💬 Online
       "76": "Memes",   // Memes
       "77": "Podcasts",   // Podcasts
@@ -5997,6 +6959,9 @@ window.APP_LANGS = {
       "83": "Discord-fællesskaber",   // Discord communities
       "84": "Fandoms/fanfiction",   // Fandoms/fanfiction
       "85": "Fortaber mig på Wikipedia",   // Wikipedia rabbit holes
+      "164": "AI-værktøjer",   // AI tools
+      "165": "Kryptovaluta",   // Crypto
+      "166": "Programmering som hobby",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Gåture",   // Walks
       "87": "Caféer/pubber",   // Cafés/pubs
@@ -6010,6 +6975,9 @@ window.APP_LANGS = {
       "95": "Teater/stand-up",   // Theatre/stand-up
       "96": "Quiz/escape rooms",   // Quizzes/escape rooms
       "97": "Fiskeri/svampejagt",   // Fishing/foraging
+      "167": "Vandreture/camping",   // Hiking/camping
+      "168": "Shopping",   // Shopping
+      "169": "Restauranter/madrejser",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Fitnesscenter",   // Gym
       "99": "Ser sport",   // Watching sports
@@ -6023,6 +6991,10 @@ window.APP_LANGS = {
       "107": "Vintersport",   // Winter sports
       "108": "Klatring",   // Climbing
       "109": "Ekstremsport",   // Extreme sports
+      "170": "Tennis/badminton",   // Tennis/badminton
+      "171": "Skateboard/rulleskøjter",   // Skating/rollerblading
+      "172": "Udstrækning/pilates",   // Stretching/pilates
+      "173": "Ridning",   // Horse riding
       // 🎨 Hobbies
       "110": "Tegning",   // Drawing
       "111": "Madlavning",   // Cooking
@@ -6037,6 +7009,13 @@ window.APP_LANGS = {
       "120": "Samling",   // Collecting
       "121": "Piercinger/tatoveringer",   // Piercing/tattoos
       "122": "DIY/gør det selv",   // DIY/making things
+      "174": "Lære sprog",   // Learning languages
+      "175": "Mode/stil",   // Fashion/style
+      "176": "Makeup/hudpleje",   // Makeup/skincare
+      "177": "Puslespil/krydsord",   // Puzzles/crosswords
+      "178": "LEGO/modelbygning",   // LEGO/models
+      "179": "Biler/motorcykler",   // Cars/motorbikes
+      "180": "Andre kæledyr",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerikanske tegnefilm",   // American cartoons
@@ -6050,6 +7029,10 @@ window.APP_LANGS = {
       "132": "Alternativ videnskab",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Historisk reenactment",   // Historical reenactment
+      "181": "VTubere",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Klare drømme",   // Lucid dreaming
+      "184": "Levende rollespil (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Natteravn",   // Night owl
       "136": "Morgenfrisk",   // Early bird
@@ -6062,7 +7045,10 @@ window.APP_LANGS = {
       "143": "Drikker ikke",   // Don't drink
       "144": "Sund livsstil",   // Healthy lifestyle
       "145": "Terapi/mindfulness",   // Therapy/mindfulness
-      "146": "Frivilligt arbejde"   // Volunteering
+      "146": "Frivilligt arbejde",   // Volunteering
+      "185": "Vegetar/veganer",   // Vegetarian/vegan
+      "186": "Miljøvenlige vaner",   // Eco-friendly habits
+      "187": "Digital nomade"   // Digital nomad
     },
     "tags": {
       "mainstream": "mainstream",   // mainstream
@@ -6078,7 +7064,11 @@ window.APP_LANGS = {
       "mystic": "mystisk",   // mystic
       "online": "online",   // online
       "nature": "natur",   // nature
-      "nostalgia": "nostalgi"   // nostalgia
+      "nostalgia": "nostalgi",   // nostalgia
+      "food": "mad",   // foodie
+      "animals": "dyr",   // animals
+      "travel": "rejser",   // travel
+      "style": "stil"   // style
     },
     "blocks": {
       "support.title": "Fodr udvikleren",
@@ -6195,6 +7185,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Colonne sonore",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Sparatutto",   // Shooters
       "15": "Azione",   // Action
@@ -6210,6 +7202,9 @@ window.APP_LANGS = {
       "25": "Giochi indie",   // Indie games
       "26": "Giochi horror",   // Horror games
       "27": "Visual novel",   // Visual novels
+      "149": "Giochi cozy",   // Cozy games
+      "150": "Giochi retrò",   // Retro games
+      "151": "Roguelike",   // Roguelikes
       // 🎬 Movies
       "28": "Commedia",   // Comedy
       "29": "Film d'azione",   // Action movies
@@ -6223,6 +7218,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Documentari",   // Documentary
       "39": "Cinema d'autore",   // Arthouse
+      "152": "Film di guerra",   // War films
+      "153": "Film polizieschi",   // Crime films
+      "154": "Film di supereroi",   // Superhero films
       // 📺 TV series
       "40": "Serie la sera",   // Series in the evening
       "41": "Sitcom",   // Sitcoms
@@ -6233,6 +7231,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Reality show",   // Reality shows
       "48": "Riguardo le mie preferite",   // Rewatching favourites
+      "155": "Serie di fantascienza",   // Sci-fi series
+      "156": "Animazione per adulti",   // Adult animation
+      "157": "Drammi storici",   // Historical dramas
+      "158": "Serie mediche",   // Medical dramas
       // 📚 Books
       "49": "Romanzi rosa",   // Romance novels
       "50": "Fantascienza",   // Science fiction
@@ -6247,6 +7249,7 @@ window.APP_LANGS = {
       "59": "Divulgazione scientifica",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Biografie",   // Biographies
+      "159": "Letteratura classica",   // Classic literature
       // 🔬 Science
       "62": "Psicologia",   // Psychology
       "63": "Storia",   // History
@@ -6262,6 +7265,10 @@ window.APP_LANGS = {
       "73": "Filosofia",   // Philosophy
       "74": "Linguistica",   // Linguistics
       "75": "Archeologia",   // Archaeology
+      "160": "Spazio/astronomia",   // Space/astronomy
+      "161": "Neuroscienze",   // Neuroscience
+      "162": "Ecologia",   // Ecology
+      "163": "Ingegneria",   // Engineering
       // 💬 Online
       "76": "Meme",   // Memes
       "77": "Podcast",   // Podcasts
@@ -6273,6 +7280,9 @@ window.APP_LANGS = {
       "83": "Community Discord",   // Discord communities
       "84": "Fandom/fanfiction",   // Fandoms/fanfiction
       "85": "Mi perdo su Wikipedia",   // Wikipedia rabbit holes
+      "164": "Intelligenza artificiale",   // AI tools
+      "165": "Criptovalute",   // Crypto
+      "166": "Programmare per hobby",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Passeggiate",   // Walks
       "87": "Caffè/pub",   // Cafés/pubs
@@ -6286,6 +7296,9 @@ window.APP_LANGS = {
       "95": "Teatro/stand-up",   // Theatre/stand-up
       "96": "Quiz/escape room",   // Quizzes/escape rooms
       "97": "Pesca/raccolta di funghi",   // Fishing/foraging
+      "167": "Escursioni/campeggio",   // Hiking/camping
+      "168": "Shopping",   // Shopping
+      "169": "Ristoranti/tour gastronomici",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Palestra",   // Gym
       "99": "Guardo lo sport",   // Watching sports
@@ -6299,6 +7312,10 @@ window.APP_LANGS = {
       "107": "Sport invernali",   // Winter sports
       "108": "Arrampicata",   // Climbing
       "109": "Sport estremi",   // Extreme sports
+      "170": "Tennis/badminton",   // Tennis/badminton
+      "171": "Skate/pattini",   // Skating/rollerblading
+      "172": "Stretching/pilates",   // Stretching/pilates
+      "173": "Equitazione",   // Horse riding
       // 🎨 Hobbies
       "110": "Disegno",   // Drawing
       "111": "Cucina",   // Cooking
@@ -6313,6 +7330,13 @@ window.APP_LANGS = {
       "120": "Collezionismo",   // Collecting
       "121": "Piercing/tatuaggi",   // Piercing/tattoos
       "122": "Fai da te",   // DIY/making things
+      "174": "Imparare le lingue",   // Learning languages
+      "175": "Moda/stile",   // Fashion/style
+      "176": "Trucco/skincare",   // Makeup/skincare
+      "177": "Puzzle/cruciverba",   // Puzzles/crosswords
+      "178": "LEGO/modellismo",   // LEGO/models
+      "179": "Auto/moto",   // Cars/motorbikes
+      "180": "Altri animali domestici",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Cartoni americani",   // American cartoons
@@ -6326,6 +7350,10 @@ window.APP_LANGS = {
       "132": "Scienze alternative",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Rievocazione storica",   // Historical reenactment
+      "181": "VTuber",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Sogni lucidi",   // Lucid dreaming
+      "184": "Gioco di ruolo dal vivo (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Nottambulo",   // Night owl
       "136": "Mattiniero",   // Early bird
@@ -6338,7 +7366,10 @@ window.APP_LANGS = {
       "143": "Non bevo",   // Don't drink
       "144": "Vita sana",   // Healthy lifestyle
       "145": "Terapia/mindfulness",   // Therapy/mindfulness
-      "146": "Volontariato"   // Volunteering
+      "146": "Volontariato",   // Volunteering
+      "185": "Vegetarianismo/veganismo",   // Vegetarian/vegan
+      "186": "Abitudini green",   // Eco-friendly habits
+      "187": "Nomade digitale"   // Digital nomad
     },
     "tags": {
       "mainstream": "mainstream",   // mainstream
@@ -6354,7 +7385,11 @@ window.APP_LANGS = {
       "mystic": "mistico",   // mystic
       "online": "online",   // online
       "nature": "natura",   // nature
-      "nostalgia": "nostalgia"   // nostalgia
+      "nostalgia": "nostalgia",   // nostalgia
+      "food": "cibo",   // foodie
+      "animals": "animali",   // animals
+      "travel": "viaggi",   // travel
+      "style": "stile"   // style
     },
     "blocks": {
       "support.title": "Sfama lo sviluppatore",
@@ -6471,6 +7506,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Jazz",   // Jazz
       "13": "Filmzenék",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Punk",   // Punk
       // 🎮 Games
       "14": "Lövöldözős játékok",   // Shooters
       "15": "Akciójátékok",   // Action
@@ -6486,6 +7523,9 @@ window.APP_LANGS = {
       "25": "Indie játékok",   // Indie games
       "26": "Horrorjátékok",   // Horror games
       "27": "Vizuális regények",   // Visual novels
+      "149": "Hangulatos játékok",   // Cozy games
+      "150": "Retró játékok",   // Retro games
+      "151": "Roguelike játékok",   // Roguelikes
       // 🎬 Movies
       "28": "Vígjáték",   // Comedy
       "29": "Akciófilmek",   // Action movies
@@ -6499,6 +7539,9 @@ window.APP_LANGS = {
       "37": "Fantasy",   // Fantasy
       "38": "Dokumentumfilmek",   // Documentary
       "39": "Szerzői film",   // Arthouse
+      "152": "Háborús filmek",   // War films
+      "153": "Krimik",   // Crime films
+      "154": "Szuperhősfilmek",   // Superhero films
       // 📺 TV series
       "40": "Esti sorozatok",   // Series in the evening
       "41": "Szitkomok",   // Sitcoms
@@ -6509,6 +7552,10 @@ window.APP_LANGS = {
       "46": "True crime",   // True crime
       "47": "Valóságshow-k",   // Reality shows
       "48": "Újranézem a kedvenceimet",   // Rewatching favourites
+      "155": "Sci-fi sorozatok",   // Sci-fi series
+      "156": "Felnőtt animáció",   // Adult animation
+      "157": "Történelmi drámák",   // Historical dramas
+      "158": "Kórházsorozatok",   // Medical dramas
       // 📚 Books
       "49": "Romantikus regények",   // Romance novels
       "50": "Sci-fi",   // Science fiction
@@ -6523,6 +7570,7 @@ window.APP_LANGS = {
       "59": "Ismeretterjesztő",   // Popular science
       "60": "Manga/manhwa",   // Manga/manhwa
       "61": "Életrajzok",   // Biographies
+      "159": "Klasszikus irodalom",   // Classic literature
       // 🔬 Science
       "62": "Pszichológia",   // Psychology
       "63": "Történelem",   // History
@@ -6538,6 +7586,10 @@ window.APP_LANGS = {
       "73": "Filozófia",   // Philosophy
       "74": "Nyelvészet",   // Linguistics
       "75": "Régészet",   // Archaeology
+      "160": "Űr/csillagászat",   // Space/astronomy
+      "161": "Idegtudomány",   // Neuroscience
+      "162": "Ökológia",   // Ecology
+      "163": "Mérnöki tudomány",   // Engineering
       // 💬 Online
       "76": "Mémek",   // Memes
       "77": "Podcastok",   // Podcasts
@@ -6549,6 +7601,9 @@ window.APP_LANGS = {
       "83": "Discord-közösségek",   // Discord communities
       "84": "Fandomok/fanfiction",   // Fandoms/fanfiction
       "85": "Elveszek a Wikipédián",   // Wikipedia rabbit holes
+      "164": "MI-eszközök",   // AI tools
+      "165": "Kriptovaluták",   // Crypto
+      "166": "Programozás hobbiként",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Séták",   // Walks
       "87": "Kávézók/kocsmák",   // Cafés/pubs
@@ -6562,6 +7617,9 @@ window.APP_LANGS = {
       "95": "Színház/stand-up",   // Theatre/stand-up
       "96": "Kvízek/szabadulószobák",   // Quizzes/escape rooms
       "97": "Horgászat/gombászás",   // Fishing/foraging
+      "167": "Túrázás/kempingezés",   // Hiking/camping
+      "168": "Vásárlás",   // Shopping
+      "169": "Éttermek/gasztrotúrák",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Edzőterem",   // Gym
       "99": "Sportot nézek",   // Watching sports
@@ -6575,6 +7633,10 @@ window.APP_LANGS = {
       "107": "Téli sportok",   // Winter sports
       "108": "Mászás",   // Climbing
       "109": "Extrém sportok",   // Extreme sports
+      "170": "Tenisz/tollaslabda",   // Tennis/badminton
+      "171": "Gördeszka/görkorcsolya",   // Skating/rollerblading
+      "172": "Nyújtás/pilates",   // Stretching/pilates
+      "173": "Lovaglás",   // Horse riding
       // 🎨 Hobbies
       "110": "Rajzolás",   // Drawing
       "111": "Főzés",   // Cooking
@@ -6589,6 +7651,13 @@ window.APP_LANGS = {
       "120": "Gyűjtés",   // Collecting
       "121": "Piercing/tetoválás",   // Piercing/tattoos
       "122": "Barkácsolás",   // DIY/making things
+      "174": "Nyelvtanulás",   // Learning languages
+      "175": "Divat/stílus",   // Fashion/style
+      "176": "Smink/bőrápolás",   // Makeup/skincare
+      "177": "Kirakós/keresztrejtvény",   // Puzzles/crosswords
+      "178": "LEGO/makettek",   // LEGO/models
+      "179": "Autók/motorok",   // Cars/motorbikes
+      "180": "Egyéb háziállatok",   // Other pets
       // 🧩 Alternative
       "123": "Anime",   // Anime
       "124": "Amerikai rajzfilmek",   // American cartoons
@@ -6602,6 +7671,10 @@ window.APP_LANGS = {
       "132": "Alternatív tudományok",   // Alternative science
       "133": "Urbex",   // Urbex
       "134": "Történelmi hagyományőrzés",   // Historical reenactment
+      "181": "VTuberek",   // VTubers
+      "182": "Furry",   // Furry
+      "183": "Tudatos álmodás",   // Lucid dreaming
+      "184": "Élő szerepjáték (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Éjszakai bagoly",   // Night owl
       "136": "Korán kelő",   // Early bird
@@ -6614,7 +7687,10 @@ window.APP_LANGS = {
       "143": "Nem iszom",   // Don't drink
       "144": "Egészséges életmód",   // Healthy lifestyle
       "145": "Terápia/tudatosság",   // Therapy/mindfulness
-      "146": "Önkéntesség"   // Volunteering
+      "146": "Önkéntesség",   // Volunteering
+      "185": "Vegetarianizmus/veganizmus",   // Vegetarian/vegan
+      "186": "Öko-szokások",   // Eco-friendly habits
+      "187": "Digitális nomád"   // Digital nomad
     },
     "tags": {
       "mainstream": "mainstream",   // mainstream
@@ -6630,7 +7706,11 @@ window.APP_LANGS = {
       "mystic": "misztikus",   // mystic
       "online": "online",   // online
       "nature": "természet",   // nature
-      "nostalgia": "nosztalgia"   // nostalgia
+      "nostalgia": "nosztalgia",   // nostalgia
+      "food": "gasztro",   // foodie
+      "animals": "állatok",   // animals
+      "travel": "utazás",   // travel
+      "style": "stílus"   // style
     },
     "blocks": {
       "support.title": "Etesd meg a fejlesztőt",
@@ -6747,6 +7827,8 @@ window.APP_LANGS = {
       "11": "K-pop/J-pop",   // K-pop/J-pop
       "12": "Джаз",   // Jazz
       "13": "Саундтраци",   // Soundtracks
+      "147": "Lo-fi/chill",   // Lo-fi/chill
+      "148": "Пънк",   // Punk
       // 🎮 Games
       "14": "Шутъри",   // Shooters
       "15": "Екшън",   // Action
@@ -6762,6 +7844,9 @@ window.APP_LANGS = {
       "25": "Инди игри",   // Indie games
       "26": "Хорър игри",   // Horror games
       "27": "Визуални новели",   // Visual novels
+      "149": "Уютни игри",   // Cozy games
+      "150": "Ретро игри",   // Retro games
+      "151": "Роглайк игри",   // Roguelikes
       // 🎬 Movies
       "28": "Комедия",   // Comedy
       "29": "Екшън филми",   // Action movies
@@ -6775,6 +7860,9 @@ window.APP_LANGS = {
       "37": "Фентъзи",   // Fantasy
       "38": "Документални филми",   // Documentary
       "39": "Авторско кино",   // Arthouse
+      "152": "Военни филми",   // War films
+      "153": "Криминални филми",   // Crime films
+      "154": "Филми за супергерои",   // Superhero films
       // 📺 TV series
       "40": "Сериали вечер",   // Series in the evening
       "41": "Ситкоми",   // Sitcoms
@@ -6785,6 +7873,10 @@ window.APP_LANGS = {
       "46": "Тру крайм",   // True crime
       "47": "Риалити шоу",   // Reality shows
       "48": "Гледам любимите отново",   // Rewatching favourites
+      "155": "Научнофантастични сериали",   // Sci-fi series
+      "156": "Анимация за възрастни",   // Adult animation
+      "157": "Исторически драми",   // Historical dramas
+      "158": "Медицински драми",   // Medical dramas
       // 📚 Books
       "49": "Любовни романи",   // Romance novels
       "50": "Научна фантастика",   // Science fiction
@@ -6799,6 +7891,7 @@ window.APP_LANGS = {
       "59": "Научнопопулярни",   // Popular science
       "60": "Манга/манхва",   // Manga/manhwa
       "61": "Биографии",   // Biographies
+      "159": "Класическа литература",   // Classic literature
       // 🔬 Science
       "62": "Психология",   // Psychology
       "63": "История",   // History
@@ -6814,6 +7907,10 @@ window.APP_LANGS = {
       "73": "Философия",   // Philosophy
       "74": "Лингвистика",   // Linguistics
       "75": "Археология",   // Archaeology
+      "160": "Космос/астрономия",   // Space/astronomy
+      "161": "Невронауки",   // Neuroscience
+      "162": "Екология",   // Ecology
+      "163": "Инженерство",   // Engineering
       // 💬 Online
       "76": "Мемета",   // Memes
       "77": "Подкасти",   // Podcasts
@@ -6825,6 +7922,9 @@ window.APP_LANGS = {
       "83": "Discord общности",   // Discord communities
       "84": "Фендъми/фенфикшън",   // Fandoms/fanfiction
       "85": "Потъвам в Уикипедия",   // Wikipedia rabbit holes
+      "164": "Изкуствен интелект",   // AI tools
+      "165": "Криптовалути",   // Crypto
+      "166": "Програмиране като хоби",   // Coding as a hobby
       // 🚶 Out and about
       "86": "Разходки",   // Walks
       "87": "Кафенета/пъбове",   // Cafés/pubs
@@ -6838,6 +7938,9 @@ window.APP_LANGS = {
       "95": "Театър/стендъп",   // Theatre/stand-up
       "96": "Куизове/ескейп стаи",   // Quizzes/escape rooms
       "97": "Риболов/бране на гъби",   // Fishing/foraging
+      "167": "Походи/къмпинг",   // Hiking/camping
+      "168": "Пазаруване",   // Shopping
+      "169": "Ресторанти/гурме турове",   // Restaurants/food tours
       // 🏃 Sports
       "98": "Фитнес",   // Gym
       "99": "Гледам спорт",   // Watching sports
@@ -6851,6 +7954,10 @@ window.APP_LANGS = {
       "107": "Зимни спортове",   // Winter sports
       "108": "Катерене",   // Climbing
       "109": "Екстремни спортове",   // Extreme sports
+      "170": "Тенис/бадминтон",   // Tennis/badminton
+      "171": "Скейт/ролери",   // Skating/rollerblading
+      "172": "Разтягане/пилатес",   // Stretching/pilates
+      "173": "Конна езда",   // Horse riding
       // 🎨 Hobbies
       "110": "Рисуване",   // Drawing
       "111": "Готвене",   // Cooking
@@ -6865,6 +7972,13 @@ window.APP_LANGS = {
       "120": "Колекциониране",   // Collecting
       "121": "Пиърсинг/татуировки",   // Piercing/tattoos
       "122": "Направи си сам",   // DIY/making things
+      "174": "Изучаване на езици",   // Learning languages
+      "175": "Мода/стил",   // Fashion/style
+      "176": "Грим/грижа за кожата",   // Makeup/skincare
+      "177": "Пъзели/кръстословици",   // Puzzles/crosswords
+      "178": "LEGO/модели",   // LEGO/models
+      "179": "Коли/мотоциклети",   // Cars/motorbikes
+      "180": "Други домашни любимци",   // Other pets
       // 🧩 Alternative
       "123": "Аниме",   // Anime
       "124": "Американски анимации",   // American cartoons
@@ -6878,6 +7992,10 @@ window.APP_LANGS = {
       "132": "Алтернативни науки",   // Alternative science
       "133": "Урбекс",   // Urbex
       "134": "Историческа възстановка",   // Historical reenactment
+      "181": "VTuber-и",   // VTubers
+      "182": "Фъри",   // Furry
+      "183": "Осъзнати сънища",   // Lucid dreaming
+      "184": "Ролеви игри на живо (LARP)",   // LARP
       // 🌗 Lifestyle
       "135": "Нощна птица",   // Night owl
       "136": "Ранобудник",   // Early bird
@@ -6890,7 +8008,10 @@ window.APP_LANGS = {
       "143": "Не пия",   // Don't drink
       "144": "Здравословен начин на живот",   // Healthy lifestyle
       "145": "Терапия/осъзнатост",   // Therapy/mindfulness
-      "146": "Доброволчество"   // Volunteering
+      "146": "Доброволчество",   // Volunteering
+      "185": "Вегетарианство/веганство",   // Vegetarian/vegan
+      "186": "Еко навици",   // Eco-friendly habits
+      "187": "Дигитален номад"   // Digital nomad
     },
     "tags": {
       "mainstream": "мейнстрийм",   // mainstream
@@ -6906,7 +8027,11 @@ window.APP_LANGS = {
       "mystic": "мистично",   // mystic
       "online": "онлайн",   // online
       "nature": "природа",   // nature
-      "nostalgia": "носталгия"   // nostalgia
+      "nostalgia": "носталгия",   // nostalgia
+      "food": "храна",   // foodie
+      "animals": "животни",   // animals
+      "travel": "пътешествия",   // travel
+      "style": "стил"   // style
     },
     "blocks": {
       "support.title": "Нахрани разработчика",
