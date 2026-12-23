@@ -96,7 +96,7 @@ window.APP_CONFIG = {
     image: "support.webp",
     qr: true,
     title: "Feed the developer",
-    text: "The app is free and needs no sign-up. If you liked it, you can buy the author a coffee ☕"
+    text: "The app is free and needs no sign-up. If it brought you a smile, the developer will be truly grateful for a couple of cookies 🍪🍪"
   },
 
   /*

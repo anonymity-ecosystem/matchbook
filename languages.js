@@ -285,7 +285,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Покормить разработчика",
-      "support.text": "Приложение бесплатное и без регистрации. Если оно вам понравилось — можно угостить автора кофе ☕",
+      "support.text": "Приложение бесплатное и без регистрации. Если оно подарило тебе улыбку — разработчик будет очень благодарен за пару печенек 🍪🍪",
       "feedback.title": "Обратная связь",
       "feedback.text": "Нашли ошибку, не хватает интереса или есть идея? Напишите — всё читаю."
     }
@@ -560,7 +560,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Погодувати розробника",
-      "support.text": "Застосунок безкоштовний і без реєстрації. Якщо він вам сподобався — можна пригостити автора кавою ☕",
+      "support.text": "Застосунок безкоштовний і без реєстрації. Якщо він подарував тобі усмішку — розробник буде дуже вдячний за пару печивок 🍪🍪",
       "feedback.title": "Зворотний зв'язок",
       "feedback.text": "Знайшли помилку, бракує інтересу чи є ідея? Напишіть — усе читаю."
     }
@@ -835,7 +835,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Пакарміць распрацоўшчыка",
-      "support.text": "Праграма бясплатная і без рэгістрацыі. Калі яна вам спадабалася — можна пачаставаць аўтара кавай ☕",
+      "support.text": "Праграма бясплатная і без рэгістрацыі. Калі яна падаравала табе ўсмешку — распрацоўшчык будзе вельмі ўдзячны за пару пячэнек 🍪🍪",
       "feedback.title": "Зваротная сувязь",
       "feedback.text": "Знайшлі памылку, не хапае інтарэсу ці ёсць ідэя? Напішыце — усё чытаю."
     }
@@ -1110,7 +1110,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Әзірлеушіні тамақтандыру",
-      "support.text": "Қосымша тегін әрі тіркелусіз. Ұнаса — авторды бір кесе кофемен сыйлай аласыз ☕",
+      "support.text": "Қосымша тегін және тіркелусіз. Егер ол сізге күлкі сыйлаған болса, әзірлеуші бірер печенье үшін шын жүректен риза болады 🍪🍪",
       "feedback.title": "Кері байланыс",
       "feedback.text": "Қате таптыңыз ба, қызығушылық жетпей ме, әлде идея бар ма? Жазыңыз — бәрін оқимын."
     }
@@ -1385,7 +1385,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Dasturchini boqish",
-      "support.text": "Ilova bepul va ro‘yxatdan o‘tishsiz. Yoqqan bo‘lsa — muallifni bir chashka qahva bilan siylashingiz mumkin ☕",
+      "support.text": "Ilova bepul va roʻyxatdan oʻtishsiz. Agar u sizga tabassum ulashgan boʻlsa, dasturchi bir-ikki pechenye uchun chin dildan minnatdor boʻladi 🍪🍪",
       "feedback.title": "Fikr-mulohaza",
       "feedback.text": "Xato topdingizmi, qiziqish yetishmayaptimi yoki g‘oya bormi? Yozing — hammasini o‘qiyman."
     }
@@ -1660,7 +1660,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Иштеп чыгуучуну тамактандыруу",
-      "support.text": "Колдонмо акысыз жана каттоосуз. Жакса — авторду бир чыны кофе менен сыйлай аласыз ☕",
+      "support.text": "Тиркеме акысыз жана катталуусуз. Эгер ал сизге жылмаюу тартуулаган болсо, иштеп чыгуучу бир-эки печенье үчүн чын жүрөктөн ыраазы болот 🍪🍪",
       "feedback.title": "Пикир билдирүү",
       "feedback.text": "Ката таптыңызбы, кызыкчылык жетишпейби же идея барбы? Жазыңыз — баарын окуйм."
     }
@@ -1935,7 +1935,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Таҳиягарро хӯрок диҳед",
-      "support.text": "Барнома ройгон ва бе бақайдгирӣ аст. Агар ба шумо писанд омад — метавонед муаллифро бо як пиёла қаҳва сийлед ☕",
+      "support.text": "Барнома ройгон ва бе бақайдгирӣ аст. Агар он ба шумо табассум бахшида бошад, таҳиягар барои ду-се печенье аз таҳти дил миннатдор мешавад 🍪🍪",
       "feedback.title": "Алоқаи бозгашт",
       "feedback.text": "Хато ёфтед, ягон шавқ намерасад ё ғоя доред? Нависед — ҳамаашро мехонам."
     }
@@ -2210,7 +2210,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Döredijini iýmitlendiriň",
-      "support.text": "Programma mugt we hasaba alynmazdan işleýär. Halan bolsaňyz — awtory bir käse kofe bilen hezzetläp bilersiňiz ☕",
+      "support.text": "Programma mugt we hasaba durmazdan işleýär. Eger ol size ýylgyryş peşgeş beren bolsa, dörediji birnäçe köke üçin çyn ýürekden minnetdar bolar 🍪🍪",
       "feedback.title": "Pikir alyşmak",
       "feedback.text": "Ýalňyş tapdyňyzmy, gyzyklanma ýetmeýärmi ýa-da pikiriňiz barmy? Ýazyň — hemmesini okaýaryn."
     }
@@ -2485,7 +2485,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Tərtibatçını yedizdir",
-      "support.text": "Tətbiq pulsuzdur və qeydiyyatsızdır. Xoşunuza gəldisə — müəllifə bir fincan qəhvə ısmarlaya bilərsiniz ☕",
+      "support.text": "Tətbiq pulsuzdur və qeydiyyat tələb etmir. Əgər o sənə təbəssüm bəxş etdisə, tərtibatçı bir-iki peçenyeyə görə çox minnətdar olar 🍪🍪",
       "feedback.title": "Əks əlaqə",
       "feedback.text": "Səhv tapdınız, maraq çatışmır və ya ideyanız var? Yazın — hamısını oxuyuram."
     }
@@ -2760,7 +2760,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Կերակրիր ծրագրավորողին",
-      "support.text": "Հավելվածն անվճար է և առանց գրանցման։ Եթե դուր եկավ՝ կարող եք հեղինակին մի բաժակ սուրճ հյուրասիրել ☕",
+      "support.text": "Հավելվածն անվճար է և առանց գրանցման։ Եթե այն քեզ ժպիտ պարգևեց, ծրագրավորողը շատ շնորհակալ կլինի մի քանի թխվածքաբլիթի համար 🍪🍪",
       "feedback.title": "Հետադարձ կապ",
       "feedback.text": "Սխա՞լ եք գտել, հետաքրքրությո՞ւն է պակասում, թե՞ գաղափար ունեք։ Գրեք՝ ամեն ինչ կարդում եմ։"
     }
@@ -3035,7 +3035,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "გამოკვებე დეველოპერი",
-      "support.text": "აპი უფასოა და რეგისტრაციის გარეშე. თუ მოგეწონათ — შეგიძლიათ ავტორს ყავა დაალევინოთ ☕",
+      "support.text": "აპი უფასოა და რეგისტრაციას არ საჭიროებს. თუ გაგაღიმა, დეველოპერი ძალიან მადლიერი იქნება რამდენიმე ორცხობილასთვის 🍪🍪",
       "feedback.title": "უკუკავშირი",
       "feedback.text": "იპოვეთ შეცდომა, აკლია ინტერესი ან გაქვთ იდეა? მომწერეთ — ყველაფერს ვკითხულობ."
     }
@@ -3310,7 +3310,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Hrănește dezvoltatorul",
-      "support.text": "Aplicația e gratuită și fără înregistrare. Dacă v-a plăcut, îi puteți face autorului cinste cu o cafea ☕",
+      "support.text": "Aplicația e gratuită și fără înregistrare. Dacă ți-a adus un zâmbet, dezvoltatorul va fi tare recunoscător pentru câțiva biscuiți 🍪🍪",
       "feedback.title": "Feedback",
       "feedback.text": "Ai găsit o greșeală, lipsește un interes sau ai o idee? Scrie-mi — citesc tot."
     }
@@ -3585,7 +3585,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Pamaitink kūrėją",
-      "support.text": "Programėlė nemokama ir be registracijos. Jei patiko — galite autoriui nupirkti kavos ☕",
+      "support.text": "Programėlė nemokama ir be registracijos. Jei ji tave pradžiugino, kūrėjas bus labai dėkingas už porą sausainių 🍪🍪",
       "feedback.title": "Atsiliepimai",
       "feedback.text": "Radote klaidą, trūksta pomėgio ar turite idėją? Parašykite — viską perskaitau."
     }
@@ -3860,7 +3860,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Pabaro izstrādātāju",
-      "support.text": "Lietotne ir bezmaksas un bez reģistrācijas. Ja tā patika — varat autoru pacienāt ar kafiju ☕",
+      "support.text": "Lietotne ir bezmaksas un bez reģistrācijas. Ja tā tev sagādāja smaidu, izstrādātājs būs ļoti pateicīgs par pāris cepumiem 🍪🍪",
       "feedback.title": "Atsauksmes",
       "feedback.text": "Atradāt kļūdu, trūkst intereses vai ir ideja? Uzrakstiet — es visu izlasu."
     }
@@ -4135,7 +4135,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Toida arendajat",
-      "support.text": "Rakendus on tasuta ja registreerimiseta. Kui see meeldis, võite autorile kohvi välja teha ☕",
+      "support.text": "Rakendus on tasuta ja ilma registreerimiseta. Kui see tõi sulle naeratuse, on arendaja väga tänulik paari küpsise eest 🍪🍪",
       "feedback.title": "Tagasiside",
       "feedback.text": "Leidsid vea, mõni huvi on puudu või on idee? Kirjuta — loen kõike."
     }
@@ -4410,7 +4410,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Nourrir le développeur",
-      "support.text": "L'appli est gratuite et sans inscription. Si elle vous a plu, vous pouvez offrir un café à l'auteur ☕",
+      "support.text": "L’appli est gratuite et sans inscription. Si elle t’a fait sourire, le développeur sera vraiment reconnaissant pour quelques cookies 🍪🍪",
       "feedback.title": "Vos retours",
       "feedback.text": "Un bug, un intérêt qui manque ou une idée ? Écrivez-moi — je lis tout."
     }
@@ -4685,7 +4685,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Alimenta al desarrollador",
-      "support.text": "La app es gratuita y sin registro. Si te ha gustado, puedes invitar al autor a un café ☕",
+      "support.text": "La app es gratis y sin registro. Si te sacó una sonrisa, el desarrollador te agradecerá de corazón un par de galletas 🍪🍪",
       "feedback.title": "Comentarios",
       "feedback.text": "¿Encontraste un error, falta algún interés o tienes una idea? Escríbeme — lo leo todo."
     }
@@ -4960,7 +4960,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Füttere den Entwickler",
-      "support.text": "Die App ist kostenlos und ohne Anmeldung. Wenn sie dir gefällt, kannst du dem Autor einen Kaffee spendieren ☕",
+      "support.text": "Die App ist kostenlos und ohne Anmeldung. Wenn sie dich zum Lächeln gebracht hat, freut sich der Entwickler riesig über ein paar Kekse 🍪🍪",
       "feedback.title": "Feedback",
       "feedback.text": "Fehler gefunden, fehlt ein Interesse oder hast du eine Idee? Schreib mir — ich lese alles."
     }
@@ -5235,7 +5235,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Nakarm twórcę",
-      "support.text": "Aplikacja jest darmowa i bez rejestracji. Jeśli ci się spodobała, możesz postawić autorowi kawę ☕",
+      "support.text": "Aplikacja jest darmowa i bez rejestracji. Jeśli wywołała twój uśmiech, twórca będzie naprawdę wdzięczny za kilka ciasteczek 🍪🍪",
       "feedback.title": "Opinie",
       "feedback.text": "Błąd, brakujące zainteresowanie albo pomysł? Napisz — czytam wszystko."
     }
@@ -5510,7 +5510,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Mata utvecklaren",
-      "support.text": "Appen är gratis och utan registrering. Om du gillade den kan du bjuda skaparen på en kaffe ☕",
+      "support.text": "Appen är gratis och kräver ingen registrering. Om den fick dig att le blir utvecklaren jätteglad för några kakor 🍪🍪",
       "feedback.title": "Feedback",
       "feedback.text": "Hittat ett fel, saknas ett intresse eller har du en idé? Skriv till mig — jag läser allt."
     }
@@ -5785,7 +5785,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Mat utvikleren",
-      "support.text": "Appen er gratis og uten registrering. Liker du den, kan du spandere en kaffe på utvikleren ☕",
+      "support.text": "Appen er gratis og uten registrering. Hvis den fikk deg til å smile, blir utvikleren veldig takknemlig for et par kjeks 🍪🍪",
       "feedback.title": "Tilbakemelding",
       "feedback.text": "Funnet en feil, mangler en interesse eller har du en idé? Skriv til meg — jeg leser alt."
     }
@@ -6060,7 +6060,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Fodr udvikleren",
-      "support.text": "Appen er gratis og uden registrering. Hvis du kan lide den, kan du give udvikleren en kop kaffe ☕",
+      "support.text": "Appen er gratis og kræver ingen tilmelding. Hvis den fik dig til at smile, bliver udvikleren rigtig glad for et par småkager 🍪🍪",
       "feedback.title": "Feedback",
       "feedback.text": "Fundet en fejl, mangler en interesse, eller har du en idé? Skriv til mig — jeg læser alt."
     }
@@ -6335,7 +6335,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Sfama lo sviluppatore",
-      "support.text": "L'app è gratuita e senza registrazione. Se ti è piaciuta, puoi offrire un caffè all'autore ☕",
+      "support.text": "L’app è gratuita e senza registrazione. Se ti ha strappato un sorriso, lo sviluppatore ti sarà davvero grato per qualche biscotto 🍪🍪",
       "feedback.title": "Il tuo parere",
       "feedback.text": "Hai trovato un errore, manca un interesse o hai un'idea? Scrivimi — leggo tutto."
     }
@@ -6610,7 +6610,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Etesd meg a fejlesztőt",
-      "support.text": "Az alkalmazás ingyenes és regisztráció nélküli. Ha tetszett, meghívhatod a készítőt egy kávéra ☕",
+      "support.text": "Az alkalmazás ingyenes, és nem kell regisztrálni. Ha mosolyt csalt az arcodra, a fejlesztő nagyon hálás lesz néhány sütiért 🍪🍪",
       "feedback.title": "Visszajelzés",
       "feedback.text": "Hibát találtál, hiányzik egy érdeklődés, vagy van egy ötleted? Írj nekem — mindent elolvasok."
     }
@@ -6885,7 +6885,7 @@ window.APP_LANGS = {
     },
     "blocks": {
       "support.title": "Нахрани разработчика",
-      "support.text": "Приложението е безплатно и без регистрация. Ако ти е харесало, можеш да почерпиш автора с кафе ☕",
+      "support.text": "Приложението е безплатно и без регистрация. Ако ти е донесло усмивка, разработчикът ще е много благодарен за няколко бисквитки 🍪🍪",
       "feedback.title": "Обратна връзка",
       "feedback.text": "Намери грешка, липсва интерес или имаш идея? Пиши ми — чета всичко."
     }
