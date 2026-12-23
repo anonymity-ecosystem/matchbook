@@ -332,9 +332,9 @@ window.APP_CONFIG = {
   // Тексты интерфейса (английский). {n}, {a}, {b}, {name}, {d}, {t}, {c} — подстановки, их не переводить и не удалять.
   ui: {
     appName: "Do we match?",
-    seoTagline: "find shared interests with a friend",
+    seoTagline: "find and compare shared interests",
     aboutTitle: "About “Do we match?”",
-    aboutText: "Do we match? is a free mini-app for finding shared interests with a friend, partner or new acquaintance. Pick your hobbies and interests across 12 categories — music, games, movies, TV series, books, science, sports, going out, lifestyle and more — then send the link.\nThe other person takes the same quick test and instantly sees what you have in common. No sign-up, no servers, no data collection: your picks live only in the link and in your browser. Works in 26 languages on phones and computers.",
+    aboutText: "Do we match? is a free quiz for finding common interests with a friend, partner, date or new acquaintance. Pick your hobbies and interests across 12 categories — music, games, movies, TV series, books, science, sports, going out, lifestyle and more — then send the link to compare interests.\nThe other person takes the same quick test and instantly sees what you have in common. It's an easy way to get to know someone's interests, find friends by shared interests or pick topics to talk about. No sign-up, no servers, no data collection: your picks live only in the link and in your browser. Works in 26 languages.",
     start: "Start picking interests",
     startInv: "Find our common interests",
     cont: "Continue · {d} of {t}",

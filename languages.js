@@ -20,9 +20,9 @@ window.APP_LANGS = {
   "ru": {
     "ui": {
       "appName": "Совпадём?",
-      "seoTagline": "найди общие интересы с другом",
+      "seoTagline": "поиск общих интересов и сравнение увлечений",
       "aboutTitle": "О приложении «Совпадём?»",
-      "aboutText": "«Совпадём?» — бесплатное мини-приложение, чтобы найти общие интересы с другом, партнёром или новым знакомым. Отметь свои хобби и увлечения в 12 категориях — музыка, игры, кино, сериалы, книги, наука, спорт, выход в люди, образ жизни и другие — и отправь ссылку.\nВторой человек проходит тот же короткий тест и сразу видит, что у вас общего. Без регистрации, серверов и сбора данных: выбор хранится только в ссылке и в твоём браузере. Работает на 26 языках, на телефоне и компьютере.",
+      "aboutText": "«Совпадём?» — бесплатный тест для поиска общих интересов с другом, партнёром, парой или новым знакомым. Отметь свои хобби и увлечения в 12 категориях — музыка, игры, кино, сериалы, книги, наука, спорт, выход в люди, образ жизни и другие — и отправь ссылку, чтобы сравнить интересы.\nВторой человек проходит тот же короткий тест и сразу видит, что у вас общего. Это простой способ узнать интересы человека, подобрать друзей по интересам или найти темы для разговора. Без регистрации, серверов и сбора данных: выбор хранится только в ссылке и в твоём браузере. Работает на 26 языках.",
       "start": "Начать выбор интересов",
       "startInv": "Узнать общие интересы",
       "cont": "Продолжить · {d} из {t}",
@@ -296,9 +296,9 @@ window.APP_LANGS = {
   "uk": {
     "ui": {
       "appName": "Збігаємося?",
-      "seoTagline": "знайди спільні інтереси з другом",
+      "seoTagline": "пошук спільних інтересів і порівняння захоплень",
       "aboutTitle": "Про застосунок «Збігаємося?»",
-      "aboutText": "«Збігаємося?» — безкоштовний мінізастосунок, щоб знайти спільні інтереси з другом, партнером чи новим знайомим. Познач свої хобі та захоплення у 12 категоріях — музика, ігри, кіно, серіали, книжки, наука, спорт, вихід у люди, спосіб життя та інші — і надішли посилання.\nДруга людина проходить той самий короткий тест і одразу бачить, що у вас спільного. Без реєстрації, серверів і збору даних: вибір зберігається лише в посиланні та у твоєму браузері. Працює 26 мовами, на телефоні й комп’ютері.",
+      "aboutText": "«Збігаємося?» — безкоштовний тест для пошуку спільних інтересів із другом, партнером, парою чи новим знайомим. Познач свої хобі та захоплення у 12 категоріях — музика, ігри, кіно, серіали, книжки, наука, спорт, вихід у люди, спосіб життя та інші — і надішли посилання, щоб порівняти інтереси.\nДруга людина проходить той самий короткий тест і одразу бачить, що у вас спільного. Це простий спосіб дізнатися інтереси людини, підібрати друзів за інтересами чи знайти теми для розмови. Без реєстрації, серверів і збору даних: вибір зберігається лише в посиланні та у твоєму браузері. Працює 26 мовами.",
       "start": "Почати вибір інтересів",
       "startInv": "Дізнатися спільні інтереси",
       "cont": "Продовжити · {d} з {t}",
@@ -572,9 +572,9 @@ window.APP_LANGS = {
   "be": {
     "ui": {
       "appName": "Супадзём?",
-      "seoTagline": "знайдзі агульныя інтарэсы з сябрам",
+      "seoTagline": "пошук агульных інтарэсаў і параўнанне захапленняў",
       "aboutTitle": "Пра праграму «Супадзём?»",
-      "aboutText": "«Супадзём?» — бясплатная міні-праграма, каб знайсці агульныя інтарэсы з сябрам, партнёрам ці новым знаёмым. Адзнач свае хобі і захапленні ў 12 катэгорыях — музыка, гульні, фільмы, серыялы, кнігі, навука, спорт, па-за домам, лад жыцця і іншыя — і адпраў спасылку.\nДругі чалавек праходзіць той жа кароткі тэст і адразу бачыць, што ў вас агульнага. Без рэгістрацыі, сервераў і збору даных: выбар захоўваецца толькі ў спасылцы і ў тваім браўзеры. Працуе на 26 мовах, на тэлефоне і камп’ютары.",
+      "aboutText": "«Супадзём?» — бясплатны тэст для пошуку агульных інтарэсаў з сябрам, партнёрам, парай ці новым знаёмым. Адзнач свае хобі і захапленні ў 12 катэгорыях — музыка, гульні, фільмы, серыялы, кнігі, навука, спорт, па-за домам, лад жыцця і іншыя — і адпраў спасылку, каб параўнаць інтарэсы.\nДругі чалавек праходзіць той жа кароткі тэст і адразу бачыць, што ў вас агульнага. Гэта просты спосаб даведацца інтарэсы чалавека, падабраць сяброў па інтарэсах ці знайсці тэмы для размовы. Без рэгістрацыі, сервераў і збору даных: выбар захоўваецца толькі ў спасылцы і ў тваім браўзеры. Працуе на 26 мовах.",
       "start": "Пачаць выбар інтарэсаў",
       "startInv": "Даведацца агульныя інтарэсы",
       "cont": "Працягнуць · {d} з {t}",
@@ -848,9 +848,9 @@ window.APP_LANGS = {
   "kk": {
     "ui": {
       "appName": "Сәйкес келеміз бе?",
-      "seoTagline": "досыңызбен ортақ қызығушылықтарды табыңыз",
+      "seoTagline": "ортақ қызығушылықтарды іздеу және салыстыру",
       "aboutTitle": "«Сәйкес келеміз бе?» қосымшасы туралы",
-      "aboutText": "«Сәйкес келеміз бе?» — досыңызбен, серігіңізбен немесе жаңа танысыңызбен ортақ қызығушылықтарды табуға арналған тегін шағын қосымша. 12 санаттағы хоббиіңіз бен қызығушылықтарыңызды белгілеңіз — музыка, ойындар, фильмдер, телехикаялар, кітаптар, ғылым, спорт, үйден тыс, өмір салты және т.б. — сосын сілтемені жіберіңіз.\nЕкінші адам дәл сондай қысқа тесттен өтеді де, ортақ тұстарыңызды бірден көреді. Тіркелусіз, серверсіз, деректер жинамайды: таңдауыңыз тек сілтемеде және браузеріңізде сақталады. 26 тілде, телефонда да, компьютерде де жұмыс істейді.",
+      "aboutText": "«Сәйкес келеміз бе?» — досыңызбен, серігіңізбен, жұбыңызбен немесе жаңа танысыңызбен ортақ қызығушылықтарды іздеуге арналған тегін тест. 12 санаттағы хоббиіңіз бен қызығушылықтарыңызды белгілеңіз — музыка, ойындар, фильмдер, телехикаялар, кітаптар, ғылым, спорт, үйден тыс, өмір салты және т.б. — сосын қызығушылықтарды салыстыру үшін сілтемені жіберіңіз.\nЕкінші адам дәл сондай қысқа тесттен өтеді де, ортақ тұстарыңызды бірден көреді. Бұл адамның қызығушылықтарын білудің, қызығушылық бойынша достар табудың немесе әңгіме тақырыбын табудың оңай жолы. Тіркелусіз, серверсіз, деректер жинамайды: таңдауыңыз тек сілтемеде және браузеріңізде сақталады. 26 тілде жұмыс істейді.",
       "start": "Қызығушылықтарды таңдауды бастау",
       "startInv": "Ортақ қызығушылықтарды білу",
       "cont": "Жалғастыру · {d}/{t}",
@@ -1124,9 +1124,9 @@ window.APP_LANGS = {
   "uz": {
     "ui": {
       "appName": "Mos kelamizmi?",
-      "seoTagline": "doʻstingiz bilan umumiy qiziqishlarni toping",
+      "seoTagline": "umumiy qiziqishlarni topish va solishtirish",
       "aboutTitle": "«Mos kelamizmi?» ilovasi haqida",
-      "aboutText": "«Mos kelamizmi?» — doʻstingiz, sherigingiz yoki yangi tanishingiz bilan umumiy qiziqishlarni topish uchun bepul mini-ilova. 12 ta toifadagi xobbi va qiziqishlaringizni belgilang — musiqa, oʻyinlar, filmlar, seriallar, kitoblar, fan, sport, uydan tashqarida, turmush tarzi va boshqalar — soʻng havolani yuboring.\nIkkinchi odam xuddi shu qisqa testdan oʻtadi va sizda nimalar umumiy ekanini darhol koʻradi. Roʻyxatdan oʻtishsiz, serverlarsiz va maʼlumot yigʻmasdan: tanlovingiz faqat havolada va brauzeringizda saqlanadi. 26 tilda, telefon va kompyuterda ishlaydi.",
+      "aboutText": "«Mos kelamizmi?» — doʻstingiz, sherigingiz, juftingiz yoki yangi tanishingiz bilan umumiy qiziqishlarni topish uchun bepul test. 12 ta toifadagi xobbi va qiziqishlaringizni belgilang — musiqa, oʻyinlar, filmlar, seriallar, kitoblar, fan, sport, uydan tashqarida, turmush tarzi va boshqalar — soʻng qiziqishlarni solishtirish uchun havolani yuboring.\nIkkinchi odam xuddi shu qisqa testdan oʻtadi va sizda nimalar umumiy ekanini darhol koʻradi. Bu insonning qiziqishlarini bilish, qiziqishlar boʻyicha doʻst topish yoki suhbat mavzusini topishning oson yoʻli. Roʻyxatdan oʻtishsiz, serverlarsiz va maʼlumot yigʻmasdan: tanlovingiz faqat havolada va brauzeringizda saqlanadi. 26 tilda ishlaydi.",
       "start": "Qiziqishlarni tanlashni boshlash",
       "startInv": "Umumiy qiziqishlarni bilish",
       "cont": "Davom etish · {d}/{t}",
@@ -1400,9 +1400,9 @@ window.APP_LANGS = {
   "ky": {
     "ui": {
       "appName": "Дал келебизби?",
-      "seoTagline": "досуңуз менен ортоқ кызыкчылыктарды табыңыз",
+      "seoTagline": "ортоқ кызыкчылыктарды издөө жана салыштыруу",
       "aboutTitle": "«Дал келебизби?» тиркемеси жөнүндө",
-      "aboutText": "«Дал келебизби?» — досуңуз, өнөктөшүңүз же жаңы таанышыңыз менен ортоқ кызыкчылыктарды табуу үчүн акысыз мини-тиркеме. 12 категориядагы хобби жана кызыкчылыктарыңызды белгилеңиз — музыка, оюндар, тасмалар, сериалдар, китептер, илим, спорт, үйдөн тышкары, жашоо образы жана башкалар — анан шилтемени жөнөтүңүз.\nЭкинчи адам ошол эле кыска тесттен өтүп, силердин ортоңордогу жалпы нерселерди дароо көрөт. Катталуусуз, серверсиз жана маалымат чогултпайт: тандооңуз шилтемеде жана браузериңизде гана сакталат. 26 тилде, телефондо жана компьютерде иштейт.",
+      "aboutText": "«Дал келебизби?» — досуңуз, өнөктөшүңүз, жубуңуз же жаңы таанышыңыз менен ортоқ кызыкчылыктарды издөө үчүн акысыз тест. 12 категориядагы хобби жана кызыкчылыктарыңызды белгилеңиз — музыка, оюндар, тасмалар, сериалдар, китептер, илим, спорт, үйдөн тышкары, жашоо образы жана башкалар — анан кызыкчылыктарды салыштыруу үчүн шилтемени жөнөтүңүз.\nЭкинчи адам ошол эле кыска тесттен өтүп, ортоқ нерселериңерди дароо көрөт. Бул адамдын кызыкчылыктарын билүүнүн, кызыкчылыгы боюнча дос табуунун же сүйлөшүү темасын табуунун жөнөкөй жолу. Катталуусуз, серверсиз жана маалымат чогултпайт: тандооңуз шилтемеде жана браузериңизде гана сакталат. 26 тилде иштейт.",
       "start": "Кызыкчылыктарды тандоону баштоо",
       "startInv": "Жалпы кызыкчылыктарды билүү",
       "cont": "Улантуу · {d}/{t}",
@@ -1676,9 +1676,9 @@ window.APP_LANGS = {
   "tg": {
     "ui": {
       "appName": "Мувофиқ меоем?",
-      "seoTagline": "бо дӯстатон шавқҳои умумиро ёбед",
+      "seoTagline": "ҷустуҷӯ ва муқоисаи шавқҳои умумӣ",
       "aboutTitle": "Дар бораи барномаи «Мувофиқ меоем?»",
-      "aboutText": "«Мувофиқ меоем?» — барномаи хурди ройгон барои ёфтани шавқу ҳавасҳои умумӣ бо дӯст, шарик ё шиноси нав. Хоббиву шавқҳои худро дар 12 категория қайд кунед — мусиқӣ, бозиҳо, филмҳо, сериалҳо, китобҳо, илм, варзиш, берун аз хона, тарзи зиндагӣ ва ғайра — ва пайвандро фиристед.\nШахси дуюм ҳамон санҷиши кӯтоҳро мегузарад ва фавран мебинад, ки шумо чӣ умумӣ доред. Бе бақайдгирӣ, бе сервер ва бе ҷамъоварии маълумот: интихоби шумо танҳо дар пайванд ва браузери шумо нигоҳ дошта мешавад. Бо 26 забон, дар телефон ва компютер кор мекунад.",
+      "aboutText": "«Мувофиқ меоем?» — санҷиши ройгон барои ёфтани шавқҳои умумӣ бо дӯст, шарик, ҷуфт ё шиноси нав. Хоббиву шавқҳои худро дар 12 категория қайд кунед — мусиқӣ, бозиҳо, филмҳо, сериалҳо, китобҳо, илм, варзиш, берун аз хона, тарзи зиндагӣ ва ғайра — ва барои муқоисаи шавқҳо пайвандро фиристед.\nШахси дуюм ҳамон санҷиши кӯтоҳро мегузарад ва фавран мебинад, ки шумо чӣ умумӣ доред. Ин роҳи осони шинохтани шавқҳои одам, интихоби дӯстон аз рӯи шавқ ё ёфтани мавзӯи сӯҳбат аст. Бе бақайдгирӣ, бе сервер ва бе ҷамъоварии маълумот: интихоби шумо танҳо дар пайванд ва браузери шумо нигоҳ дошта мешавад. Бо 26 забон кор мекунад.",
       "start": "Интихоби шавқҳоро оғоз кунед",
       "startInv": "Шавқҳои умумиро фаҳмед",
       "cont": "Идома · {d} аз {t}",
@@ -1952,9 +1952,9 @@ window.APP_LANGS = {
   "tk": {
     "ui": {
       "appName": "Gabat gelýärismi?",
-      "seoTagline": "dostuňyz bilen umumy gyzyklanmalary tapyň",
+      "seoTagline": "umumy gyzyklanmalary gözlemek we deňeşdirmek",
       "aboutTitle": "«Gabat gelýärismi?» programmasy barada",
-      "aboutText": "«Gabat gelýärismi?» — dostuňyz, ýoldaşyňyz ýa-da täze tanşyňyz bilen umumy gyzyklanmalary tapmak üçin mugt kiçi programma. 12 toparda hobbileriňizi we gyzyklanmalaryňyzy belläň — aýdym-saz, oýunlar, filmler, seriallar, kitaplar, ylym, sport, öýden daşarda, durmuş ýörelgesi we beýlekiler — soňra salgylanmany iberiň.\nIkinji adam şol gysga testi geçýär we umumy zatlaryňyzy derrew görýär. Hasaba durmazdan, serwersiz we maglumat ýygnamazdan: saýlawyňyz diňe salgylanmada we brauzeriňizde saklanýar. 26 dilde, telefonda we kompýuterde işleýär.",
+      "aboutText": "«Gabat gelýärismi?» — dostuňyz, ýoldaşyňyz, jübütiňiz ýa-da täze tanşyňyz bilen umumy gyzyklanmalary tapmak üçin mugt test. 12 toparda hobbileriňizi we gyzyklanmalaryňyzy belläň — aýdym-saz, oýunlar, filmler, seriallar, kitaplar, ylym, sport, öýden daşarda, durmuş ýörelgesi we beýlekiler — soňra gyzyklanmalary deňeşdirmek üçin salgylanmany iberiň.\nIkinji adam şol gysga testi geçýär we umumy zatlaryňyzy derrew görýär. Bu adamyň gyzyklanmalaryny bilmegiň, gyzyklanmalar boýunça dost tapmagyň ýa-da gürrüň temasyny tapmagyň aňsat ýoly. Hasaba durmazdan, serwersiz we maglumat ýygnamazdan: saýlawyňyz diňe salgylanmada we brauzeriňizde saklanýar. 26 dilde işleýär.",
       "start": "Gyzyklanmalary saýlap başla",
       "startInv": "Umumy gyzyklanmalary bil",
       "cont": "Dowam et · {d}/{t}",
@@ -2228,9 +2228,9 @@ window.APP_LANGS = {
   "az": {
     "ui": {
       "appName": "Uyğun gəlirikmi?",
-      "seoTagline": "dostunla ortaq maraqları tap",
+      "seoTagline": "ortaq maraqların axtarışı və müqayisəsi",
       "aboutTitle": "«Uyğun gəlirikmi?» haqqında",
-      "aboutText": "«Uyğun gəlirikmi?» — dost, partnyor və ya yeni tanışla ortaq maraqları tapmaq üçün pulsuz mini-tətbiqdir. 12 kateqoriyada hobbi və maraqlarını qeyd et — musiqi, oyunlar, filmlər, seriallar, kitablar, elm, idman, evdən kənarda, həyat tərzi və s. — sonra linki göndər.\nQarşı tərəf eyni qısa testi keçir və aranızda nə ortaq olduğunu dərhal görür. Qeydiyyatsız, serversiz və məlumat toplamadan: seçimin yalnız linkdə və brauzerində saxlanır. 26 dildə, telefonda və kompüterdə işləyir.",
+      "aboutText": "«Uyğun gəlirikmi?» — dost, partnyor, sevgili və ya yeni tanışla ortaq maraqları tapmaq üçün pulsuz testdir. 12 kateqoriyada hobbi və maraqlarını qeyd et — musiqi, oyunlar, filmlər, seriallar, kitablar, elm, idman, evdən kənarda, həyat tərzi və s. — sonra maraqları müqayisə etmək üçün linki göndər.\nQarşı tərəf eyni qısa testi keçir və aranızda nə ortaq olduğunu dərhal görür. Bu, insanın maraqlarını öyrənmək, maraqlara görə dost tapmaq və ya söhbət mövzusu tapmaq üçün asan yoldur. Qeydiyyatsız, serversiz və məlumat toplamadan: seçimin yalnız linkdə və brauzerində saxlanır. 26 dildə işləyir.",
       "start": "Maraqları seçməyə başla",
       "startInv": "Ortaq maraqları öyrən",
       "cont": "Davam et · {d}/{t}",
@@ -2504,9 +2504,9 @@ window.APP_LANGS = {
   "hy": {
     "ui": {
       "appName": "Համընկնո՞ւմ ենք",
-      "seoTagline": "գտիր ընդհանուր հետաքրքրություններ ընկերոջդ հետ",
+      "seoTagline": "ընդհանուր հետաքրքրությունների որոնում և համեմատում",
       "aboutTitle": "«Համընկնո՞ւմ ենք» հավելվածի մասին",
-      "aboutText": "«Համընկնո՞ւմ ենք»-ը անվճար մինի-հավելված է՝ ընկերոջ, զուգընկերոջ կամ նոր ծանոթի հետ ընդհանուր հետաքրքրություններ գտնելու համար։ Նշիր քո հոբբիներն ու հետաքրքրությունները 12 կատեգորիաներում՝ երաժշտություն, խաղեր, ֆիլմեր, սերիալներ, գրքեր, գիտություն, սպորտ, տնից դուրս, ապրելակերպ և այլն, ապա ուղարկիր հղումը։\nՄյուս մարդն անցնում է նույն կարճ թեստը և անմիջապես տեսնում, թե ինչն է ձեզ միավորում։ Առանց գրանցման, սերվերների և տվյալների հավաքման․ ընտրությունը պահվում է միայն հղման մեջ և քո դիտարկիչում։ Աշխատում է 26 լեզվով՝ հեռախոսում և համակարգչում։",
+      "aboutText": "«Համընկնո՞ւմ ենք»-ը անվճար թեստ է՝ ընկերոջ, զուգընկերոջ, սիրելիի կամ նոր ծանոթի հետ ընդհանուր հետաքրքրություններ գտնելու համար։ Նշիր քո հոբբիներն ու հետաքրքրությունները 12 կատեգորիաներում՝ երաժշտություն, խաղեր, ֆիլմեր, սերիալներ, գրքեր, գիտություն, սպորտ, տնից դուրս, ապրելակերպ և այլն, ապա ուղարկիր հղումը՝ հետաքրքրությունները համեմատելու համար։\nՄյուս մարդն անցնում է նույն կարճ թեստը և անմիջապես տեսնում, թե ինչն է ձեզ միավորում։ Սա պարզ միջոց է՝ իմանալու մարդու հետաքրքրությունները, ընկերներ գտնելու ըստ հետաքրքրությունների կամ զրույցի թեմաներ գտնելու համար։ Առանց գրանցման, սերվերների և տվյալների հավաքման․ ընտրությունը պահվում է միայն հղման մեջ և քո դիտարկիչում։ Աշխատում է 26 լեզվով։",
       "start": "Սկսել հետաքրքրությունների ընտրությունը",
       "startInv": "Իմանալ ընդհանուր հետաքրքրությունները",
       "cont": "Շարունակել · {d}/{t}",
@@ -2780,9 +2780,9 @@ window.APP_LANGS = {
   "ka": {
     "ui": {
       "appName": "ვემთხვევით?",
-      "seoTagline": "იპოვე საერთო ინტერესები მეგობართან",
+      "seoTagline": "საერთო ინტერესების ძიება და შედარება",
       "aboutTitle": "აპის „ვემთხვევით?“ შესახებ",
-      "aboutText": "„ვემთხვევით?“ — უფასო მინი-აპია მეგობართან, პარტნიორთან ან ახალ ნაცნობთან საერთო ინტერესების საპოვნელად. მონიშნე შენი ჰობი და ინტერესები 12 კატეგორიაში — მუსიკა, თამაშები, ფილმები, სერიალები, წიგნები, მეცნიერება, სპორტი, სახლის გარეთ, ცხოვრების წესი და სხვა — და გაუგზავნე ბმული.\nმეორე ადამიანი იგივე მოკლე ტესტს გადის და მაშინვე ხედავს, რა გაქვთ საერთო. რეგისტრაციის, სერვერებისა და მონაცემების შეგროვების გარეშე: არჩევანი ინახება მხოლოდ ბმულში და შენს ბრაუზერში. მუშაობს 26 ენაზე, ტელეფონსა და კომპიუტერზე.",
+      "aboutText": "„ვემთხვევით?“ — უფასო ტესტია მეგობართან, პარტნიორთან, შეყვარებულთან ან ახალ ნაცნობთან საერთო ინტერესების საპოვნელად. მონიშნე შენი ჰობი და ინტერესები 12 კატეგორიაში — მუსიკა, თამაშები, ფილმები, სერიალები, წიგნები, მეცნიერება, სპორტი, სახლის გარეთ, ცხოვრების წესი და სხვა — და გაუგზავნე ბმული ინტერესების შესადარებლად.\nმეორე ადამიანი იგივე მოკლე ტესტს გადის და მაშინვე ხედავს, რა გაქვთ საერთო. ეს მარტივი გზაა, გაიგო ადამიანის ინტერესები, იპოვო მეგობრები ინტერესების მიხედვით ან მოძებნო სასაუბრო თემები. რეგისტრაციის, სერვერებისა და მონაცემების შეგროვების გარეშე: არჩევანი ინახება მხოლოდ ბმულში და შენს ბრაუზერში. მუშაობს 26 ენაზე.",
       "start": "ინტერესების არჩევის დაწყება",
       "startInv": "საერთო ინტერესების გაგება",
       "cont": "გაგრძელება · {d}/{t}",
@@ -3056,9 +3056,9 @@ window.APP_LANGS = {
   "ro": {
     "ui": {
       "appName": "Ne potrivim?",
-      "seoTagline": "găsește interese comune cu un prieten",
+      "seoTagline": "găsește și compară interesele comune",
       "aboutTitle": "Despre „Ne potrivim?”",
-      "aboutText": "„Ne potrivim?” este o mini-aplicație gratuită pentru a găsi interese comune cu un prieten, partener sau o cunoștință nouă. Bifează-ți hobby-urile și interesele din 12 categorii — muzică, jocuri, filme, seriale, cărți, știință, sport, în oraș, stil de viață și altele — apoi trimite linkul.\nCealaltă persoană face același test scurt și vede imediat ce aveți în comun. Fără înregistrare, fără servere, fără colectare de date: alegerile tale stau doar în link și în browserul tău. Funcționează în 26 de limbi, pe telefon și pe calculator.",
+      "aboutText": "„Ne potrivim?” este un test gratuit pentru a găsi interese comune cu un prieten, partener, iubit sau o cunoștință nouă. Bifează-ți hobby-urile și pasiunile din 12 categorii — muzică, jocuri, filme, seriale, cărți, știință, sport, în oraș, stil de viață și altele — apoi trimite linkul ca să comparați interesele.\nCealaltă persoană face același test scurt și vede imediat ce aveți în comun. Este un mod simplu de a afla interesele cuiva, de a găsi prieteni după interese sau subiecte de conversație. Fără înregistrare, fără servere, fără colectare de date: alegerile tale stau doar în link și în browserul tău. Funcționează în 26 de limbi.",
       "start": "Începe alegerea intereselor",
       "startInv": "Află interesele comune",
       "cont": "Continuă · {d} din {t}",
@@ -3332,9 +3332,9 @@ window.APP_LANGS = {
   "lt": {
     "ui": {
       "appName": "Ar sutampame?",
-      "seoTagline": "rask bendrų pomėgių su draugu",
+      "seoTagline": "bendrų pomėgių paieška ir palyginimas",
       "aboutTitle": "Apie „Ar sutampame?“",
-      "aboutText": "„Ar sutampame?“ – nemokama mini programėlė, padedanti rasti bendrų pomėgių su draugu, partneriu ar nauju pažįstamu. Pažymėk savo hobius ir pomėgius 12 kategorijų – muzika, žaidimai, filmai, serialai, knygos, mokslas, sportas, laisvalaikis už namų, gyvenimo būdas ir kt. – ir nusiųsk nuorodą.\nKitas žmogus atlieka tą patį trumpą testą ir iškart mato, kas jus sieja. Be registracijos, be serverių ir be duomenų rinkimo: pasirinkimai saugomi tik nuorodoje ir tavo naršyklėje. Veikia 26 kalbomis, telefone ir kompiuteryje.",
+      "aboutText": "„Ar sutampame?“ – nemokamas testas, padedantis rasti bendrų pomėgių su draugu, partneriu, antra puse ar nauju pažįstamu. Pažymėk savo hobius ir pomėgius 12 kategorijų – muzika, žaidimai, filmai, serialai, knygos, mokslas, sportas, laisvalaikis už namų, gyvenimo būdas ir kt. – ir nusiųsk nuorodą, kad galėtumėte palyginti pomėgius.\nKitas žmogus atlieka tą patį trumpą testą ir iškart mato, kas jus sieja. Tai paprastas būdas sužinoti žmogaus pomėgius, rasti draugų pagal pomėgius ar temų pokalbiui. Be registracijos, be serverių ir be duomenų rinkimo: pasirinkimai saugomi tik nuorodoje ir tavo naršyklėje. Veikia 26 kalbomis.",
       "start": "Pradėti rinktis pomėgius",
       "startInv": "Sužinoti bendrus pomėgius",
       "cont": "Tęsti · {d} iš {t}",
@@ -3608,9 +3608,9 @@ window.APP_LANGS = {
   "lv": {
     "ui": {
       "appName": "Vai sakrītam?",
-      "seoTagline": "atrodi kopīgas intereses ar draugu",
+      "seoTagline": "kopīgu interešu meklēšana un salīdzināšana",
       "aboutTitle": "Par “Vai sakrītam?”",
-      "aboutText": "“Vai sakrītam?” ir bezmaksas mini lietotne, lai atrastu kopīgas intereses ar draugu, partneri vai jaunu paziņu. Atzīmē savus hobijus un intereses 12 kategorijās — mūzika, spēles, filmas, seriāli, grāmatas, zinātne, sports, ārpus mājām, dzīvesveids un citas — un nosūti saiti.\nOtrs cilvēks izpilda to pašu īso testu un uzreiz redz, kas jums kopīgs. Bez reģistrācijas, serveriem un datu vākšanas: izvēle glabājas tikai saitē un tavā pārlūkā. Darbojas 26 valodās, telefonā un datorā.",
+      "aboutText": "“Vai sakrītam?” ir bezmaksas tests, lai atrastu kopīgas intereses ar draugu, partneri, otru pusīti vai jaunu paziņu. Atzīmē savus hobijus un intereses 12 kategorijās — mūzika, spēles, filmas, seriāli, grāmatas, zinātne, sports, ārpus mājām, dzīvesveids un citas — un nosūti saiti, lai salīdzinātu intereses.\nOtrs cilvēks izpilda to pašu īso testu un uzreiz redz, kas jums kopīgs. Tas ir vienkāršs veids, kā uzzināt cilvēka intereses, atrast draugus pēc interesēm vai sarunu tēmas. Bez reģistrācijas, serveriem un datu vākšanas: izvēle glabājas tikai saitē un tavā pārlūkā. Darbojas 26 valodās.",
       "start": "Sākt izvēlēties intereses",
       "startInv": "Uzzināt kopīgās intereses",
       "cont": "Turpināt · {d} no {t}",
@@ -3884,9 +3884,9 @@ window.APP_LANGS = {
   "et": {
     "ui": {
       "appName": "Kas me sobime?",
-      "seoTagline": "leia sõbraga ühised huvid",
+      "seoTagline": "ühiste huvide otsing ja võrdlus",
       "aboutTitle": "Rakendusest „Kas me sobime?”",
-      "aboutText": "„Kas me sobime?” on tasuta minirakendus, et leida sõbra, partneri või uue tuttavaga ühiseid huvisid. Märgi oma hobid ja huvid 12 kategoorias — muusika, mängud, filmid, sarjad, raamatud, teadus, sport, väljas käimine, elustiil ja muu — ning saada link.\nTeine inimene teeb sama lühikese testi ja näeb kohe, mis teil ühist on. Ilma registreerimise, serverite ja andmete kogumiseta: valikud on ainult lingis ja sinu brauseris. Töötab 26 keeles, telefonis ja arvutis.",
+      "aboutText": "„Kas me sobime?” on tasuta test, et leida ühiseid huvisid sõbra, partneri, kallima või uue tuttavaga. Märgi oma hobid ja huvid 12 kategoorias — muusika, mängud, filmid, sarjad, raamatud, teadus, sport, väljas käimine, elustiil ja muu — ning saada link, et huvisid võrrelda.\nTeine inimene teeb sama lühikese testi ja näeb kohe, mis teil ühist on. See on lihtne viis teada saada inimese huvisid, leida sõpru huvide järgi või jututeemasid. Ilma registreerimise, serverite ja andmete kogumiseta: valikud on ainult lingis ja sinu brauseris. Töötab 26 keeles.",
       "start": "Alusta huvide valimist",
       "startInv": "Uuri ühiseid huvisid",
       "cont": "Jätka · {d}/{t}",
@@ -4160,9 +4160,9 @@ window.APP_LANGS = {
   "fr": {
     "ui": {
       "appName": "On matche ?",
-      "seoTagline": "trouve des centres d’intérêt communs avec un ami",
+      "seoTagline": "trouver et comparer vos centres d’intérêt",
       "aboutTitle": "À propos de « On matche ? »",
-      "aboutText": "« On matche ? » est une mini-appli gratuite pour trouver des centres d’intérêt communs avec un ami, un partenaire ou une nouvelle connaissance. Coche tes loisirs et passions dans 12 catégories — musique, jeux, films, séries, livres, sciences, sport, sorties, mode de vie et plus encore — puis envoie le lien.\nL’autre personne fait le même test rapide et voit tout de suite ce que vous avez en commun. Sans inscription, sans serveur, sans collecte de données : tes choix restent uniquement dans le lien et dans ton navigateur. Disponible en 26 langues, sur téléphone et ordinateur.",
+      "aboutText": "« On matche ? » est un quiz gratuit pour trouver des centres d’intérêt communs avec un ami, un partenaire, un rencard ou une nouvelle connaissance. Coche tes loisirs et passions dans 12 catégories — musique, jeux, films, séries, livres, sciences, sport, sorties, mode de vie et plus encore — puis envoie le lien pour comparer vos intérêts.\nL’autre personne fait le même test rapide et voit tout de suite ce que vous avez en commun. Un moyen simple de découvrir les centres d’intérêt de quelqu’un, de trouver des amis selon vos goûts ou des sujets de conversation. Sans inscription, sans serveur, sans collecte de données : tes choix restent uniquement dans le lien et dans ton navigateur. Disponible en 26 langues.",
       "start": "Choisir mes centres d'intérêt",
       "startInv": "Découvrir nos intérêts communs",
       "cont": "Continuer · {d} sur {t}",
@@ -4436,9 +4436,9 @@ window.APP_LANGS = {
   "es": {
     "ui": {
       "appName": "¿Coincidimos?",
-      "seoTagline": "encuentra intereses en común con un amigo",
+      "seoTagline": "encuentra y compara intereses en común",
       "aboutTitle": "Sobre «¿Coincidimos?»",
-      "aboutText": "«¿Coincidimos?» es una miniapp gratuita para encontrar intereses en común con un amigo, tu pareja o alguien que acabas de conocer. Marca tus aficiones e intereses en 12 categorías —música, juegos, películas, series, libros, ciencia, deporte, salir, estilo de vida y más— y envía el enlace.\nLa otra persona hace el mismo test rápido y ve al instante lo que tenéis en común. Sin registro, sin servidores y sin recopilar datos: tus elecciones solo viven en el enlace y en tu navegador. Funciona en 26 idiomas, en el móvil y en el ordenador.",
+      "aboutText": "«¿Coincidimos?» es un test gratuito para encontrar intereses en común con un amigo, tu pareja, una cita o alguien que acabas de conocer. Marca tus aficiones e intereses en 12 categorías —música, juegos, películas, series, libros, ciencia, deporte, salir, estilo de vida y más— y envía el enlace para comparar intereses.\nLa otra persona hace el mismo test rápido y ve al instante lo que tenéis en común. Una forma sencilla de conocer los intereses de alguien, encontrar amigos por afinidad o temas de conversación. Sin registro, sin servidores y sin recopilar datos: tus elecciones solo viven en el enlace y en tu navegador. Funciona en 26 idiomas.",
       "start": "Empezar a elegir intereses",
       "startInv": "Descubrir nuestros intereses en común",
       "cont": "Continuar · {d} de {t}",
@@ -4712,9 +4712,9 @@ window.APP_LANGS = {
   "de": {
     "ui": {
       "appName": "Passen wir zusammen?",
-      "seoTagline": "finde gemeinsame Interessen mit Freunden",
+      "seoTagline": "gemeinsame Interessen finden und vergleichen",
       "aboutTitle": "Über „Passen wir zusammen?“",
-      "aboutText": "„Passen wir zusammen?“ ist eine kostenlose Mini-App, mit der du gemeinsame Interessen mit Freunden, deinem Partner oder neuen Bekannten findest. Kreuze deine Hobbys und Interessen in 12 Kategorien an – Musik, Spiele, Filme, Serien, Bücher, Wissenschaft, Sport, Ausgehen, Lebensstil und mehr – und schick den Link.\nDie andere Person macht denselben kurzen Test und sieht sofort, was ihr gemeinsam habt. Ohne Anmeldung, ohne Server, ohne Datensammlung: Deine Auswahl steckt nur im Link und in deinem Browser. Funktioniert in 26 Sprachen auf Handy und Computer.",
+      "aboutText": "„Passen wir zusammen?“ ist ein kostenloses Quiz, mit dem du gemeinsame Interessen mit Freunden, deinem Partner, einem Date oder neuen Bekannten findest. Kreuze deine Hobbys und Interessen in 12 Kategorien an – Musik, Spiele, Filme, Serien, Bücher, Wissenschaft, Sport, Ausgehen, Lebensstil und mehr – und schick den Link, um eure Interessen zu vergleichen.\nDie andere Person macht denselben kurzen Test und sieht sofort, was ihr gemeinsam habt. So lernst du ganz einfach die Interessen eines Menschen kennen und findest Freunde mit gleichen Interessen oder Gesprächsthemen. Ohne Anmeldung, ohne Server, ohne Datensammlung: Deine Auswahl steckt nur im Link und in deinem Browser. Funktioniert in 26 Sprachen.",
       "start": "Interessen auswählen",
       "startInv": "Gemeinsame Interessen entdecken",
       "cont": "Weiter · {d} von {t}",
@@ -4988,9 +4988,9 @@ window.APP_LANGS = {
   "pl": {
     "ui": {
       "appName": "Pasujemy?",
-      "seoTagline": "znajdź wspólne zainteresowania z przyjacielem",
+      "seoTagline": "znajdź i porównaj wspólne zainteresowania",
       "aboutTitle": "O aplikacji „Pasujemy?”",
-      "aboutText": "„Pasujemy?” to darmowa miniaplikacja do odkrywania wspólnych zainteresowań z przyjacielem, partnerem lub nowym znajomym. Zaznacz swoje hobby i zainteresowania w 12 kategoriach — muzyka, gry, filmy, seriale, książki, nauka, sport, wyjścia, styl życia i inne — i wyślij link.\nDruga osoba przechodzi ten sam krótki test i od razu widzi, co was łączy. Bez rejestracji, serwerów i zbierania danych: twoje wybory są zapisane tylko w linku i w twojej przeglądarce. Działa w 26 językach, na telefonie i komputerze.",
+      "aboutText": "„Pasujemy?” to darmowy quiz do szukania wspólnych zainteresowań z przyjacielem, partnerem, randką lub nowym znajomym. Zaznacz swoje hobby i zainteresowania w 12 kategoriach — muzyka, gry, filmy, seriale, książki, nauka, sport, wyjścia, styl życia i inne — i wyślij link, aby porównać zainteresowania.\nDruga osoba przechodzi ten sam krótki test i od razu widzi, co was łączy. To prosty sposób, by poznać czyjeś zainteresowania, znaleźć znajomych według zainteresowań albo tematy do rozmowy. Bez rejestracji, serwerów i zbierania danych: twoje wybory są zapisane tylko w linku i w twojej przeglądarce. Działa w 26 językach.",
       "start": "Zacznij wybierać zainteresowania",
       "startInv": "Poznaj wspólne zainteresowania",
       "cont": "Kontynuuj · {d} z {t}",
@@ -5264,9 +5264,9 @@ window.APP_LANGS = {
   "sv": {
     "ui": {
       "appName": "Matchar vi?",
-      "seoTagline": "hitta gemensamma intressen med en vän",
+      "seoTagline": "hitta och jämför gemensamma intressen",
       "aboutTitle": "Om ”Matchar vi?”",
-      "aboutText": "”Matchar vi?” är en gratis miniapp för att hitta gemensamma intressen med en vän, partner eller ny bekantskap. Kryssa i dina hobbyer och intressen i 12 kategorier – musik, spel, filmer, serier, böcker, vetenskap, sport, att gå ut, livsstil med mera – och skicka länken.\nDen andra personen gör samma korta test och ser direkt vad ni har gemensamt. Ingen registrering, inga servrar, ingen datainsamling: dina val finns bara i länken och i din webbläsare. Fungerar på 26 språk, i mobilen och på datorn.",
+      "aboutText": "”Matchar vi?” är ett gratis quiz för att hitta gemensamma intressen med en vän, partner, dejt eller ny bekantskap. Kryssa i dina hobbyer och intressen i 12 kategorier – musik, spel, filmer, serier, böcker, vetenskap, sport, att gå ut, livsstil med mera – och skicka länken för att jämföra era intressen.\nDen andra personen gör samma korta test och ser direkt vad ni har gemensamt. Ett enkelt sätt att lära känna någons intressen, hitta vänner med samma intressen eller samtalsämnen. Ingen registrering, inga servrar, ingen datainsamling: dina val finns bara i länken och i din webbläsare. Fungerar på 26 språk.",
       "start": "Börja välja intressen",
       "startInv": "Se våra gemensamma intressen",
       "cont": "Fortsätt · {d} av {t}",
@@ -5540,9 +5540,9 @@ window.APP_LANGS = {
   "nb": {
     "ui": {
       "appName": "Matcher vi?",
-      "seoTagline": "finn felles interesser med en venn",
+      "seoTagline": "finn og sammenlign felles interesser",
       "aboutTitle": "Om «Matcher vi?»",
-      "aboutText": "«Matcher vi?» er en gratis miniapp for å finne felles interesser med en venn, partner eller nytt bekjentskap. Kryss av hobbyer og interesser i 12 kategorier – musikk, spill, filmer, serier, bøker, vitenskap, sport, ut på byen, livsstil og mer – og send lenken.\nDen andre tar den samme korte testen og ser med en gang hva dere har til felles. Ingen registrering, ingen servere, ingen datainnsamling: valgene dine finnes bare i lenken og i nettleseren din. Fungerer på 26 språk, på mobil og datamaskin.",
+      "aboutText": "«Matcher vi?» er en gratis quiz for å finne felles interesser med en venn, partner, date eller nytt bekjentskap. Kryss av hobbyer og interesser i 12 kategorier – musikk, spill, filmer, serier, bøker, vitenskap, sport, ut på byen, livsstil og mer – og send lenken for å sammenligne interessene.\nDen andre tar den samme korte testen og ser med en gang hva dere har til felles. En enkel måte å bli kjent med noens interesser, finne venner med like interesser eller samtaleemner. Ingen registrering, ingen servere, ingen datainnsamling: valgene dine finnes bare i lenken og i nettleseren din. Fungerer på 26 språk.",
       "start": "Begynn å velge interesser",
       "startInv": "Se våre felles interesser",
       "cont": "Fortsett · {d} av {t}",
@@ -5816,9 +5816,9 @@ window.APP_LANGS = {
   "da": {
     "ui": {
       "appName": "Matcher vi?",
-      "seoTagline": "find fælles interesser med en ven",
+      "seoTagline": "find og sammenlign fælles interesser",
       "aboutTitle": "Om “Matcher vi?”",
-      "aboutText": "“Matcher vi?” er en gratis mini-app til at finde fælles interesser med en ven, partner eller et nyt bekendtskab. Sæt kryds ved dine hobbyer og interesser i 12 kategorier – musik, spil, film, serier, bøger, videnskab, sport, i byen, livsstil og mere – og send linket.\nDen anden person tager den samme korte test og ser med det samme, hvad I har til fælles. Ingen tilmelding, ingen servere, ingen dataindsamling: dine valg findes kun i linket og i din browser. Virker på 26 sprog, på mobil og computer.",
+      "aboutText": "“Matcher vi?” er en gratis quiz til at finde fælles interesser med en ven, partner, date eller et nyt bekendtskab. Sæt kryds ved dine hobbyer og interesser i 12 kategorier – musik, spil, film, serier, bøger, videnskab, sport, i byen, livsstil og mere – og send linket for at sammenligne jeres interesser.\nDen anden person tager den samme korte test og ser med det samme, hvad I har til fælles. En nem måde at lære nogens interesser at kende, finde venner med samme interesser eller samtaleemner. Ingen tilmelding, ingen servere, ingen dataindsamling: dine valg findes kun i linket og i din browser. Virker på 26 sprog.",
       "start": "Begynd at vælge interesser",
       "startInv": "Se vores fælles interesser",
       "cont": "Fortsæt · {d} af {t}",
@@ -6092,9 +6092,9 @@ window.APP_LANGS = {
   "it": {
     "ui": {
       "appName": "Siamo in sintonia?",
-      "seoTagline": "trova interessi in comune con un amico",
+      "seoTagline": "trova e confronta interessi in comune",
       "aboutTitle": "Informazioni su «Siamo in sintonia?»",
-      "aboutText": "«Siamo in sintonia?» è una mini-app gratuita per scoprire interessi in comune con un amico, il partner o una nuova conoscenza. Seleziona hobby e interessi in 12 categorie — musica, giochi, film, serie TV, libri, scienza, sport, uscite, stile di vita e altro — poi invia il link.\nL’altra persona fa lo stesso breve test e vede subito cosa avete in comune. Niente registrazione, niente server, nessuna raccolta di dati: le tue scelte stanno solo nel link e nel tuo browser. Funziona in 26 lingue, su telefono e computer.",
+      "aboutText": "«Siamo in sintonia?» è un quiz gratuito per trovare interessi in comune con un amico, il partner, un appuntamento o una nuova conoscenza. Seleziona hobby e interessi in 12 categorie — musica, giochi, film, serie TV, libri, scienza, sport, uscite, stile di vita e altro — poi invia il link per confrontare gli interessi.\nL’altra persona fa lo stesso breve test e vede subito cosa avete in comune. Un modo semplice per scoprire gli interessi di qualcuno, trovare amici con gli stessi interessi o argomenti di conversazione. Niente registrazione, niente server, nessuna raccolta di dati: le tue scelte stanno solo nel link e nel tuo browser. Funziona in 26 lingue.",
       "start": "Inizia a scegliere gli interessi",
       "startInv": "Scopri i nostri interessi in comune",
       "cont": "Continua · {d} di {t}",
@@ -6368,9 +6368,9 @@ window.APP_LANGS = {
   "hu": {
     "ui": {
       "appName": "Passzolunk?",
-      "seoTagline": "találj közös érdeklődést egy baráttal",
+      "seoTagline": "közös érdeklődés keresése és összehasonlítása",
       "aboutTitle": "A „Passzolunk?” alkalmazásról",
-      "aboutText": "A „Passzolunk?” ingyenes mini-alkalmazás, amellyel közös érdeklődési köröket találhatsz egy baráttal, partnerrel vagy új ismerőssel. Jelöld be hobbijaidat és érdeklődési köreidet 12 kategóriában – zene, játékok, filmek, sorozatok, könyvek, tudomány, sport, kimozdulás, életmód és még sok más –, majd küldd el a linket.\nA másik ember kitölti ugyanazt a rövid tesztet, és azonnal látja, mi a közös bennetek. Regisztráció, szerverek és adatgyűjtés nélkül: a választásaid csak a linkben és a böngésződben vannak. 26 nyelven működik, telefonon és számítógépen.",
+      "aboutText": "A „Passzolunk?” ingyenes kvíz, amellyel közös érdeklődési köröket találhatsz egy baráttal, partnerrel, randipartnerrel vagy új ismerőssel. Jelöld be hobbijaidat és érdeklődési köreidet 12 kategóriában – zene, játékok, filmek, sorozatok, könyvek, tudomány, sport, kimozdulás, életmód és még sok más –, majd küldd el a linket, hogy összehasonlítsátok az érdeklődéseteket.\nA másik ember kitölti ugyanazt a rövid tesztet, és azonnal látja, mi a közös bennetek. Egyszerű módja annak, hogy megismerd valaki érdeklődését, érdeklődés alapján barátokat vagy beszélgetési témákat találj. Regisztráció, szerverek és adatgyűjtés nélkül: a választásaid csak a linkben és a böngésződben vannak. 26 nyelven működik.",
       "start": "Érdeklődési körök kiválasztása",
       "startInv": "Közös érdeklődéseink felfedezése",
       "cont": "Folytatás · {d}/{t}",
@@ -6644,9 +6644,9 @@ window.APP_LANGS = {
   "bg": {
     "ui": {
       "appName": "Съвпадаме ли?",
-      "seoTagline": "открий общи интереси с приятел",
+      "seoTagline": "търсене и сравнение на общи интереси",
       "aboutTitle": "За „Съвпадаме ли?“",
-      "aboutText": "„Съвпадаме ли?“ е безплатно мини приложение за откриване на общи интереси с приятел, партньор или нов познат. Отбележи хобитата и интересите си в 12 категории – музика, игри, филми, сериали, книги, наука, спорт, излизане, начин на живот и други – и изпрати линка.\nДругият човек минава същия кратък тест и веднага вижда какво ви обединява. Без регистрация, без сървъри и без събиране на данни: изборът ти се пази само в линка и в браузъра ти. Работи на 26 езика, на телефон и компютър.",
+      "aboutText": "„Съвпадаме ли?“ е безплатен тест за откриване на общи интереси с приятел, партньор, среща или нов познат. Отбележи хобитата и интересите си в 12 категории – музика, игри, филми, сериали, книги, наука, спорт, излизане, начин на живот и други – и изпрати линка, за да сравните интересите си.\nДругият човек минава същия кратък тест и веднага вижда какво ви обединява. Лесен начин да опознаеш интересите на някого, да намериш приятели по интереси или теми за разговор. Без регистрация, без сървъри и без събиране на данни: изборът ти се пази само в линка и в браузъра ти. Работи на 26 езика.",
       "start": "Започни избора на интереси",
       "startInv": "Открий общите интереси",
       "cont": "Продължи · {d} от {t}",
