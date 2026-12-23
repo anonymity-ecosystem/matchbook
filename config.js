@@ -26,6 +26,8 @@ window.APP_CONFIG = {
     maxPerCategoryPercent: 50, // максимум выбора в одной категории, % от числа её подкатегорий (округление вниз, минимум 1). 0 или 100 — без ограничения. Защищает от «выбрать всё и подсмотреть выбор напарника»
     sort: "alpha",             // порядок подкатегорий и списков: "alpha" — по алфавиту (в каждом языке свой), "config" — как в этом файле
     shuffleCategories: true,   // true — категории в тесте идут в случайном порядке (новый порядок на каждое прохождение); false — как в sort
+    nextScrollsFirst: true,    // true — «Далее» сначала прокручивает длинный список вниз (стрелка ↓), и только у конца листает категорию (→)
+    nextScrollStep: 0.33,      // на какую часть высоты экрана прокручивать за одно нажатие (0.33 — треть)
     // Языки сайта. Все тексты в этом файле — на английском; переводы на эти языки лежат в languages.js
     // и создаются скриптом tools/translate.bat. Чтобы добавить язык — допишите его код сюда и запустите скрипт.
     // Язык выбирается автоматически по языку системы; если его нет в списке — fallbackLang.
@@ -98,6 +100,17 @@ window.APP_CONFIG = {
     qr: true,
     title: "Feed the developer",
     text: "The app is free and needs no sign-up. If it brought you a smile, the developer will be truly grateful for a couple of cookies 🍪🍪"
+  },
+
+  /*
+    Строка внизу страницы: «© 2026 Anonymity Ecosystem. All rights reserved.»
+    year — год начала; когда наступит следующий год, станет «2026–2027» само.
+    holder — имя правообладателя; "" или enabled: false — строку не показывать.
+  */
+  copyright: {
+    enabled: true,
+    year: 2026,
+    holder: "Anonymity Ecosystem"
   },
 
   /*
@@ -341,6 +354,7 @@ window.APP_CONFIG = {
     supQR: "QR code",
     supWarn: "Send only on the network shown — a transfer on another network may be lost.",
     supTest: "Test block: add addresses to support.wallets in config.js",
+    allRights: "All rights reserved",
     copiedAddr: "{cur} address copied · {net} network",
     copiedAddrOnly: "{cur} address copied",
     copiedCard: "{sys} card number copied",

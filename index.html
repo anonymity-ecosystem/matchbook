@@ -208,6 +208,7 @@ button.mchip:hover{text-decoration:line-through;text-decoration-color:var(--cora
  </section>
  <section class="wrap fbslot" id="fbHome" hidden></section>
  <div class="wrap langslot" data-langslot="home"></div>
+ <p class="wrap copyr" data-copyr></p>
  <div class="wrap"><div class="foot">
   <span id="testLinkLbl"></span>
   <form id="testForm"><input id="testLink" type="url" placeholder="https://…#i-1-…" aria-label="link"><button class="btn" id="testOpen"></button></form>
@@ -285,6 +286,7 @@ button.mchip:hover{text-decoration:line-through;text-decoration-color:var(--cora
   <div class="acts2"><button class="btn" id="finHome"></button></div>
   <div class="fbslot" id="fbFinal" hidden></div>
   <div class="langslot" data-langslot="final"></div>
+  <p class="copyr" data-copyr></p>
  </section>
 </div>
 
@@ -342,6 +344,8 @@ button.mchip:hover{text-decoration:line-through;text-decoration-color:var(--cora
 .qrbox svg{width:180px;height:180px}
 .sup .warn{font-size:13px;font-weight:700;margin:10px 0 0;display:flex;gap:6px}
 .sup .suptest{display:flex;gap:6px;justify-content:center;font-size:13.5px;color:var(--pencil);border:2px dashed var(--rule);border-radius:8px;padding:10px;background:var(--card)}
+/* копирайт */
+.copyr{margin:0;padding-block:14px 24px;font-size:12.5px;color:var(--pencil);opacity:.85}
 /* переключатель языка */
 .langslot{padding-top:22px}
 .langsel{display:inline-flex;gap:8px;align-items:center;color:var(--pencil);font-weight:700}
@@ -622,6 +626,7 @@ function render() {
   renderSupport();
   renderFeedback();
   renderLangSwitch();
+  renderCopyright();
   $('test').hidden = st.view !== 'test';
   $('final').hidden = st.view !== 'final';
 
@@ -690,6 +695,7 @@ function renderTest(done, total) {
   $('backBtn').disabled = ci === 0;
   $('skipBtn').textContent = T('skip');
   $('nextBtn').querySelector('span').textContent = ci === cs.length - 1 ? T('finish') : T('next');
+  requestAnimationFrame(updNext);
 }
 
 function renderFinal() {
@@ -826,8 +832,43 @@ $('appBtn').addEventListener('click', async () => {
 $('startBtn').addEventListener('click', startTest);
 $('homeBtn').addEventListener('click', () => setView('home'));
 $('backBtn').addEventListener('click', () => go(-1));
-$('skipBtn').addEventListener('click', () => go(1));
-$('nextBtn').addEventListener('click', () => go(1));
+
+// «Далее»: пока ниже есть пункты — прокручивает список на часть экрана, потом листает категорию
+function moreBelow() {
+  if (S.nextScrollsFirst === false || st.view !== 'test') return 0;
+  const last = $('grid').lastElementChild, nav = document.querySelector('.tnav');
+  if (!last || !nav) return 0;
+  const gap = last.getBoundingClientRect().bottom - (nav.getBoundingClientRect().top - 8);
+  return gap > 2 ? gap : 0;
+}
+function updNext() {
+  const more = moreBelow() > 0, i = $('nextBtn').querySelector('i');
+  i.className = 'ti ' + (more ? 'ti-arrow-down' : 'ti-arrow-right');
+  $('nextBtn').classList.toggle('more', more);
+}
+$('nextBtn').addEventListener('click', () => {
+  const gap = moreBelow();
+  if (gap) {
+    const step = Math.max(120, innerHeight * (+S.nextScrollStep || 0.33));
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    scrollBy({top: Math.min(gap + 8, step), behavior: calm ? 'auto' : 'smooth'});
+    return;
+  }
+  go(1);
+});
+// «Пропустить»: если ниже ещё есть пункты — сначала плавно показывает их до конца, затем листает категорию
+let skipping = false;
+$('skipBtn').addEventListener('click', () => {
+  if (skipping) return;
+  const gap = moreBelow();
+  if (!gap) { go(1); return; }
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  skipping = true;
+  scrollBy({top: gap + 8, behavior: calm ? 'auto' : 'smooth'});
+  setTimeout(() => { skipping = false; go(1); }, calm ? 350 : Math.min(1400, 500 + gap * 0.8));
+});
+addEventListener('scroll', updNext, {passive: true});
+addEventListener('resize', updNext);
 $('finAgain').addEventListener('click', () => { st.rerun = true; st.pos = 0; newOrder(); setView('test'); });
 $('finHome').addEventListener('click', () => setView('home'));
 $('resetBtn').addEventListener('click', () => {
@@ -990,6 +1031,14 @@ document.addEventListener('click', async e => {
     qb.setAttribute('aria-expanded', String(!holder.hidden));
   }
 });
+
+/* ---------- строка «© год Имя. Все права защищены» ---------- */
+function renderCopyright() {
+  const cp = C.copyright || {}, on = cp.enabled !== false && !!cp.holder;
+  const y = new Date().getFullYear(), from = +cp.year || y;
+  const text = on ? `© ${from < y ? from + '–' + y : from} ${cp.holder}. ${T('allRights')}.` : '';
+  document.querySelectorAll('[data-copyr]').forEach(el => { el.hidden = !on; el.textContent = text; });
+}
 
 /* ---------- переключатель языка ---------- */
 function renderLangSwitch() {
