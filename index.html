@@ -834,12 +834,10 @@ $('homeBtn').addEventListener('click', () => setView('home'));
 $('backBtn').addEventListener('click', () => go(-1));
 
 // «Далее»: пока ниже есть пункты — прокручивает список на часть экрана, потом листает категорию
-function moreBelow() {
+function moreBelow() {                       // сколько пикселей страницы ещё ниже экрана
   if (S.nextScrollsFirst === false || st.view !== 'test') return 0;
-  const last = $('grid').lastElementChild, nav = document.querySelector('.tnav');
-  if (!last || !nav) return 0;
-  const gap = last.getBoundingClientRect().bottom - (nav.getBoundingClientRect().top - 8);
-  return gap > 2 ? gap : 0;
+  const gap = document.documentElement.scrollHeight - innerHeight - scrollY;
+  return gap > 4 ? gap : 0;
 }
 function updNext() {
   const more = moreBelow() > 0, i = $('nextBtn').querySelector('i');
@@ -851,7 +849,8 @@ $('nextBtn').addEventListener('click', () => {
   if (gap) {
     const step = Math.max(120, innerHeight * (+S.nextScrollStep || 0.33));
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    scrollBy({top: Math.min(gap + 8, step), behavior: calm ? 'auto' : 'smooth'});
+    // если до низа осталось меньше полутора шагов — сразу до самого низа, без «огрызка» в конце
+    scrollTo({top: gap < step * 1.5 ? document.documentElement.scrollHeight : scrollY + step, behavior: calm ? 'auto' : 'smooth'});
     return;
   }
   go(1);
@@ -864,7 +863,7 @@ $('skipBtn').addEventListener('click', () => {
   if (!gap) { go(1); return; }
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   skipping = true;
-  scrollBy({top: gap + 8, behavior: calm ? 'auto' : 'smooth'});
+  scrollTo({top: document.documentElement.scrollHeight, behavior: calm ? 'auto' : 'smooth'});
   setTimeout(() => { skipping = false; go(1); }, calm ? 350 : Math.min(1400, 500 + gap * 0.8));
 });
 addEventListener('scroll', updNext, {passive: true});
