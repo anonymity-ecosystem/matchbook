@@ -92,7 +92,7 @@ window.APP_CONFIG = {
   support: {
     enabled: true,
     views: ["home", "final"],          // где показывать: "home" — старт, "final" — после теста
-    wallets: "Tron: THYFmkdTg1gv29WfKFHDkoXEwmVoA8vJws, Ξ EVM: 0xf78619798ef9165a45b17a0b70e23bad304808c4, ◎ Solana: 5sJQdRNp7oKFd1JEp8s4P4VfpAy4tYe19TUe9AJhCEnN, ₿ Bitcoin: bc1qkmdy56ghrmpvaegjrpj2kee3ck2ym93q6catxr, Ł Litecoin ltc1qfmr8ss3c0rsge9tmx7755nxynp8ktrvpn07pj6",
+    wallets: "USDT/TRX TRON: THYFmkdTg1gv29WfKFHDkoXEwmVoA8vJws, ETH/USDT Ethereum/BNB/Base/Polygon: 0xf78619798ef9165a45b17a0b70e23bad304808c4, DOGE Dogecoin: DUPa1MijrH1b1tzFs7NNj1XJQRzRy4Hhn6, SOL/USDC Solana: 5sJQdRNp7oKFd1JEp8s4P4VfpAy4tYe19TUe9AJhCEnN, USDT/TON TON: UQAs4-HXWt5T-uevo15hNoRzcz48IMAXwvTNXUSxfcaceWLm, BTC Bitcoin: bc1qkmdy56ghrmpvaegjrpj2kee3ck2ym93q6catxr, LTC Litecoin: ltc1qfmr8ss3c0rsge9tmx7755nxynp8ktrvpn07pj6",
     image: "support.webp",
     qr: true,
     title: "Feed the developer",
