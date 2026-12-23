@@ -101,17 +101,6 @@ window.APP_CONFIG = {
   },
 
   /*
-    Строка внизу страницы: «© 2026 Anonymity Ecosystem. All rights reserved.»
-    year — год начала; когда наступит следующий год, станет «2026–2027» само.
-    holder — имя правообладателя; "" или enabled: false — строку не показывать.
-  */
-  copyright: {
-    enabled: true,
-    year: 2026,
-    holder: "Anonymity Ecosystem"
-  },
-
-  /*
     Обратная связь — блок внизу стартового экрана и экрана после теста.
     links: любое количество ссылок (бот, почта, канал…). icon — иконка Tabler (tabler.io/icons).
     Заголовок и текст — на английском, переводы делает скрипт перевода.
@@ -352,7 +341,6 @@ window.APP_CONFIG = {
     supQR: "QR code",
     supWarn: "Send only on the network shown — a transfer on another network may be lost.",
     supTest: "Test block: add addresses to support.wallets in config.js",
-    allRights: "All rights reserved",
     copiedAddr: "{cur} address copied · {net} network",
     copiedAddrOnly: "{cur} address copied",
     copiedCard: "{sys} card number copied",
