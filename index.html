@@ -345,6 +345,8 @@ button.mchip:hover{text-decoration:line-through;text-decoration-color:var(--cora
 .sup .warn{font-size:13px;font-weight:700;margin:10px 0 0;display:flex;gap:6px}
 .sup .suptest{display:flex;gap:6px;justify-content:center;font-size:13.5px;color:var(--pencil);border:2px dashed var(--rule);border-radius:8px;padding:10px;background:var(--card)}
 .msub{margin:2px 0 10px;font-size:14px;font-weight:700;color:var(--pencil)}
+.copylist{display:inline-flex;justify-self:start;align-self:flex-start;width:auto;gap:6px;align-items:center;margin-top:12px;min-height:40px;padding:0 14px;border-radius:10px;border:2px dashed var(--pencil);background:transparent;color:var(--ink);font-weight:800;font-size:14px;cursor:pointer}
+.copylist:hover{background:var(--card)}
 /* копирайт */
 .copyr{margin:0;padding-block:14px 24px;font-size:12.5px;color:var(--pencil);opacity:.85}
 /* переключатель языка */
@@ -609,6 +611,14 @@ function groupHTML(ids, removable) {
     return removable ? `<button class="mchip" data-rm="${it.id}">${inner} <i class="ti ti-x"></i></button>` : `<span class="mchip">${inner}</span>`;
   }).join('')}</div></div>`).join('');
 }
+// список интересов как текст: категории с эмодзи, пункты маркерами, без ссылок
+function listText(ids, title) {
+  const byCat = new Map();
+  for (const id of ids) { const x = items.get(id); if (!x) continue; if (!byCat.has(x.c)) byCat.set(x.c, []); byCat.get(x.c).push(x.it); }
+  const parts = cats().filter(c => byCat.has(c)).map(c => `${c.emoji} ${nm(c)}\n` + byCat.get(c).sort(byName).map(it => `   • ${nm(it)}`).join('\n'));
+  return `${title}\n\n${parts.join('\n\n')}`;
+}
+const copyListBtn = kind => `<button class="btn ghost copylist" data-copylist="${kind}"><i class="ti ti-clipboard-text"></i>${esc(T('copyList'))}</button>`;
 const linkRow = (id, val, key) => `<div class="lnk"><input id="${id}" readonly value="${esc(val)}" aria-label="link"><button class="btn" data-copy="${id}"><i class="ti ti-copy"></i>${esc(T(key))}</button></div><div class="ok" id="${id}-ok" aria-live="polite"></div>`;
 
 /* ---------- render ---------- */
@@ -660,7 +670,7 @@ function renderHome(done, total) {
       } else {
       $('resTitle').textContent = result.name ? T('resTitle', {name: result.name, n}) : T('resTitleAnon', {n});
       $('resSub').textContent = T('resSub', {a: result.a, b: result.b, name: result.name || T('partner')});
-      $('resList').innerHTML = n ? groupHTML([...result.common], false) : `<p>${esc(T('noMatches'))}</p>`;
+      $('resList').innerHTML = n ? groupHTML([...result.common], false) + copyListBtn('result') : `<p>${esc(T('noMatches'))}</p>`;
       }
     }
   }
@@ -678,7 +688,7 @@ function renderHome(done, total) {
   $('tagCloud').innerHTML = C.tags.map(t => tagBtn(t.id)).join('');
   $('tagsHint').textContent = T('tagsHint');
   $('picksTitle').textContent = `${T('yourPicks')} · ${sel.size}`;
-  $('picksList').innerHTML = sel.size ? groupHTML([...sel], true) : `<p class="empty">${esc(T('nonePicked'))}</p>`;
+  $('picksList').innerHTML = sel.size ? groupHTML([...sel], true) + copyListBtn('picks') : `<p class="empty">${esc(T('nonePicked'))}</p>`;
   $('resetBtn').disabled = sel.size === 0;
   $('resetBtn').querySelector('span').textContent = resetArm ? T('resetSure') : T('resetBtn');
   document.querySelector('.foot').hidden = !S.showTestLink;
@@ -716,7 +726,7 @@ function renderFinal() {
   $('finText').textContent = invite ? T('finalInvited') : T('finalText');
   if (invite) {
     const cm = common();
-    $('finMatches').innerHTML = `<div class="mbox"><div class="mhead"><i class="ti ti-hearts" aria-hidden="true"></i><b>${esc(T('matchTitle', {n: cm.length}))}</b></div><p class="msub">${esc(T('matchSub', {a: invite.size, b: sel.size}))}</p><div class="mlist">${cm.length ? groupHTML(cm, false) : `<p class="empty">${esc(T('noMatches'))}</p>`}</div></div>`;
+    $('finMatches').innerHTML = `<div class="mbox"><div class="mhead"><i class="ti ti-hearts" aria-hidden="true"></i><b>${esc(T('matchTitle', {n: cm.length}))}</b></div><p class="msub">${esc(T('matchSub', {a: invite.size, b: sel.size}))}</p><div class="mlist">${cm.length ? groupHTML(cm, false) + copyListBtn('matches') : `<p class="empty">${esc(T('noMatches'))}</p>`}</div></div>`;
   } else $('finMatches').innerHTML = '';
   $('finShare').querySelector('span').textContent = T('shareNow');
   $('finShare').disabled = !canShare();
@@ -724,7 +734,7 @@ function renderFinal() {
   $('finAgain').querySelector('span').textContent = T('again');
   $('finHint').textContent = canShare() ? '' : shareHint();
   $('finPicksTitle').textContent = `${T('yourPicks')} · ${sel.size}`;
-  $('finPicks').innerHTML = sel.size ? groupHTML([...sel], true) : `<p class="empty">${esc(T('needPick', {n: S.minSelections}))}</p>`;
+  $('finPicks').innerHTML = sel.size ? groupHTML([...sel], true) + copyListBtn('picks') : `<p class="empty">${esc(T('needPick', {n: S.minSelections}))}</p>`;
   $('finHome').textContent = T('toHome');
 }
 
@@ -1021,6 +1031,16 @@ function renderSupport() {
   }
 }
 document.addEventListener('click', async e => {
+  const cl = e.target.closest('[data-copylist]');
+  if (cl) {
+    const k = cl.dataset.copylist;
+    let text = '';
+    if (k === 'picks') text = listText([...sel], `✨ ${T('yourPicks')} · ${sel.size}`);
+    else if (k === 'matches' && invite) { const cm = common(); text = listText(cm, `💞 ${T('matchTitle', {n: cm.length})}`); }
+    else if (k === 'result' && result && !result.broken) text = listText([...result.common], `💞 ${$('resTitle').textContent}`);
+    if (text) toast(await copyText(text) ? T('copiedList') : T('copyFail'));
+    return;
+  }
   const cb = e.target.closest('[data-wcopy]');
   if (cb) {
     const w = WALLETS[+cb.dataset.wcopy], plate = cb.closest('.plate'), msg = cb.querySelector('.pmsg');

@@ -429,6 +429,8 @@ window.APP_CONFIG = {
     copyInvite: "Copy invite",
     copied: "Copied",
     copyFail: "Couldn't copy — select the link and copy it by hand.",
+    copyList: "Copy as text",
+    copiedList: "List copied — paste it anywhere",
     matchTitle: "Matches: {n}",
     matchSub: "You picked {b}, the inviter picked {a}.",
     noMatches: "No matches — plenty to talk about, then.",
