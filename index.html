@@ -344,6 +344,7 @@ button.mchip:hover{text-decoration:line-through;text-decoration-color:var(--cora
 .qrbox svg{width:180px;height:180px}
 .sup .warn{font-size:13px;font-weight:700;margin:10px 0 0;display:flex;gap:6px}
 .sup .suptest{display:flex;gap:6px;justify-content:center;font-size:13.5px;color:var(--pencil);border:2px dashed var(--rule);border-radius:8px;padding:10px;background:var(--card)}
+.msub{margin:2px 0 10px;font-size:14px;font-weight:700;color:var(--pencil)}
 /* копирайт */
 .copyr{margin:0;padding-block:14px 24px;font-size:12.5px;color:var(--pencil);opacity:.85}
 /* переключатель языка */
@@ -703,7 +704,7 @@ function renderFinal() {
   $('finText').textContent = invite ? T('finalInvited') : T('finalText');
   if (invite) {
     const cm = common();
-    $('finMatches').innerHTML = `<div class="mbox"><div class="mhead"><i class="ti ti-hearts" aria-hidden="true"></i><b>${esc(T('matchTitle', {n: cm.length}))}</b></div><div class="mlist">${cm.length ? groupHTML(cm, false) : `<p class="empty">${esc(T('noMatches'))}</p>`}</div></div>`;
+    $('finMatches').innerHTML = `<div class="mbox"><div class="mhead"><i class="ti ti-hearts" aria-hidden="true"></i><b>${esc(T('matchTitle', {n: cm.length}))}</b></div><p class="msub">${esc(T('matchSub', {a: invite.size, b: sel.size}))}</p><div class="mlist">${cm.length ? groupHTML(cm, false) : `<p class="empty">${esc(T('noMatches'))}</p>`}</div></div>`;
   } else $('finMatches').innerHTML = '';
   $('finShare').querySelector('span').textContent = T('shareNow');
   $('finShare').disabled = !canShare();
@@ -772,8 +773,10 @@ function go(delta) {
   if (st.pos >= TOTAL) { st.pos = TOTAL; if (!st.firstDone) st.firstDone = true; setView('final'); return; }
   save(); render(); window.scrollTo(0, 0);
 }
+// тест уже пройден и сейчас не идёт повторное прохождение — совпадения можно показать сразу
+const readyForMatches = () => st.firstDone && sel.size > 0 && !(st.rerun && st.pos > 0 && st.pos < TOTAL);
 function startTest() {
-  if (invite && st.firstDone && !st.rerun) { setView('final'); return; }
+  if (invite && readyForMatches()) { setView('final'); return; }
   let newPass = false;
   if (st.firstDone && (!st.rerun || st.pos >= TOTAL)) { st.rerun = true; st.pos = 0; newPass = true; }
   if (st.pos >= TOTAL) { st.pos = 0; newPass = true; }
@@ -802,7 +805,7 @@ async function copy(id) {
   inp.select(); let done = false; try { done = document.execCommand('copy'); } catch (_) {}
   ok.textContent = done ? T('copied') : T('copyFail');
 }
-function applyHash() { if (location.hash.length < 2) return; parseHash(takeHash()); if (result) st.view = 'home'; render(); if (result) window.scrollTo(0, 0); }
+function applyHash() { if (location.hash.length < 2) return; parseHash(takeHash()); if (result) st.view = 'home'; if (invite && readyForMatches()) st.view = 'final'; render(); window.scrollTo(0, 0); }
 
 /* ---------- events ---------- */
 document.addEventListener('click', e => {
@@ -1087,6 +1090,7 @@ function start(hot) {
   if (st.langPick && S.languages.includes(st.langPick)) lang = st.langPick;
   parseHash(takeHash());
   if (result || invite) st.view = 'home';
+  if (invite && readyForMatches()) st.view = 'final';      // тест уже пройден — сразу показываем совпадения
   render();
   setupAds();
 }
