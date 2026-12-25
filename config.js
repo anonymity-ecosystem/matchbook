@@ -39,7 +39,7 @@ window.APP_CONFIG = {
     pulseShare: true,          // мигание кнопки «Поделиться», когда все категории пройдены
     showTags: true,
     showLangSwitch: true,
-    shareOwnInvite: false,     // true — в окне результата у приглашённого показывать ещё и его ссылку-приглашение для третьего человека      // выпадающий список языков внизу (стартовый экран и экран после теста)            // показывать хэштеги на карточках
+    shareOwnInvite: true,      // true — когда открыта чужая ссылка, в «Поделиться» есть и ссылка-результат для пригласившего, и своё приглашение для следующего человека
     showTestLink: false        // поле «Для теста: открой ссылку здесь» внизу главной (на сайте — false)
   },
 
@@ -437,10 +437,12 @@ window.APP_CONFIG = {
     nameLabel: "Your name — optional",
     nameHint: "Just for convenience, so your partner knows whose result it is.",
     copyResult: "Copy result link",
-    ownInvite: "Compare with someone else",
-    ownInviteHint: "Your own invite link for the next person.",
+    ownInvite: "Invite someone else",
+    ownInviteHint: "A separate invite link: the next person takes the test and compares their interests with yours.",
     resTitle: "{name} and you: {n} matches",
     resTitleAnon: "Matches: {n}",
+    resForeignTitle: "This link holds someone else's result",
+    resForeignText: "It compares two other people, so it isn't shown here. Pick your own interests and invite friends \u2014 you'll see your own matches.",
     resSub: "You had {a}, {name} had {b}.",
     partner: "your partner",
     takeTest: "Pick your own interests",

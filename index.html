@@ -526,6 +526,14 @@ function resultLink() {
   if (n) h += '-' + strCode(n);
   return appUrl() + '#' + h;
 }
+// ссылку-результат открыл тот, кто приглашал? Совпадения — это часть его собственного выбора.
+// Допускаем, что после отправки приглашения он немного поменял выбор.
+function isInviter(r) {
+  if (!st.firstDone || !sel.size) return false;
+  const c = [...r.common];
+  if (!c.length) return Math.abs(sel.size - r.a) <= Math.max(3, r.a * 0.3);
+  return c.filter(id => sel.has(id)).length >= Math.ceil(c.length * 0.7);
+}
 function parseHash(h) {
   invite = null; result = null;
   const p = h.replace(/^#/, '').split('-');
@@ -647,9 +655,13 @@ function renderHome(done, total) {
     if (result.broken) { $('resTitle').textContent = T('broken'); $('resSub').textContent = ''; $('resList').innerHTML = ''; }
     else {
       const n = result.common.size;
+      if (!isInviter(result)) {                     // ссылку-результат открыл не тот, кто приглашал, — чужие совпадения не показываем
+        $('resTitle').textContent = T('resForeignTitle'); $('resSub').textContent = T('resForeignText'); $('resList').innerHTML = '';
+      } else {
       $('resTitle').textContent = result.name ? T('resTitle', {name: result.name, n}) : T('resTitleAnon', {n});
       $('resSub').textContent = T('resSub', {a: result.a, b: result.b, name: result.name || T('partner')});
       $('resList').innerHTML = n ? groupHTML([...result.common], false) : `<p>${esc(T('noMatches'))}</p>`;
+      }
     }
   }
   $('introTitle').textContent = result ? T('takeTest') : T('introTitle');
